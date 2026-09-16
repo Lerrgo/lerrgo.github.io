@@ -43,6 +43,11 @@
     height: var(--lvl1);
 }
 
+.br-7:has(+ .br-9 + footer),
+.br-9:has(+ footer) {
+    background-color: var(--base1);
+}
+
 @media (max-width: 900px) {
     .layout-15-70-15 {
         display: flex;

@@ -1,14 +1,5 @@
 img.clickable {
     cursor: pointer;
-    transition: transform ease-in-out .2s;
-}
-
-.project .clickable:hover, .img-wrapper .clickable:hover {
-    transform: scale(1);
-}
-
-img.clickable:hover {
-    transform: scale(1.05);
 }
 
 .overlay {
@@ -27,8 +18,8 @@ img.clickable:hover {
 }
 
 .overlay img {
-    max-width: 80%;
-    max-height: 80%;
+    max-width: 80vw;
+    max-height: 80vh;
     width: auto !important;
     height: auto !important;
     object-fit: contain;
@@ -40,10 +31,4 @@ img.clickable:hover {
 @keyframes fadeIn {
     from { opacity: 0; transform: scale(0.95); }
     to { opacity: 1; transform: scale(1); }
-}
-
-@media (max-width: 900px) {
-    img.clickable:hover {
-        transform: scale(1);
-    }
 }

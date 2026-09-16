@@ -34,11 +34,13 @@ function entryHTML(entry) {
 function sectionHTML(section) {
     const entries = section.entries.map(entryHTML).join('');
     return `
-        <h2>${section.title}</h2>
-        <div class="br-3"></div>
-        <hr>
-        ${entries}
-        <div class="br-5"></div>`;
+        <div data-section-label="${section.title}">
+            <h2>${section.title}</h2>
+            <div class="br-3"></div>
+            <hr>
+            ${entries}
+            <div class="br-5"></div>
+        </div>`;
 }
 
 export async function renderCV(lang) {
@@ -56,4 +58,5 @@ export async function renderCV(lang) {
     if (pdfLink) pdfLink.href = cv.pdfUrl;
 
     root.innerHTML = cv.sections.map(sectionHTML).join('');
+    if (window.initSectionNav) window.initSectionNav();
 }

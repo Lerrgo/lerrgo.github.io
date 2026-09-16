@@ -8,12 +8,19 @@
     <link rel="stylesheet" href="./styles/main.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
 <!--Overlay-->
 <div id="overlay" class="overlay">
-    <img id="overlay-img" src="" alt="Zoom">
+    <div class="holo" id="overlay-holo">
+        <div class="holo__rotator">
+            <img id="overlay-img" src="" alt="Zoom">
+            <div class="holo__shine"></div>
+            <div class="holo__sparkle"></div>
+            <div class="holo__glare"></div>
+        </div>
+    </div>
 </div>
 <header>
     <section class="layout-15-70-15">
@@ -33,7 +40,7 @@
                     </label>
                 </div>
                 <div id="language">
-                    <a href="./certificados-es.html" class="lang-toggle-en"><span>EN</span></a>
+                    <a href="./certificados-es.html" class="lang-toggle-en"><span>ES</span></a>
                 </div>
             </div>
         </nav>
@@ -65,7 +72,7 @@
                 </label>
             </div>
             <div id="language_movil">
-                <a href="./certificados-es.html" class="lang-toggle-en"><span>EN</span></a>
+                <a href="./certificados-es.html" class="lang-toggle-en"><span>ES</span></a>
             </div>
         </div>
     </div>
@@ -77,17 +84,19 @@
         <section class="layout-15-70-15">
             <div></div>
             <section class="certificates">
-                <!--Diplomas-->
-                <h1>Diplomas</h1>
-                <hr>
-                <div class="br-7"></div>
-                <div class="certificates-diplomas" id="diplomas-root"></div>
+                <div data-section-label="Diplomas">
+                    <h1>Diplomas</h1>
+                    <hr>
+                    <div class="br-7"></div>
+                    <div class="certificates-diplomas" id="diplomas-root"></div>
+                </div>
                 <div class="br-9"></div>
-                <!--Certificates-->
-                <h1>Certificates</h1>
-                <hr>
-                <div class="br-7"></div>
-                <div class="certificates-certificates" id="certificates-root"></div>
+                <div data-section-label="Certificates">
+                    <h1>Certificates</h1>
+                    <hr>
+                    <div class="br-7"></div>
+                    <div class="certificates-certificates" id="certificates-root"></div>
+                </div>
             </section>
             <div></div>
         </section>
@@ -115,8 +124,10 @@
     </main>
 </body>
 <script src="./scripts/nav.js"></script>
-<script src="./scripts/overlay.js"></script>
+<script src="./scripts/section-nav.js"></script>
+<script type="module" src="./scripts/overlay.js"></script>
 <script src="./scripts/theme.js"></script>
+<script src="./scripts/particle-network.js"></script>
 <script type="module">
     import { renderCertificatesPage } from './scripts/render/render-certificates.js';
     renderCertificatesPage();

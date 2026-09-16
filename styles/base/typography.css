@@ -1,5 +1,5 @@
 body {
-    font-family: 'roboto', 'arial';
+    font-family: var(--font-body);
     background-color: var(--base1);
 }
 
@@ -14,10 +14,32 @@ p {
 
 a {
     text-decoration: none;
+    background-image: linear-gradient(var(--primary), var(--primary));
+    background-repeat: no-repeat;
+    background-position: 0 100%;
+    background-size: 0% 1px;
+    transition: background-size 0.25s ease;
 }
 
 a:hover {
-    text-decoration: underline;
+    background-size: 100% 1px;
+}
+
+nav a,
+.lang-toggle,
+.lang-toggle-en,
+.footer-button,
+.primary-button,
+.primary-button-icon {
+    background-image: none;
+    background-repeat: repeat;
+    background-position: 0 0;
+    background-size: auto;
+    transition: none;
+}
+
+h1, h2, h3 {
+    font-family: var(--font-heading);
 }
 
 h1 {

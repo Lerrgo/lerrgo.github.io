@@ -1,55 +1,49 @@
 .lang-toggle, .lang-toggle-en {
     display: inline-flex;
     align-items: center;
-    border: 1px solid var(--text1);
-    border-radius: 200px;
+    border: 1px solid var(--text3);
+    border-radius: 999px;
+    background-color: var(--base2);
     text-decoration: none !important;
     font-weight: bold;
     overflow: hidden;
     cursor: pointer;
     font-size: 10px;
-    color: var(--text1);
+    color: var(--text2);
+    transition: border-color .3s ease;
 }
 
-.lang-toggle span {
-    padding: 3px 7px 3px 3px;
-    background: none;
-    cursor: pointer;
+.lang-toggle:hover, .lang-toggle-en:hover {
+    border-color: var(--primary);
 }
 
+.lang-toggle span,
 .lang-toggle-en span {
-    padding: 3px 3px 3px 7px;
-    background: none;
+    padding: 4px 9px;
     cursor: pointer;
+}
+
+.lang-toggle::before,
+.lang-toggle-en::after {
+    display: flex;
+    align-items: center;
+    padding: 4px 9px;
+    background-image: linear-gradient(to bottom, var(--primary), var(--secondary));
+    color: var(--white);
+    border-radius: 999px;
+    box-shadow: 0 2px 6px -1px var(--shadow-color);
 }
 
 .lang-toggle::before {
     content: "ES";
-    padding: 3px 9px 3px 7px;
-    background-image: linear-gradient(to bottom, var(--primary), var(--secondary));
-    color: var(--base1);
-    border-radius: 100px;
 }
 
 .lang-toggle-en::after {
     content: "EN";
-    display: flex;
-    align-items: center;
-    padding: 3px 7px 3px 9px;
-    background-image: linear-gradient(to bottom, var(--primary), var(--secondary));
-    color: var(--base1);
-    border-radius: 100px;
 }
 
-.lang-toggle.active::before {
-  content: "EN";
-}
-
-.lang-toggle-en.active::after {
-  content: "ES";
-}
-
-.lang-toggle.active span {
-    background: var(--primary);
-    color: var(--base1);
+@media (prefers-reduced-motion: reduce) {
+    .lang-toggle, .lang-toggle-en {
+        transition: none;
+    }
 }

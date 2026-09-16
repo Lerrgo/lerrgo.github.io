@@ -1,29 +1,47 @@
-.primary-button {
+.primary-button, .primary-button-icon {
+    position: relative;
     display: block;
     height: fit-content;
     width: fit-content;
-    padding: var(--lvl3) var(--lvl4);
     text-decoration: none !important;
     background-image: linear-gradient(to bottom, var(--primary), var(--secondary));
     color: var(--white);
     border-radius: 10px;
-    box-shadow: #00000055 1px 1px 4px;
+    box-shadow: 0 2px 6px -1px var(--shadow-color);
+    overflow: hidden;
+    transition: filter 0.25s ease;
 }
 
-.primary-button:hover {
-    background-image: linear-gradient(to bottom, var(--primary), var(--secondary));
+.primary-button {
+    padding: var(--lvl3) var(--lvl4);
 }
 
 .primary-button-icon {
-    display: block;
-    height: fit-content;
-    width: fit-content;
     padding: var(--lvl2) var(--lvl3);
-    text-decoration: none !important;
-    background-image: linear-gradient(to bottom, var(--primary), var(--secondary));
-    color: var(--white);
-    border-radius: 10px;
-    box-shadow: #00000055 1px 1px 4px;
+}
+
+.primary-button::before,
+.primary-button-icon::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -75%;
+    width: 45%;
+    height: 100%;
+    background: linear-gradient(115deg, transparent, rgba(255, 255, 255, .55), transparent);
+    transform: skewX(-20deg);
+    transition: left 0.65s ease;
+    pointer-events: none;
+}
+
+.primary-button:hover,
+.primary-button-icon:hover {
+    filter: brightness(1.08);
+}
+
+.primary-button:hover::before,
+.primary-button-icon:hover::before {
+    left: 125%;
 }
 
 .primary-button-icon * {
@@ -45,4 +63,11 @@
     color: var(--primary);
     font-weight: bold;
     font-size: var(--title4);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .primary-button, .primary-button-icon,
+    .primary-button::before, .primary-button-icon::before {
+        transition: none;
+    }
 }

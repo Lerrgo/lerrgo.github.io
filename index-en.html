@@ -8,12 +8,19 @@
     <link rel="stylesheet" href="./styles/main.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
 <!--Overlay-->
 <div id="overlay" class="overlay">
-    <img id="overlay-img" src="" alt="Zoom">
+    <div class="holo" id="overlay-holo">
+        <div class="holo__rotator">
+            <img id="overlay-img" src="" alt="Zoom">
+            <div class="holo__shine"></div>
+            <div class="holo__sparkle"></div>
+            <div class="holo__glare"></div>
+        </div>
+    </div>
 </div>
 <header>
     <section class="layout-15-70-15">
@@ -33,7 +40,7 @@
                     </label>
                 </div>
                 <div id="language">
-                    <a href="./index.html" class="lang-toggle-en"><span>EN</span></a>
+                    <a href="./index.html" class="lang-toggle-en"><span>ES</span></a>
                 </div>
             </div>
         </nav>
@@ -65,7 +72,7 @@
                 </label>
             </div>
             <div id="language_movil">
-                <a href="./index.html" class="lang-toggle-en"><span>EN</span></a>
+                <a href="./index.html" class="lang-toggle-en"><span>ES</span></a>
             </div>
         </div>
     </div>
@@ -73,7 +80,7 @@
 
 
 <main>
-    <section class="layout-15-70-15" id="hero">
+    <section class="layout-15-70-15" id="hero" data-section-label="Home">
         <div></div>
         <div class="layout-60-40 hero-inner">
             <div class="hero-content">
@@ -101,14 +108,14 @@
         <div class="content-inner">
             <div class="br-9"></div>
             <div class="layout-60-40">
-                <div>
+                <div data-section-label="Summary">
                     <h1>Summary</h1>
                     <p id="resumen-text"></p>
                 </div>
                 <div></div>
             </div>
             <div class="br-9"></div>
-            <div class="projects-cont">
+            <div class="projects-cont" data-section-label="Projects">
                 <h1>Featured Projects</h1>
                 <section class="projects" id="featured-projects-root"></section>
                 <div class="br-7"></div>
@@ -117,7 +124,7 @@
                 </div>
             </div>
             <div class="br-9"></div>
-            <div class="skills-cont">
+            <div class="skills-cont" data-section-label="Skills">
                 <h1>Skills</h1>
                 <div class="br-3"></div>
                 <div class="layout-60-40">
@@ -130,7 +137,7 @@
                 </div>
             </div>
             <div class="br-9"></div>
-            <div class="testimonios-cont">
+            <div class="testimonios-cont" data-section-label="Testimonials">
                 <h1>Testimonials</h1>
                 <div class="br-7"></div>
                 <div class="layout-60-40">
@@ -173,8 +180,10 @@
 </main>
 </body>
 <script src="./scripts/nav.js"></script>
-<script src="./scripts/overlay.js"></script>
+<script src="./scripts/section-nav.js"></script>
+<script type="module" src="./scripts/overlay.js"></script>
 <script src="./scripts/theme.js"></script>
+<script src="./scripts/particle-network.js"></script>
 <script type="module">
     import { renderHome } from './scripts/render/render-home.js';
     renderHome('en');

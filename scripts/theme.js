@@ -9,6 +9,7 @@ document.addEventListener('DOMContentLoaded', function() {
             '--secondary': '#B45A23',
             '--base1': '#1D1D1F',
             '--base2': '#333333',
+            '--content-bg': '#272729',
             '--text1': '#F5F5F7',
             '--text2': '#CCCCCC',
             '--text3': '#444444',
@@ -17,12 +18,16 @@ document.addEventListener('DOMContentLoaded', function() {
             '--footer': '#111111',
             '--footer-text': '#444444',
             '--primary_transparent': '#3183FFAA',
-            '--secondary_transparent': '#B45A23AA'
+            '--secondary_transparent': '#B45A23AA',
+            '--primary-glow': '#FB94094D',
+            '--shadow-color': '#00000066',
+            '--particle-rgb': '251, 148, 9'
         } : {
             '--primary': '#3183FF',
             '--secondary': '#2566C8',
             '--base1': '#F5F5F7',
             '--base2': '#FFFFFF',
+            '--content-bg': '#EBEBED',
             '--text1': '#1D1D1F',
             '--text2': '#666666',
             '--text3': '#BBBBBB',
@@ -31,7 +36,10 @@ document.addEventListener('DOMContentLoaded', function() {
             '--footer': '#CCCCCC',
             '--footer-text': '#1D1D1F',
             '--primary_transparent': '#3183FFAA',
-            '--secondary_transparent': '#2566C8AA'
+            '--secondary_transparent': '#2566C8AA',
+            '--primary-glow': '#3183FF4D',
+            '--shadow-color': '#16346B33',
+            '--particle-rgb': '90, 130, 200'
         };
 
         for (const [key, value] of Object.entries(properties)) {

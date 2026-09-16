@@ -2,6 +2,7 @@ import { loadData } from '../data-loader.js';
 import { projectCardHTML } from './render-projects.js';
 import { testimonyHTML } from './render-testimonials.js';
 import { renderSkills } from './render-skills.js';
+import { observeReveal } from '../scroll-reveal.js';
 
 export async function renderHome(lang) {
     const [home, projects, testimonials] = await Promise.all([
@@ -42,4 +43,5 @@ export async function renderHome(lang) {
     }
 
     renderSkills(lang);
+    observeReveal();
 }

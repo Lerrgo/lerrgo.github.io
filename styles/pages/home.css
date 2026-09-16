@@ -1,5 +1,4 @@
 #hero {
-    background-image: radial-gradient(#00000000, #00000026);
     min-height: 600px;
     max-height: 90vh;
     width: 100vw;
@@ -50,6 +49,7 @@
 
 .hero-img {
     height: 90%;
+    filter: drop-shadow(14px 10px 16px var(--shadow-color));
 }
 
 .hero-buttons {
@@ -65,9 +65,14 @@
 }
 
 .content {
-    background-color: var(--base1);
+    background-color: var(--content-bg);
     position: relative;
     width: 100vw;
+}
+
+.content + .br-7:has(+ .br-9 + footer),
+.content + .br-7 + .br-9:has(+ footer) {
+    background-color: var(--content-bg);
 }
 
 @media (max-width: 900px) {

@@ -7,10 +7,13 @@
 @import url("./components/theme-switch.css");
 @import url("./components/lang-switch.css");
 @import url("./components/overlay.css");
+@import url("./components/holo-card.css");
 @import url("./components/project-card.css");
 @import url("./components/skills.css");
 @import url("./components/testimonials.css");
 @import url("./components/footer.css");
+@import url("./components/section-nav.css");
+@import url("./components/particle-network.css");
 @import url("./pages/home.css");
 @import url("./pages/projects.css");
 @import url("./pages/certificates.css");

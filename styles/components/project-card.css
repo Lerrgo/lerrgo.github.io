@@ -14,13 +14,34 @@
     margin-top: var(--lvl4);
     background-color: var(--base2);
     box-shadow: #00000055 5px 5px 10px;
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.project.is-visible {
+    opacity: 1;
+    transform: translateY(0);
 }
 
 .project-img {
     width: 100%;
     aspect-ratio: 3/2;
     object-fit: cover;
-    box-shadow: 1px 1px 3px #00000033;
+    transition: transform 0.3s ease;
+}
+
+.project-img:hover {
+    transform: scale(1.02);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .project-img {
+        transition: none;
+    }
+    .project-img:hover {
+        transform: none;
+    }
 }
 
 .project-description {

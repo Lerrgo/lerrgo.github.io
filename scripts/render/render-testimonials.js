@@ -1,10 +1,12 @@
 import { loadData } from '../data-loader.js';
+import { observeReveal } from '../scroll-reveal.js';
 
-export function testimonyHTML(testimonial, lang) {
+export function testimonyHTML(testimonial, lang, withSectionLabel = false) {
     const t = testimonial[lang];
     const paragraphs = t.paragraphs.map(p => `<p class="testimony-text">${p}</p><div class="br-3"></div>`).join('');
+    const sectionLabel = withSectionLabel ? ` data-section-label="${t.name}"` : '';
     return `
-        <div class="testimony">
+        <div class="testimony" data-reveal${sectionLabel}>
             <div class="testimony-img">
                 <img src="${testimonial.image}" alt="">
             </div>
@@ -26,6 +28,8 @@ export async function renderTestimonialsPage(lang) {
     if (!root) return;
     const testimonials = await loadData('./data/testimonials.json');
     root.innerHTML = testimonials
-        .map(t => testimonyHTML(t, lang))
+        .map(t => testimonyHTML(t, lang, true))
         .join('<div class="br-9"></div><hr><div class="br-9"></div>');
+    observeReveal(root);
+    if (window.initSectionNav) window.initSectionNav();
 }
