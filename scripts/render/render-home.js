@@ -28,7 +28,8 @@ export async function renderHome(lang) {
     if (featuredProjectsRoot) {
         const featured = home.featuredProjectIds
             .map(id => projects.find(p => p.id === id))
-            .filter(Boolean);
+            .filter(Boolean)
+            .sort((a, b) => (b.size === 'lg' ? 1 : 0) - (a.size === 'lg' ? 1 : 0));
         featuredProjectsRoot.innerHTML = featured.map(p => projectCardHTML(p, lang)).join('');
     }
 
@@ -36,10 +37,9 @@ export async function renderHome(lang) {
     if (featuredTestimonialsRoot) {
         const featured = home.featuredTestimonialIds
             .map(id => testimonials.find(x => x.id === id))
-            .filter(Boolean);
-        featuredTestimonialsRoot.innerHTML = featured
-            .map(x => testimonyHTML(x, lang))
-            .join('<div class="br-9"></div><hr><div class="br-9"></div>');
+            .filter(Boolean)
+            .sort((a, b) => (b.size === 'lg' ? 1 : 0) - (a.size === 'lg' ? 1 : 0));
+        featuredTestimonialsRoot.innerHTML = featured.map(x => testimonyHTML(x, lang)).join('');
     }
 
     renderSkills(lang);

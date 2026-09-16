@@ -45,14 +45,4 @@ export function enableHoverTracking(root = document) {
     }, true);
 }
 
-export function playSweep(holoEl) {
-    if (!holoEl || prefersReducedMotion) return;
-    if (holoEl.classList.contains('is-sweeping')) return;
-
-    holoEl.classList.add('is-sweeping');
-    holoEl.addEventListener('animationend', () => {
-        holoEl.classList.remove('is-sweeping');
-    }, { once: true });
-}
-
 enableHoverTracking();

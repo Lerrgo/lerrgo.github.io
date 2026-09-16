@@ -1,60 +1,28 @@
-.page-project-img {
-    display: flex;
-    justify-content: center;
+.project {
+    position: relative;
 }
 
-.img-wrapper {
-    width: 100%;
-    max-width: 400px;
-}
-
-.img-wrapper .holo {
-    width: 100%;
-}
-
-.img-wrapper .holo__rotator {
-    background-color: var(--base2);
-    padding: var(--lvl3);
-}
-
-.page-project-img, .page-project-img * {
-    cursor: pointer;
-}
-
-.page-project-wrap {
-    scroll-margin-top: 80px;
-}
-
-.page-project-wrap.is-filtered-out .page-project {
+.project.is-filtered-out {
     opacity: 0.15;
     pointer-events: none;
     filter: grayscale(1);
 }
 
-.page-project {
-    opacity: 0;
-    transform: translateY(24px);
-    transition: opacity 0.6s ease, transform 0.6s ease;
-}
-
-.page-project.is-visible {
-    opacity: 1;
-    transform: translateY(0);
-}
-
-.page-project h1 {
-    margin-bottom: var(--lvl1);
-}
-
-.button-project {
+.project-reference {
+    position: absolute;
+    top: var(--lvl3);
+    right: var(--lvl3);
+    z-index: 2;
+    width: 28px;
+    height: 28px;
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 100%;
-}
-
-h1 .tag {
+    background-color: var(--base1);
+    border-radius: 50%;
+    color: var(--primary);
     font-size: var(--lvl4);
+    box-shadow: 0 4px 10px -4px var(--shadow-color);
 }
 
 .projects-filter {
@@ -98,6 +66,12 @@ h1 .tag {
 .filter-pill:hover {
     border-color: var(--primary);
     color: var(--primary);
+}
+
+.filter-pill:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+    pointer-events: none;
 }
 
 .filter-pill.active {

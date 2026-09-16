@@ -1,4 +1,4 @@
-import { playSweep } from './holo-card.js';
+import './holo-card.js';
 
 const overlay = document.getElementById('overlay');
 
@@ -12,16 +12,13 @@ if (overlay) {
         if (!img) return;
         overlayImg.src = img.src;
         overlay.classList.add('active');
+        if (!canHover && overlayHolo) overlayHolo.classList.add('is-orbiting');
     });
 
     overlay.addEventListener('click', (e) => {
-        if (e.target === overlay) {
-            overlay.classList.remove('active');
-            overlayImg.src = '';
-            return;
-        }
-        if (!canHover && overlayHolo) {
-            playSweep(overlayHolo);
-        }
+        if (e.target !== overlay) return;
+        overlay.classList.remove('active');
+        overlayImg.src = '';
+        if (overlayHolo) overlayHolo.classList.remove('is-orbiting');
     });
 }

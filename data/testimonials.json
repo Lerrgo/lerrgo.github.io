@@ -6,6 +6,7 @@
       "iconSrc": "./images/icons/ui/ResearchGate.png",
       "href": "https://www.researchgate.net/profile/Kenji-Contreras"
     },
+    "size": "sm",
     "es": {
       "name": "Kenji Contreras",
       "charge": "Analista de Datos en CID Gallup",
@@ -30,6 +31,7 @@
       "iconSrc": "./images/icons/ui/icon-linkedin.png",
       "href": "https://www.linkedin.com/in/lorena-chanis-9ba568224/"
     },
+    "size": "sm",
     "es": {
       "name": "Lorena Chanis",
       "charge": "Gerente de Comunicación Regional en CID Gallup",
@@ -52,6 +54,7 @@
       "iconSrc": "./images/icons/ui/icon-linkedin.png",
       "href": "https://www.linkedin.com/in/johanngonzalez/?skipRedirect=true"
     },
+    "size": "lg",
     "es": {
       "name": "Johann González",
       "charge": "Jefe de Plataformas Digitales en STRI",

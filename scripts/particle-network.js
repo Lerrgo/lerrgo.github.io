@@ -9,7 +9,7 @@ function initParticleNetwork() {
     const ctx = canvas.getContext('2d');
 
     const CONNECT_DISTANCE = 140;
-    const SPEED = 0.12;
+    const SPEED = 0.28;
 
     let width, height, particles, dotColor, lineColor, animationId, visible = true;
 

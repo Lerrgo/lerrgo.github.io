@@ -11,6 +11,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
+<script src="./scripts/loading-screen.js"></script>
 <!--Overlay-->
 <div id="overlay" class="overlay">
     <div class="holo" id="overlay-holo">
@@ -84,10 +85,10 @@
         <div></div>
         <div class="layout-60-40 hero-inner">
             <div class="hero-content">
-                <h1>LUIS RIVERA</h1>
-                <h2 id="hero-tagline"></h2>
-                <h3 id="hero-description"></h3>
-                <section class="hero-buttons">
+                <h1 data-hero-in>LUIS RIVERA</h1>
+                <h2 id="hero-tagline" data-hero-in></h2>
+                <h3 id="hero-description" data-hero-in></h3>
+                <section class="hero-buttons" data-hero-in>
                     <a id="hero-cv-link" href="./docs/CV - Luis Rivera (EN).pdf" target="_blank" download class="primary-button">Download CV</a>
                     <a href="mailto:lerrgo@outlook.com" target="_blank" class="primary-button-icon">
                         <img src="./images/icons/ui/icon-mail.png" alt="">
@@ -98,7 +99,7 @@
                 </section>
             </div>
             <div class="hero-img-cont">
-                <img src="./images/site/Luis Rivera.png" alt="" class="hero-img">
+                <img src="./images/site/Luis Rivera.png" alt="" class="hero-img" data-hero-in>
             </div>
         </div>
         <div></div>
@@ -116,8 +117,9 @@
             </div>
             <div class="br-9"></div>
             <div class="projects-cont" data-section-label="Projects">
+                <span class="eyebrow">My work</span>
                 <h1>Featured Projects</h1>
-                <section class="projects" id="featured-projects-root"></section>
+                <section class="featured-row" id="featured-projects-root"></section>
                 <div class="br-7"></div>
                 <div class="more">
                     <a href="./projects-en.html">See all projects -></a>
@@ -127,31 +129,24 @@
             <div class="skills-cont" data-section-label="Skills">
                 <h1>Skills</h1>
                 <div class="br-3"></div>
-                <div class="layout-60-40">
-                    <section class="skills">
-                        <div class="skills-buttons" id="skills-tabs-root"></div>
-                        <div class="br-3"></div>
-                        <div class="skills-content" id="skills-panels-root"></div>
-                    </section>
-                    <div></div>
-                </div>
+                <section class="skills">
+                    <div class="skills-buttons" id="skills-tabs-root"></div>
+                    <div class="br-3"></div>
+                    <div class="skills-content" id="skills-panels-root"></div>
+                </section>
             </div>
             <div class="br-9"></div>
             <div class="testimonios-cont" data-section-label="Testimonials">
+                <span class="eyebrow">What people say</span>
                 <h1>Testimonials</h1>
                 <div class="br-7"></div>
-                <div class="layout-60-40">
-                    <section class="testimonials">
-                        <div id="featured-testimonials-root"></div>
-                        <div class="br-9"></div>
-                        <hr>
-                        <div class="br-7"></div>
-                        <div class="more">
-                            <a href="./testimonials-en.html">See all testimonials -></a>
-                        </div>
-                    </section>
-                    <div></div>
-                </div>
+                <section class="testimonials">
+                    <div id="featured-testimonials-root"></div>
+                    <div class="br-5"></div>
+                    <div class="more">
+                        <a href="./testimonials-en.html">See all testimonials -></a>
+                    </div>
+                </section>
             </div>
         </div>
         <div></div>
@@ -184,8 +179,10 @@
 <script type="module" src="./scripts/overlay.js"></script>
 <script src="./scripts/theme.js"></script>
 <script src="./scripts/particle-network.js"></script>
+<script src="./scripts/hero-entrance.js"></script>
 <script type="module">
     import { renderHome } from './scripts/render/render-home.js';
-    renderHome('en');
+    window.LoadingScreen.start('en');
+    renderHome('en').catch(() => {}).finally(() => window.LoadingScreen.finish()).then(() => window.playHeroEntrance());
 </script>
 </html>

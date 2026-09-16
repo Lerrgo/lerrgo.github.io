@@ -3,11 +3,16 @@
     flex-direction: column;
 }
 
-.certificates-diplomas, .certificates-certificates {
+.certificates-diplomas {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
     gap: var(--lvl8);
+}
+
+.certificates-certificates {
+    column-count: 3;
+    column-gap: var(--lvl6);
 }
 
 .certificate-holo {
@@ -27,8 +32,9 @@
 }
 
 .certificates-certificates .certificate-holo {
-    max-width: 30%;
-    width: 300px;
+    break-inside: avoid;
+    margin-bottom: var(--lvl6);
+    width: 100%;
 }
 
 .certificate-holo .holo {
@@ -40,9 +46,17 @@
 }
 
 @media (max-width: 900px) {
-    .certificates-diplomas .certificate-holo,
-    .certificates-certificates .certificate-holo {
+    .certificates-diplomas .certificate-holo {
         max-width: 80%;
         width: 80%;
+    }
+    .certificates-certificates {
+        column-count: 2;
+    }
+}
+
+@media (max-width: 600px) {
+    .certificates-certificates {
+        column-count: 1;
     }
 }

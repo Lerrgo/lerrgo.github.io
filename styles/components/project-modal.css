@@ -1,0 +1,109 @@
+.project-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #00000088;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.25s ease, visibility 0.25s ease;
+}
+
+.project-modal.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.project-modal__panel {
+    position: relative;
+    width: min(900px, 92vw);
+    max-height: 88vh;
+    overflow-y: auto;
+    background-color: var(--base2);
+    border-radius: 0;
+    padding: var(--lvl7);
+    transform: translateY(16px);
+    transition: transform 0.25s ease;
+    scrollbar-width: thin;
+    scrollbar-color: var(--primary) transparent;
+}
+
+.project-modal__panel::-webkit-scrollbar {
+    width: 8px;
+}
+
+.project-modal__panel::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.project-modal__panel::-webkit-scrollbar-thumb {
+    background-image: linear-gradient(to bottom, var(--primary), var(--secondary));
+    border-radius: 999px;
+}
+
+.project-modal.active .project-modal__panel {
+    transform: translateY(0);
+}
+
+.project-modal__close {
+    position: absolute;
+    top: var(--lvl4);
+    right: var(--lvl4);
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 50%;
+    background-color: var(--base1);
+    color: var(--text1);
+    font-size: var(--title3);
+    cursor: pointer;
+    z-index: 1;
+}
+
+.project-modal__body .page-project h1 {
+    margin-bottom: var(--lvl1);
+}
+
+.project-modal__body h1 .tag {
+    font-size: var(--lvl4);
+}
+
+.project-modal__body .page-project-img {
+    display: flex;
+    justify-content: center;
+}
+
+.project-modal__body .img-wrapper {
+    width: 100%;
+    max-width: 400px;
+}
+
+.project-modal__body .img-wrapper .holo {
+    width: 100%;
+}
+
+.project-modal__body .img-wrapper .holo__rotator {
+    background-color: var(--base1);
+    padding: var(--lvl3);
+}
+
+.project-modal__body .page-project-img,
+.project-modal__body .page-project-img * {
+    cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .project-modal,
+    .project-modal__panel {
+        transition: none;
+    }
+}
+
+@media (max-width: 900px) {
+    .project-modal__panel {
+        padding: var(--lvl5);
+        max-height: 94vh;
+    }
+}

@@ -1,27 +1,37 @@
 import { loadData } from '../data-loader.js';
 
 function marqueeHTML(images) {
-    const icons = images.map(src => `<img src="${src}" alt="">`).join('');
+    const items = images
+        .map(img => `
+            <div class="skill-marquee__item">
+                <img src="${img.src}" alt="">
+                <span>${img.label}</span>
+            </div>`)
+        .join('');
     return `
         <div class="skill-marquee">
-            <div class="skill-marquee__track">${icons}${icons}</div>
+            <div class="skill-marquee__track">${items}${items}${items}${items}</div>
         </div>`;
 }
 
 function panelBodyHTML(panel) {
     const paragraphs = panel.paragraphs.map(p => `<p>${p}</p><div class="br-3"></div>`).join('');
-
-    let media = '';
-    if (panel.singleImage) {
-        media = `<div class="skill-single-image"><img src="${panel.singleImage}" alt=""></div><div class="br-3"></div>`;
-    } else if (panel.images) {
-        media = marqueeHTML(panel.images);
-    }
-
     const more = panel.moreLink
         ? `<div class="more"><a href="${panel.moreLink.href}" target="_blank">${panel.moreLink.label}</a></div>`
         : '';
 
+    if (panel.singleImage) {
+        return `
+            <div class="skill-split">
+                <div class="skill-split__text">${paragraphs}</div>
+                <div class="skill-split__media">
+                    <div class="skill-single-image"><img src="${panel.singleImage}" alt=""></div>
+                    ${more}
+                </div>
+            </div>`;
+    }
+
+    const media = panel.images ? marqueeHTML(panel.images) : '';
     return `${paragraphs}${media}${more}`;
 }
 
@@ -38,31 +48,57 @@ export async function renderSkills(lang) {
     if (!tabsRoot || !panelsRoot) return;
 
     const data = await loadData('./data/skills.json');
-    const panels = data[lang].panels;
+    const panelsData = data[lang].panels;
 
-    tabsRoot.innerHTML = panels
-        .map((p, i) => `<button class="skill-tab${i === 0 ? ' active' : ''}" data-target="${p.key}">${p.label}</button>`)
+    tabsRoot.innerHTML = panelsData
+        .map(p => `<button class="skill-tab" data-target="${p.key}">${p.label}</button>`)
         .join('') + '<span class="skill-tab-indicator"></span>';
 
-    panelsRoot.innerHTML = panels
-        .map((p, i) => `<div id="${p.key}" class="skill-panel${i === 0 ? ' active' : ''}">${panelBodyHTML(p)}</div>`)
+    panelsRoot.innerHTML = panelsData
+        .map(p => `<div id="${p.key}" class="skill-panel">${panelBodyHTML(p)}</div>`)
         .join('');
 
     const tabs = tabsRoot.querySelectorAll('.skill-tab');
-    positionIndicator(tabsRoot, tabs[0]);
+    const panels = panelsRoot.querySelectorAll('.skill-panel');
+    let hasTransitionedOnce = false;
 
-    tabs.forEach(button => {
-        button.addEventListener('click', () => {
-            const target = button.dataset.target;
-            tabs.forEach(btn => btn.classList.remove('active'));
-            button.classList.add('active');
-            panelsRoot.querySelectorAll('.skill-panel').forEach(panel => panel.classList.remove('active'));
-            document.getElementById(target).classList.add('active');
-            positionIndicator(tabsRoot, button);
+    function setActive(index) {
+        panels.forEach((panel, i) => {
+            const isActive = i === index;
+            panel.classList.toggle('active', isActive);
+            const track = panel.querySelector('.skill-marquee__track');
+            if (!track) return;
+
+            if (!isActive) {
+                track.style.animationPlayState = 'paused';
+                return;
+            }
+
+            if (hasTransitionedOnce) {
+                track.style.animationPlayState = 'paused';
+                const resume = (e) => {
+                    if (e.target !== panel || e.propertyName !== 'transform') return;
+                    track.style.animationPlayState = 'running';
+                    panel.removeEventListener('transitionend', resume);
+                };
+                panel.addEventListener('transitionend', resume);
+            } else {
+                track.style.animationPlayState = 'running';
+            }
         });
+        tabs.forEach((tab, i) => tab.classList.toggle('active', i === index));
+        positionIndicator(tabsRoot, tabs[index]);
+        hasTransitionedOnce = true;
+    }
+
+    tabs.forEach((button, i) => {
+        button.addEventListener('click', () => setActive(i));
     });
 
+    setActive(0);
+
     window.addEventListener('resize', () => {
-        positionIndicator(tabsRoot, tabsRoot.querySelector('.skill-tab.active'));
+        const activeIndex = [...tabs].findIndex(tab => tab.classList.contains('active'));
+        positionIndicator(tabsRoot, tabs[activeIndex]);
     });
 }

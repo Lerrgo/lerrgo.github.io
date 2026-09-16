@@ -113,3 +113,27 @@
         margin: 0 10px;
     }
 }
+
+#featured-projects-root,
+#featured-testimonials-root {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: var(--lvl6);
+}
+
+[data-hero-in] {
+    opacity: 0;
+    transform: translateY(16px);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+[data-hero-in].is-in {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    [data-hero-in] {
+        transition: none;
+    }
+}

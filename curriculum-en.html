@@ -11,6 +11,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
+<script src="./scripts/loading-screen.js"></script>
 <!--Overlay-->
 <div id="overlay" class="overlay">
     <div class="holo" id="overlay-holo">
@@ -128,6 +129,7 @@
 <script src="./scripts/particle-network.js"></script>
 <script type="module">
     import { renderCV } from './scripts/render/render-cv.js';
-    renderCV('en');
+    window.LoadingScreen.start('en');
+    renderCV('en').catch(() => {}).finally(() => window.LoadingScreen.finish());
 </script>
 </html>

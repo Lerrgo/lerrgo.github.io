@@ -2,13 +2,16 @@
 @import url("./base/variables.css");
 @import url("./base/typography.css");
 @import url("./layout/grid.css");
+@import url("./layout/bento.css");
 @import url("./components/nav.css");
 @import url("./components/buttons.css");
 @import url("./components/theme-switch.css");
 @import url("./components/lang-switch.css");
 @import url("./components/overlay.css");
+@import url("./components/loading-screen.css");
 @import url("./components/holo-card.css");
 @import url("./components/project-card.css");
+@import url("./components/project-modal.css");
 @import url("./components/skills.css");
 @import url("./components/testimonials.css");
 @import url("./components/footer.css");

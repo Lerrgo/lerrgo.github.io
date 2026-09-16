@@ -70,3 +70,14 @@
         display: none;
     }
 }
+
+@media (max-width: 600px) {
+    .section-dots {
+        right: 4px;
+        gap: var(--lvl2);
+    }
+    .section-dot {
+        width: 8px;
+        height: 8px;
+    }
+}

@@ -151,31 +151,37 @@
     opacity: calc(var(--holo-opacity) * 1.15);
 }
 
-@keyframes holo-sweep {
-    0%   { --pointer-x: 50%; --pointer-y: 50%; --background-x: 50%; --background-y: 50%; --tilt-x: 0deg;  --tilt-y: 0deg;  --holo-opacity: 0.32; }
-    18%  { --pointer-x: 82%; --pointer-y: 22%; --background-x: 28%; --background-y: 72%; --tilt-x: 9deg;  --tilt-y: 11deg; --holo-opacity: 0.85; }
-    36%  { --pointer-x: 82%; --pointer-y: 78%; --background-x: 28%; --background-y: 28%; --tilt-x: -9deg; --tilt-y: 11deg; --holo-opacity: 0.85; }
-    54%  { --pointer-x: 18%; --pointer-y: 78%; --background-x: 72%; --background-y: 28%; --tilt-x: -9deg; --tilt-y: -11deg;--holo-opacity: 0.85; }
-    72%  { --pointer-x: 18%; --pointer-y: 22%; --background-x: 72%; --background-y: 72%; --tilt-x: 9deg;  --tilt-y: -11deg;--holo-opacity: 0.85; }
-    90%  { --pointer-x: 50%; --pointer-y: 50%; --background-x: 50%; --background-y: 50%; --tilt-x: 0deg;  --tilt-y: 0deg;  --holo-opacity: 0.6; }
-    100% { --pointer-x: 50%; --pointer-y: 50%; --background-x: 50%; --background-y: 50%; --tilt-x: 0deg;  --tilt-y: 0deg;  --holo-opacity: 0.28; }
+@keyframes holo-orbit {
+    0%    { --pointer-x: 80%; --pointer-y: 50%; --background-x: 25%; --background-y: 50%; --tilt-x: 0deg;   --tilt-y: 8deg;  }
+    12.5% { --pointer-x: 71%; --pointer-y: 71%; --background-x: 32%; --background-y: 32%; --tilt-x: -6deg;  --tilt-y: 6deg;  }
+    25%   { --pointer-x: 50%; --pointer-y: 80%; --background-x: 50%; --background-y: 25%; --tilt-x: -8deg;  --tilt-y: 0deg;  }
+    37.5% { --pointer-x: 29%; --pointer-y: 71%; --background-x: 68%; --background-y: 32%; --tilt-x: -6deg;  --tilt-y: -6deg; }
+    50%   { --pointer-x: 20%; --pointer-y: 50%; --background-x: 75%; --background-y: 50%; --tilt-x: 0deg;   --tilt-y: -8deg; }
+    62.5% { --pointer-x: 29%; --pointer-y: 29%; --background-x: 68%; --background-y: 68%; --tilt-x: 6deg;   --tilt-y: -6deg; }
+    75%   { --pointer-x: 50%; --pointer-y: 20%; --background-x: 50%; --background-y: 75%; --tilt-x: 8deg;   --tilt-y: 0deg;  }
+    87.5% { --pointer-x: 71%; --pointer-y: 29%; --background-x: 32%; --background-y: 68%; --tilt-x: 6deg;   --tilt-y: 6deg;  }
+    100%  { --pointer-x: 80%; --pointer-y: 50%; --background-x: 25%; --background-y: 50%; --tilt-x: 0deg;   --tilt-y: 8deg;  }
 }
 
-.holo.is-sweeping .holo__rotator,
-.holo.is-sweeping .holo__shine,
-.holo.is-sweeping .holo__sparkle,
-.holo.is-sweeping .holo__glare {
-    animation: holo-sweep 3.6s cubic-bezier(.4, 0, .2, 1) 1;
+.holo.is-orbiting {
+    --holo-opacity: 0.6;
+}
+
+.holo.is-orbiting .holo__rotator,
+.holo.is-orbiting .holo__shine,
+.holo.is-orbiting .holo__sparkle,
+.holo.is-orbiting .holo__glare {
+    animation: holo-orbit 6s linear infinite;
 }
 
 @media (prefers-reduced-motion: reduce) {
     .holo__rotator {
         transition: none;
     }
-    .holo.is-sweeping .holo__rotator,
-    .holo.is-sweeping .holo__shine,
-    .holo.is-sweeping .holo__sparkle,
-    .holo.is-sweeping .holo__glare {
+    .holo.is-orbiting .holo__rotator,
+    .holo.is-orbiting .holo__shine,
+    .holo.is-orbiting .holo__sparkle,
+    .holo.is-orbiting .holo__glare {
         animation: none;
     }
     .holo:hover {

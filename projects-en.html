@@ -11,6 +11,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
+<script src="./scripts/loading-screen.js"></script>
 <!--Overlay-->
 <div id="overlay" class="overlay">
     <div class="holo" id="overlay-holo">
@@ -117,10 +118,15 @@
 <script src="./scripts/nav.js"></script>
 <script src="./scripts/section-nav.js"></script>
 <script type="module" src="./scripts/overlay.js"></script>
+<script src="./scripts/project-modal.js"></script>
 <script src="./scripts/theme.js"></script>
 <script src="./scripts/particle-network.js"></script>
 <script type="module">
     import { renderProjectsPage } from './scripts/render/render-projects.js';
-    renderProjectsPage('en');
+    window.LoadingScreen.start('en');
+    renderProjectsPage('en')
+        .then(projects => { window.ProjectModal.init(projects, 'en'); return projects; })
+        .catch(() => {})
+        .finally(() => window.LoadingScreen.finish());
 </script>
 </html>

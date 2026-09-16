@@ -11,6 +11,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
+<script src="./scripts/loading-screen.js"></script>
 <!--Overlay-->
 <div id="overlay" class="overlay">
     <div class="holo" id="overlay-holo">
@@ -83,14 +84,10 @@
         <div class="br-10"></div>
         <section class="layout-15-70-15">
             <div></div>
-            <div class="layout-60-40">
-                <section class="testimonials">
-                    <div id="testimonials-root"></div>
-                    <div class="br-9"></div>
-                    <hr>
-                </section>
-                <div></div>
-            </div>
+            <section class="testimonials">
+                <div id="testimonials-root"></div>
+                <div class="br-9"></div>
+            </section>
             <div></div>
         </section>
         <div class="br-7"></div>
@@ -123,6 +120,7 @@
 <script src="./scripts/particle-network.js"></script>
 <script type="module">
     import { renderTestimonialsPage } from './scripts/render/render-testimonials.js';
-    renderTestimonialsPage('es');
+    window.LoadingScreen.start('es');
+    renderTestimonialsPage('es').catch(() => {}).finally(() => window.LoadingScreen.finish());
 </script>
 </html>

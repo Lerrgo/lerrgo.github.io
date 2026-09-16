@@ -24,13 +24,13 @@
           "Asimismo, he trabajado con <b>Java</b> para el desarrollo de aplicaciones básicas y con <b>C++</b>, especialmente en la programación de físicas aplicadas a entornos de <b>realidad virtual</b>."
         ],
         "images": [
-          "./images/icons/tech/Python.png",
-          "./images/icons/tech/HTML.png",
-          "./images/icons/tech/CSS.png",
-          "./images/icons/tech/JavaScript.png",
-          "./images/icons/tech/PHP.png",
-          "./images/icons/tech/Java.png",
-          "./images/icons/tech/Cpp.png"
+          { "src": "./images/icons/tech/Python.png", "label": "Python" },
+          { "src": "./images/icons/tech/HTML.png", "label": "HTML" },
+          { "src": "./images/icons/tech/CSS.png", "label": "CSS" },
+          { "src": "./images/icons/tech/JavaScript.png", "label": "JavaScript" },
+          { "src": "./images/icons/tech/PHP.png", "label": "PHP" },
+          { "src": "./images/icons/tech/Java.png", "label": "Java" },
+          { "src": "./images/icons/tech/Cpp.png", "label": "C++" }
         ]
       },
       {
@@ -42,11 +42,11 @@
           "Por otro lado, con <b>Python</b> llevo a cabo procesos estadísticos avanzados como imputaciones, cálculos de ponderación, depuración, recodificación de variables, entre otros."
         ],
         "images": [
-          "./images/icons/tech/Excel.png",
-          "./images/icons/tech/SPSS.png",
-          "./images/icons/tech/PowerBI.png",
-          "./images/icons/tech/PowerPoint.png",
-          "./images/icons/tech/Python.png"
+          { "src": "./images/icons/tech/Excel.png", "label": "Excel" },
+          { "src": "./images/icons/tech/SPSS.png", "label": "SPSS" },
+          { "src": "./images/icons/tech/PowerBI.png", "label": "Power BI" },
+          { "src": "./images/icons/tech/PowerPoint.png", "label": "PowerPoint" },
+          { "src": "./images/icons/tech/Python.png", "label": "Python" }
         ]
       }
     ]
@@ -76,13 +76,13 @@
           "I have also worked with <b>Java</b> for basic application development and with <b>C++</b>, especially for physics programming in <b>virtual reality</b> environments."
         ],
         "images": [
-          "./images/icons/tech/Python.png",
-          "./images/icons/tech/HTML.png",
-          "./images/icons/tech/CSS.png",
-          "./images/icons/tech/JavaScript.png",
-          "./images/icons/tech/PHP.png",
-          "./images/icons/tech/Java.png",
-          "./images/icons/tech/Cpp.png"
+          { "src": "./images/icons/tech/Python.png", "label": "Python" },
+          { "src": "./images/icons/tech/HTML.png", "label": "HTML" },
+          { "src": "./images/icons/tech/CSS.png", "label": "CSS" },
+          { "src": "./images/icons/tech/JavaScript.png", "label": "JavaScript" },
+          { "src": "./images/icons/tech/PHP.png", "label": "PHP" },
+          { "src": "./images/icons/tech/Java.png", "label": "Java" },
+          { "src": "./images/icons/tech/Cpp.png", "label": "C++" }
         ]
       },
       {
@@ -94,11 +94,11 @@
           "Additionally, with <b>Python</b>, I perform advanced statistical processes such as imputations, weighting calculations, data cleaning, variable recoding, among others."
         ],
         "images": [
-          "./images/icons/tech/Excel.png",
-          "./images/icons/tech/SPSS.png",
-          "./images/icons/tech/PowerBI.png",
-          "./images/icons/tech/PowerPoint.png",
-          "./images/icons/tech/Python.png"
+          { "src": "./images/icons/tech/Excel.png", "label": "Excel" },
+          { "src": "./images/icons/tech/SPSS.png", "label": "SPSS" },
+          { "src": "./images/icons/tech/PowerBI.png", "label": "Power BI" },
+          { "src": "./images/icons/tech/PowerPoint.png", "label": "PowerPoint" },
+          { "src": "./images/icons/tech/Python.png", "label": "Python" }
         ]
       }
     ]

@@ -111,6 +111,7 @@
       {
         "key": "habilidades",
         "title": "Habilidades",
+        "display": "chips",
         "entries": [
           {
             "title": "Lenguajes de Programación",
@@ -142,6 +143,7 @@
       {
         "key": "idiomas",
         "title": "Idiomas",
+        "display": "chips",
         "entries": [
           {
             "body": {
@@ -269,6 +271,7 @@
       {
         "key": "habilidades",
         "title": "Skills",
+        "display": "chips",
         "entries": [
           {
             "title": "Programming languages",
@@ -300,6 +303,7 @@
       {
         "key": "idiomas",
         "title": "Languages",
+        "display": "chips",
         "entries": [
           {
             "body": {

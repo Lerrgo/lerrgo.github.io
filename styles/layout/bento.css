@@ -1,0 +1,42 @@
+.bento-trio {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    grid-template-rows: auto auto;
+    gap: var(--lvl6);
+    align-items: start;
+}
+
+.bento-trio .bento-lg {
+    grid-row: span 2;
+}
+
+.bento-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--lvl6);
+    align-items: start;
+}
+
+.bento-grid .bento-lg {
+    grid-column: span 2;
+    border: 2px solid var(--primary);
+}
+
+@media (max-width: 900px) {
+    .bento-trio {
+        grid-template-columns: 1fr;
+        grid-template-rows: none;
+    }
+    .bento-trio .bento-lg {
+        grid-row: auto;
+    }
+}
+
+@media (max-width: 600px) {
+    .bento-grid {
+        grid-template-columns: 1fr;
+    }
+    .bento-grid .bento-lg {
+        grid-column: span 1;
+    }
+}

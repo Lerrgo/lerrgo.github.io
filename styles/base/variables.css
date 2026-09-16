@@ -49,7 +49,7 @@
 
     --paragraph: 1rem;
     --title1: 3rem;
-    --title2: 2.4rem;
+    --title2: 2.8rem;
     --title3: 1.6rem;
     --title4: 1.2rem;
     --tags: .8rem;
@@ -62,7 +62,7 @@
     :root {
         --paragraph: .8rem;
         --title1: 2rem;
-        --title2: 1.2rem;
+        --title2: 1.6rem;
         --title3: 1rem;
         --title4: .8rem;
         --tags: .6rem;

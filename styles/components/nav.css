@@ -5,10 +5,6 @@ header {
     top: 0;
     left: 0;
     z-index: 999;
-    background-color: var(--nav-grad);
-    backdrop-filter: blur(4px);
-    -webkit-backdrop-filter: blur(4px);
-    border-bottom: 1px solid var(--stroke);
 }
 
 nav {
@@ -62,8 +58,17 @@ nav a:not(.lang-toggle):not(.lang-toggle-en):hover::after {
 }
 
 .desktop-menu {
+    position: relative;
     display: flex;
-    height: 60px;
+    height: 46px;
+    margin-top: 10px;
+    padding: 0 var(--lvl6);
+    background-color: var(--nav-grad);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    border: 1px solid var(--stroke);
+    border-radius: 999px;
+    box-shadow: 0 8px 24px -14px var(--shadow-color);
 }
 
 .hamburger-wrapper {
@@ -161,3 +166,4 @@ nav a:not(.lang-toggle):not(.lang-toggle-en):hover::after {
         display: none;
     }
 }
+

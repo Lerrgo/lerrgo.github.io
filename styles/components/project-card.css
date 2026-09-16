@@ -7,8 +7,6 @@
 }
 
 .project {
-    min-width: 350px;
-    max-width: 25%;
     height: auto;
     padding: var(--lvl4);
     margin-top: var(--lvl4);

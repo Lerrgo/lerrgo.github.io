@@ -21,8 +21,12 @@ export function projectCardHTML(project, lang) {
     const t = project[lang];
     const projectsPage = lang === 'es' ? './proyectos-es.html' : './projects-en.html';
     const viewLabel = lang === 'es' ? 'Ver proyecto' : 'View project';
+    const reference = project.referenceUrl
+        ? `<a href="${project.referenceUrl}" target="_blank" class="project-reference" aria-label="${lang === 'es' ? 'Ver sitio' : 'View site'}">↗</a>`
+        : '';
     return `
-        <div class="project" data-reveal>
+        <div class="project bento-${project.size || 'sm'}" data-reveal data-project-open="${project.id}">
+            ${reference}
             <img src="${project.image}" class="project-img clickable" alt="">
             <div class="br-3"></div>
             <h3 class="project-title">${t.title}</h3>
@@ -32,7 +36,7 @@ export function projectCardHTML(project, lang) {
             <p class="project-description">${t.homeSummary || t.paragraphs[0]}</p>
             <div class="br-3"></div>
             <div class="project-button">
-                <a href="${projectsPage}#${project.id}" class="primary-button mini">${viewLabel}</a>
+                <a href="${projectsPage}#${project.id}" class="primary-button mini" data-project-open="${project.id}">${viewLabel}</a>
             </div>
         </div>`;
 }
@@ -72,7 +76,7 @@ function filterPanelHTML(projects, lang) {
         .join('');
 
     const tocHTML = projects
-        .map(p => `<li data-toc-id="${p.id}"><a href="#${p.id}">${escapeHTML(p[lang].title)}</a></li>`)
+        .map(p => `<li data-toc-id="${p.id}"><a href="#${p.id}" data-project-open="${p.id}">${escapeHTML(p[lang].title)}</a></li>`)
         .join('');
 
     const countLabel = lang === 'es' ? 'Proyectos' : 'Projects';
@@ -109,18 +113,40 @@ function setupFilters(filterRoot, projects, lang) {
         return matchesQuery && matchesTags;
     }
 
+    function wouldMatchWithTag(project, tag) {
+        const t = project[lang];
+        const query = searchInput.value.trim().toLowerCase();
+        const matchesQuery = !query
+            || t.title.toLowerCase().includes(query)
+            || t.tags.some(tg => tg.toLowerCase().includes(query));
+        const matchesTags = [...activeTags, tag].every(tg => t.tags.includes(tg));
+        return matchesQuery && matchesTags;
+    }
+
+    function updatePillAvailability() {
+        pills.forEach(pill => {
+            const tag = pill.dataset.tag;
+            if (activeTags.has(tag)) {
+                pill.disabled = false;
+                return;
+            }
+            pill.disabled = !projects.some(project => wouldMatchWithTag(project, tag));
+        });
+    }
+
     function applyFilters() {
         let visibleCount = 0;
         projects.forEach(project => {
             const visible = matches(project);
             if (visible) visibleCount += 1;
-            const detailEl = document.getElementById(project.id);
+            const cardEl = filterRoot.closest('main').querySelector(`[data-project-open="${project.id}"].project`);
             const tocEl = filterRoot.querySelector(`[data-toc-id="${project.id}"]`);
-            if (detailEl) detailEl.classList.toggle('is-filtered-out', !visible);
+            if (cardEl) cardEl.classList.toggle('is-filtered-out', !visible);
             if (tocEl) tocEl.classList.toggle('is-filtered-out', !visible);
         });
         clearButton.classList.toggle('is-active', activeTags.size > 0 || searchInput.value.trim().length > 0);
         countEl.textContent = `${countLabel}: ${visibleCount}`;
+        updatePillAvailability();
     }
 
     searchInput.addEventListener('input', applyFilters);
@@ -151,9 +177,8 @@ export async function renderProjectsPage(lang) {
     const root = document.getElementById('projects-root');
     if (!root) return;
     const projects = await loadData('./data/projects.json');
-    root.innerHTML = projects
-        .map((p, i) => projectDetailHTML(p, lang, i === 0))
-        .join('');
+    root.classList.add('bento-grid');
+    root.innerHTML = projects.map(p => projectCardHTML(p, lang)).join('');
     observeReveal(root);
     if (window.initSectionNav) window.initSectionNav();
 
@@ -162,4 +187,8 @@ export async function renderProjectsPage(lang) {
         filterRoot.innerHTML = filterPanelHTML(projects, lang);
         setupFilters(filterRoot, projects, lang);
     }
+
+    return projects;
 }
+
+window.projectDetailHTML = projectDetailHTML;
