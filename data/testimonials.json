@@ -1,0 +1,63 @@
+[
+  {
+    "id": "kenji-contreras",
+    "image": "./images/people/Kenji.jpg",
+    "link": { "iconSrc": "./images/icons/ui/ResearchGate.png", "href": "https://www.researchgate.net/profile/Kenji-Contreras" },
+    "es": {
+      "name": "Kenji Contreras",
+      "charge": "Analista de Datos en CID Gallup",
+      "paragraphs": [
+        "Considero a Luis Rivera, colega y compañero de trabajo en CID Gallup, como uno de los profesionales más versátiles y capaces que he conocido. Como profesional, Luis destaca por su inteligencia y creatividad, cualidades que le permiten encontrar soluciones ingeniosas incluso ante los retos más complejos. Su compromiso con la excelencia es admirable, demostrando constantemente una capacidad técnica sobresaliente en diferentes facetas de análisis y visualización de datos e ingeniería de software.",
+        "Más allá de sus habilidades técnicas, también puedo decir con confianza que Luis es una persona muy generosa y amena, haciendo que el ambiente laboral sea muy agradable y positivo para todos sus compañeros. En ocasiones en las que se han presentado dificultades con temas con los cuales no tengo mucha experiencia, siempre se ha mostrado dispuesto a ofrecer su apoyo brindándome consejos prácticos, especialmente en el manejo avanzado de Power Bi. Su capacidad para resolver problemas, colaborar y contribuir, lo hacen un miembro muy valioso de cualquier equipo de trabajo."
+      ]
+    },
+    "en": {
+      "name": "Kenji Contreras",
+      "charge": "Data Analyst at CID Gallup",
+      "paragraphs": [
+        "I consider Luis Rivera, colleague and coworker at CID Gallup, as one of the most versatile and capable professionals I have ever met. As a professional, Luis stands out for his intelligence and creativity, qualities that allow him to find ingenious solutions even when facing the most complex challenges. His commitment to excellence is admirable, consistently demonstrating outstanding technical skills in different aspects of data analysis, visualization, and software engineering.",
+        "Beyond his technical skills, I can also confidently say that Luis is a very generous and pleasant person, making the work environment very enjoyable and positive for all his colleagues. On occasions where difficulties have arisen in topics with which I do not have much experience, he has always been willing to offer his support by providing me with practical advice, especially in advanced Power BI management. His ability to solve problems, collaborate, and contribute makes him a very valuable member of any team."
+      ]
+    }
+  },
+  {
+    "id": "lorena-chanis",
+    "image": "./images/people/Lorena.jpg",
+    "link": { "iconSrc": "./images/icons/ui/icon-linkedin.png", "href": "https://www.linkedin.com/in/lorena-chanis-9ba568224/" },
+    "es": {
+      "name": "Lorena Chanis",
+      "charge": "Gerente de Comunicación Regional en CID Gallup",
+      "paragraphs": [
+        "Trabajar con Luis rivera ha sido una experiencia enriquecedora. Es un joven con gran inteligencia y notable habilidad investigativa, lo que siempre aporta valor al equipo. Personalmente he aprendido mucho de él, especialmente en el área de tecnología, donde siempre demuestra disposición para compartir sus conocimientos y apoyar a los demás. Sin duda es un compañero que marca la diferencia en el ambiente laboral."
+      ]
+    },
+    "en": {
+      "name": "Lorena Chanis",
+      "charge": "Regional Communications Manager at CID Gallup",
+      "paragraphs": [
+        "Working with Luis Rivera has been an enriching experience. He is a young professional with great intelligence and remarkable research skills, which always add value to the team. Personally, I have learned a lot from him, especially in the area of technology, where he always shows willingness to share his knowledge and support others. Without a doubt, he is a colleague who makes a difference in the workplace environment."
+      ]
+    }
+  },
+  {
+    "id": "jose-barcenas",
+    "image": "./images/people/Barcenas.jpg",
+    "link": { "iconSrc": "./images/icons/ui/icon-linkedin.png", "href": "https://www.linkedin.com/in/jose-barcenas507/" },
+    "es": {
+      "name": "José Barcenas",
+      "charge": "Coordinador Regional de Validación en CID Gallup",
+      "paragraphs": [
+        "Desde que conocí a Luis Rivera, ha sido una persona clave en mi desarrollo profesional. Luis no solo me enseñó a manejar herramientas como SPSS y programación, sino que también ha sido una fuente constante de apoyo y motivación (Siempre que puede te ayuda incluso cuando está muy ocupado).",
+        "Hoy puedo decir con seguridad que ya no lo considero únicamente un compañero de trabajo, sino un verdadero colega y un gran amigo, con quien me enorgullece haber compartido esta etapa de mi vida laboral."
+      ]
+    },
+    "en": {
+      "name": "José Barcenas",
+      "charge": "Regional Validation Coordinator at CID Gallup",
+      "paragraphs": [
+        "Since I met Luis Rivera, he has been a key figure in my professional development. Luis not only taught me how to use tools like SPSS and programming, but he has also been a constant source of support and motivation (He always helps you, even when he's very busy).",
+        "Today, I can confidently say that I no longer consider him just a coworker, but a true colleague and a great friend, with whom I am proud to have shared this phase of my professional life."
+      ]
+    }
+  }
+]

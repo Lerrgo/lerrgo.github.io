@@ -1,0 +1,110 @@
+#hero {
+    background-image: radial-gradient(#00000000, #00000026);
+    min-height: 600px;
+    max-height: 90vh;
+    width: 100vw;
+    top: 60px;
+    z-index: -999;
+}
+
+#hero div {
+    min-height: 600px;
+    max-height: 90vh;
+}
+
+.hero-content {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.hero-content h1 {
+    font-size: var(--lvl8);
+    color: var(--primary);
+    text-shadow: var(--secondary) 2px 1px;
+    margin: 0;
+}
+
+.hero-content h2 {
+    font-size: var(--title2);
+    color: var(--text1);
+    font-weight: normal;
+    margin-bottom: 4px;
+    line-height: var(--lh-title);
+}
+
+.hero-content h3 {
+    font-size: var(--title4);
+    color: var(--text2);
+    font-weight: normal;
+    line-height: var(--lh-paragraph);
+    max-width: 600px;
+}
+
+.hero-img-cont {
+    display: flex;
+    align-items: end;
+    justify-content: end;
+}
+
+.hero-img {
+    height: 90%;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.hero-buttons a img {
+    aspect-ratio: 1;
+    height: var(--title3);
+}
+
+.content {
+    background-color: var(--base1);
+    position: relative;
+    width: 100vw;
+}
+
+@media (max-width: 900px) {
+    #hero {
+        min-height: auto;
+        padding-top: var(--lvl9);
+        max-height: none;
+        height: auto;
+    }
+    #hero div {
+        min-height: auto;
+        max-height: none;
+        height: auto;
+    }
+    #hero .hero-inner {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    #hero h1 {
+        margin-bottom: var(--lvl1);
+    }
+    .hero-content {
+        display: flex;
+        justify-content: center;
+        text-align: start;
+        gap: 5px;
+        margin: var(--lvl8) 0 0 0;
+    }
+    .hero-img {
+        max-height: 250px;
+    }
+    .hero-buttons {
+        justify-content: center;
+        margin-top: var(--lvl6);
+    }
+    .projects-cont, .skills-cont, .testimonios-cont {
+        margin: 0 10px;
+    }
+}

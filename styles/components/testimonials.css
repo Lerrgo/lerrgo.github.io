@@ -1,0 +1,37 @@
+.testimony {
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+}
+
+.testimony-img {
+    min-width: 250px;
+    max-width: 300px;
+}
+
+.testimony-img img {
+    width: 100%;
+    aspect-ratio: 1;
+    border-radius: 100%;
+    box-shadow: 10px 10px 20px #00000055;
+}
+
+.testimony-title {
+    color: var(--text2);
+}
+
+.testimony-charge {
+    font-weight: normal;
+    color: var(--primary);
+}
+
+.testimony-text {
+    font-style: italic;
+}
+
+@media (max-width: 900px) {
+    .testimony {
+        flex-direction: column;
+        align-items: center;
+    }
+}

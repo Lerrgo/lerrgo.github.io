@@ -1,0 +1,38 @@
+body {
+    font-family: 'roboto', 'arial';
+    background-color: var(--base1);
+}
+
+p, a {
+    font-size: var(--paragraph);
+    color: var(--text2);
+}
+
+p {
+    line-height: var(--lh-paragraph);
+}
+
+a {
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+h1 {
+    font-size: var(--title2);
+    color: var(--text1);
+    line-height: var(--lh-title);
+    margin-bottom: var(--lvl4);
+}
+
+h2 {
+    font-size: var(--title3);
+    color: var(--text1);
+}
+
+h3 {
+    font-size: var(--title4);
+    color: var(--text1);
+}

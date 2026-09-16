@@ -1,0 +1,55 @@
+.lang-toggle, .lang-toggle-en {
+    display: inline-flex;
+    align-items: center;
+    border: 1px solid var(--text1);
+    border-radius: 200px;
+    text-decoration: none !important;
+    font-weight: bold;
+    overflow: hidden;
+    cursor: pointer;
+    font-size: 10px;
+    color: var(--text1);
+}
+
+.lang-toggle span {
+    padding: 3px 7px 3px 3px;
+    background: none;
+    cursor: pointer;
+}
+
+.lang-toggle-en span {
+    padding: 3px 3px 3px 7px;
+    background: none;
+    cursor: pointer;
+}
+
+.lang-toggle::before {
+    content: "ES";
+    padding: 3px 9px 3px 7px;
+    background-image: linear-gradient(to bottom, var(--primary), var(--secondary));
+    color: var(--base1);
+    border-radius: 100px;
+}
+
+.lang-toggle-en::after {
+    content: "EN";
+    display: flex;
+    align-items: center;
+    padding: 3px 7px 3px 9px;
+    background-image: linear-gradient(to bottom, var(--primary), var(--secondary));
+    color: var(--base1);
+    border-radius: 100px;
+}
+
+.lang-toggle.active::before {
+  content: "EN";
+}
+
+.lang-toggle-en.active::after {
+  content: "ES";
+}
+
+.lang-toggle.active span {
+    background: var(--primary);
+    color: var(--base1);
+}

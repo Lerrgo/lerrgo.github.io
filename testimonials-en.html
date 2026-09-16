@@ -1,17 +1,20 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Testimonials - EN</title>
-    <link rel="icon" href="./images/lr.png">
-    <link rel="stylesheet" href="./styles/style.css">
-    <link rel="stylesheet" href="./styles/layouts.css">
+    <link rel="icon" href="./images/site/lr.png">
+    <link rel="stylesheet" href="./styles/main.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
 </head>
 <body>
+<!--Overlay-->
+<div id="overlay" class="overlay">
+    <img id="overlay-img" src="" alt="Zoom">
+</div>
 <header>
     <section class="layout-15-70-15">
         <div></div>
@@ -75,94 +78,7 @@
             <div></div>
             <div class="layout-60-40">
                 <section class="testimonials">
-                    <!--Testimonio Kenji-->
-                    <div class="testimony">
-                        <div class="testimony-img">
-                            <img src="./images/people/Kenji.jpg" alt="">
-                        </div>
-                        <div class="testimony-content">   
-                            <h2 class="testimony-title">Kenji Contreras</h2>
-                            <div class="br-1"></div>
-                            <h3 class="testimony-charge">Data Analyst at CID Gallup</h3>
-                            <div class="br-3"></div>
-                            <p class="testimony-text">
-                                I consider Luis Rivera, colleague and coworker at CID Gallup, as one of the most versatile and capable
-                                professionals I have ever met. As a professional, Luis stands out for his intelligence and creativity,
-                                qualities that allow him to find ingenious solutions even when facing the most complex challenges.
-                                His commitment to excellence is admirable, consistently demonstrating outstanding technical skills
-                                in different aspects of data analysis, visualization, and software engineering.
-                            </p>
-                            <div class="br-3"></div>
-                            <p class="testimony-text">
-                                Beyond his technical skills, I can also confidently say that Luis is a very generous and pleasant person,
-                                making the work environment very enjoyable and positive for all his colleagues. On occasions where
-                                difficulties have arisen in topics with which I do not have much experience, he has always been willing
-                                to offer his support by providing me with practical advice, especially in advanced Power BI management.
-                                His ability to solve problems, collaborate, and contribute makes him a very valuable member of any team.
-                            </p>
-                            <div class="br-3"></div>
-                            <div class="project-button">
-                                <a href="https://www.researchgate.net/profile/Kenji-Contreras" class="primary-button-icon" target="_blank"><img src="./images/ResearchGate.png" alt=""></a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="br-9"></div>
-                    <hr>
-                    <div class="br-9"></div>
-                    <!--Testimony Lorena-->
-                    <div class="testimony">
-                        <div class="testimony-img">
-                            <img src="./images/people/Lorena.jpg" alt="">
-                        </div>
-                        <div class="testimony-content">   
-                            <h2 class="testimony-title">Lorena Chanis</h2>
-                            <div class="br-1"></div>
-                            <h3 class="testimony-charge">Regional Communications Manager at CID Gallup</h3>
-                            <div class="br-3"></div>
-                            <p class="testimony-text">
-                                Working with Luis Rivera has been an enriching experience. He is a young professional with great
-                                intelligence and remarkable research skills, which always add value to the team. Personally, I have
-                                learned a lot from him, especially in the area of technology, where he always shows willingness to
-                                share his knowledge and support others. Without a doubt, he is a colleague who makes a difference
-                                in the workplace environment.
-                            </p>
-                            <div class="br-3"></div>
-                            <div class="project-button">
-                                <a href="https://www.linkedin.com/in/lorena-chanis-9ba568224/" class="primary-button-icon" target="_blank"><img src="./images/icon-linkedin.png" alt=""></a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="br-9"></div>
-                    <hr>
-                    <div class="br-9"></div>
-                    <!--Testimony Jose-->
-                    <div class="testimony">
-                        <div class="testimony-img">
-                            <img src="./images/people/Barcenas.jpg" alt="">
-                        </div>
-                        <div class="testimony-content">   
-                            <h2 class="testimony-title">José Barcenas</h2>
-                            <div class="br-1"></div>
-                            <h3 class="testimony-charge">Regional Validation Coordinator at CID Gallup</h3>
-                            <div class="br-3"></div>
-                            <p class="testimony-text">
-                                Since I met Luis Rivera, he has been a key figure in my professional development. 
-                                Luis not only taught me how to use tools like SPSS and programming, but he has also 
-                                been a constant source of support and motivation (He always helps you, even when he's very busy).
-                            </p>
-                            <div class="br-3"></div>
-                            <p class="testimony-text">
-                                Today, I can confidently say that I no longer consider him just a coworker, 
-                                but a true colleague and a great friend, with whom I am proud to have shared this 
-                                phase of my professional life.
-                            </p>
-                            <div class="br-3"></div>
-                            <div class="project-button">
-                                <a href="https://www.linkedin.com/in/jose-barcenas507/" class="primary-button-icon" target="_blank"><img src="./images/icon-linkedin.png" alt=""></a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="br-9"></div>
+                    <div id="testimonials-root"></div>
                     <hr>
                 </section>
                 <div></div>
@@ -176,11 +92,11 @@
             <div class="footer">
                 <div class="footer-contact">
                     <a href="mailto:lerrgo@outlook.com" class="footer-button">
-                        <div class="footer-icon"><img src="./images/icon-mail.png" alt=""></div>
+                        <div class="footer-icon"><img src="./images/icons/ui/icon-mail.png" alt=""></div>
                         <p>lerrgo@outlook.com</p>
                     </a>
                     <a href="https://www.linkedin.com/in/luis-eduardo-rivera-rodriguez" target="_blank" class="footer-button">
-                        <div class="footer-icon"><img src="./images/icon-linkedin.png" alt=""></div>
+                        <div class="footer-icon"><img src="./images/icons/ui/icon-linkedin.png" alt=""></div>
                         <p>Luis Rivera</p>
                     </a>
                 </div>
@@ -192,6 +108,11 @@
         </footer>
     </main>
 </body>
-<script src="./functions/app.js"></script>
-<script src="./functions/theme.js"></script>
+<script src="./scripts/nav.js"></script>
+<script src="./scripts/overlay.js"></script>
+<script src="./scripts/theme.js"></script>
+<script type="module">
+    import { renderTestimonialsPage } from './scripts/render/render-testimonials.js';
+    renderTestimonialsPage('en');
+</script>
 </html>

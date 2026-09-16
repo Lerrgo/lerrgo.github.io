@@ -1,0 +1,25 @@
+* {
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    box-sizing: border-box;
+    cursor: default;
+    user-select: none;
+}
+
+html {
+    width: 100vw;
+    height: fit-content;
+}
+
+body {
+    width: 100vw;
+    overflow-x: hidden;
+    outline: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+a {
+    cursor: pointer;
+}

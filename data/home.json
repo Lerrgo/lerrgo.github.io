@@ -1,0 +1,16 @@
+{
+  "featuredProjectIds": ["dashboards-interactivos", "automatizacion", "alfabetizacion-digital"],
+  "featuredTestimonialIds": ["kenji-contreras", "lorena-chanis"],
+  "es": {
+    "heroTaglineLines": ["Analista de Datos y", "Desarrollador Web"],
+    "heroDescription": "Ofrezco soluciones creativas, escalables y con impacto real, combinando ingeniería, análisis de datos y diseño para transformar ideas en proyectos que generan valor a nivel empresarial, social e investigativo.",
+    "resumen": "Soy Luis Eduardo Rivera Rodríguez, ingeniero de software con experiencia en análisis de datos, desarrollo web y automatización de procesos. He trabajado en proyectos de investigación científica, modelado 3D y realidad virtual, además de liderar iniciativas sociales. Me apasiona integrar la tecnología con la innovación social, diseñando soluciones que generen impacto real en comunidades y organizaciones.",
+    "cvPdfUrl": "./docs/CV - Luis Rivera (ES).pdf"
+  },
+  "en": {
+    "heroTaglineLines": ["Data Analyst and", "Web Developer"],
+    "heroDescription": "I offer creative, scalable solutions with real impact, combining engineering, data analysis, and design to transform ideas into projects that generate value at a business, social, and research level.",
+    "resumen": "I am Luis Eduardo Rivera Rodríguez, a software engineer with experience in data analysis, web development, and process automation. I have worked on scientific research projects, 3D modeling, and virtual reality, as well as leading social initiatives. I am passionate about integrating technology with social innovation, designing solutions that create real impact in communities and organizations.",
+    "cvPdfUrl": "./docs/CV - Luis Rivera (EN).pdf"
+  }
+}

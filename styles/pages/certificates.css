@@ -1,0 +1,34 @@
+.certificates {
+    display: flex;
+    flex-direction: column;
+}
+
+.certificates-diplomas, .certificates-certificates {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--lvl8);
+}
+
+.certificates-diplomas img {
+    max-width: 80%;
+    width: 450px;
+}
+
+.certificates-certificates img {
+    max-width: 30%;
+    width: 300px;
+}
+
+.certificates-img {
+    border: var(--lvl3) solid var(--base2);
+    box-shadow: 5px 5px 10px #00000055;
+    object-fit: cover;
+}
+
+@media (max-width: 900px) {
+    .certificates-diplomas img, .certificates-certificates img {
+        max-width: 80%;
+        width: 80%;
+    }
+}

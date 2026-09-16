@@ -1,0 +1,31 @@
+.cv-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cv-header h1 {
+    margin-bottom: 5px;
+}
+
+.cv-header span, .cv-header span a {
+    font-size: var(--tags);
+    color: var(--text1);
+}
+
+.cv-right {
+    text-align: end;
+}
+
+ul {
+    color: var(--text2);
+    font-size: var(--paragraph);
+    margin-left: var(--lvl7);
+    line-height: var(--lh-paragraph);
+}
+
+@media (max-width: 900px) {
+    ul {
+        margin-left: var(--lvl8);
+    }
+}

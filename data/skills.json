@@ -1,0 +1,106 @@
+{
+  "es": {
+    "panels": [
+      {
+        "key": "softskills",
+        "label": "Habilidades blandas",
+        "paragraphs": [
+          "Me considero una persona <b>creativa</b>, <b>organizada</b> y <b>resiliente</b>. A lo largo de mi trayectoria he sabido <b>adaptarme a proyectos desafiantes</b> y a <b>cumplir con fechas de entrega ajustadas</b>, siempre garantizando la calidad de los resultados. Poseo también capacidades de <b>liderazgo</b> y <b>trabajo en equipo</b>, procurando apoyar a mis compañeros con amabilidad, empatía y comprensión.",
+          "Soy una persona <b>comunicativa</b>, capaz de expresar ideas de manera clara y asertiva, al tiempo que escucho y <b>empatizo con perspectivas ajenas</b>. Mantengo un pensamiento crítico constante que me impulsa a mejorar, tanto a nivel personal como profesional, buscando siempre aprender y aportar más en cada experiencia.",
+          "Gracias a mis habilidades de comunicación, tuve la oportunidad de desempeñarme como <b>imagen pública</b> de CID Gallup en videos para redes sociales, así como en distintos eventos fuera del ámbito laboral en los que he destacado como orador. Estas experiencias han fortalecido mi capacidad para comunicar mensajes de forma efectiva y generar confianza."
+        ],
+        "singleImage": "./images/site/Video CID Gallup.jpg",
+        "moreLink": {
+          "label": "Ver video ->",
+          "href": "https://www.linkedin.com/posts/cid-gallup_lealtaddemarca-experienciacliente-cidgallup-activity-7358632897651613696-c6RN?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEXHQNcBGFiio8EvVa7nkMeGYbsTJ6k7eXI"
+        }
+      },
+      {
+        "key": "programming",
+        "label": "Programación",
+        "paragraphs": [
+          "Mis habilidades de programación abarcan diversos lenguajes, lo que me permite adaptarme a diferentes contextos y necesidades. Destaco en <b>Python</b>, que utilizo principalmente para el análisis de datos y la creación de programas orientados a la <b>automatización de procesos</b>, optimizando tiempos y asegurando eficiencia.",
+          "En el ámbito del desarrollo web, manejo la triada <b>HTML, CSS y JavaScript</b>, complementada con <b>PHP</b>, lo que me permite diseñar y programar aplicaciones web funcionales. A este conocimiento se suma mi experiencia en el manejo de <b>bases de datos SQL</b> y <b>NoSQL</b>, tomando en cuenta temas de escalabilidad y seguridad.",
+          "Asimismo, he trabajado con <b>Java</b> para el desarrollo de aplicaciones básicas y con <b>C++</b>, especialmente en la programación de físicas aplicadas a entornos de <b>realidad virtual</b>."
+        ],
+        "images": [
+          "./images/icons/tech/Python.png",
+          "./images/icons/tech/HTML.png",
+          "./images/icons/tech/CSS.png",
+          "./images/icons/tech/JavaScript.png",
+          "./images/icons/tech/PHP.png",
+          "./images/icons/tech/Java.png",
+          "./images/icons/tech/Cpp.png"
+        ]
+      },
+      {
+        "key": "analysis",
+        "label": "Análisis",
+        "paragraphs": [
+          "En el área de análisis, cuento con un dominio sólido de diversas herramientas que me permiten abordar proyectos con eficiencia y precisión. Manejo <b>Excel</b> a un nivel avanzado, aplicándolo en la gestión de grandes volúmenes de información, creación de visualizaciones, desarrollo de macros y ejecución de procesos de análisis.",
+          "Utilizo <b>SPSS</b> para el tratamiento de bases de datos extensas y la generación de cuadros estadísticos personalizados. Con <b>Power BI</b>, desarrollo visualizaciones interactivas y atractivas que facilitan la interpretación de datos y respaldan la toma de decisiones estratégicas. Asimismo, empleo <b>PowerPoint</b> como una herramienta creativa para diseñar presentaciones dinámicas y creativas.",
+          "Por otro lado, con <b>Python</b> llevo a cabo procesos estadísticos avanzados como imputaciones, cálculos de ponderación, depuración, recodificación de variables, entre otros."
+        ],
+        "images": [
+          "./images/icons/tech/Excel.png",
+          "./images/icons/tech/SPSS.png",
+          "./images/icons/tech/PowerBI.png",
+          "./images/icons/tech/PowerPoint.png",
+          "./images/icons/tech/Python.png"
+        ]
+      }
+    ]
+  },
+  "en": {
+    "panels": [
+      {
+        "key": "softskills",
+        "label": "Soft Skills",
+        "paragraphs": [
+          "I consider myself a <b>creative</b>, <b>organized</b>, and <b>resilient</b> person. Throughout my career, I have been able to <b>adapt to challenging projects</b> and <b>meet tight deadlines</b>, always ensuring quality results. I also have strong <b>leadership</b> and <b>teamwork</b> skills, supporting my colleagues with kindness, empathy, and understanding.",
+          "I am a <b>communicative</b> person, able to express ideas clearly and assertively, while also listening and <b>empathizing with others’ perspectives</b>. I maintain constant critical thinking that drives me to improve, both personally and professionally, always seeking to learn and contribute more in every experience.",
+          "Thanks to my communication skills, I had the opportunity to serve as <b>public image</b> for CID Gallup in social media videos, as well as at different events outside the workplace where I have stood out as a speaker. These experiences have strengthened my ability to communicate messages effectively and build trust."
+        ],
+        "singleImage": "./images/site/Video CID Gallup.jpg",
+        "moreLink": {
+          "label": "Watch video ->",
+          "href": "https://www.linkedin.com/posts/cid-gallup_lealtaddemarca-experienciacliente-cidgallup-activity-7358632897651613696-c6RN?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEXHQNcBGFiio8EvVa7nkMeGYbsTJ6k7eXI"
+        }
+      },
+      {
+        "key": "programming",
+        "label": "Programming",
+        "paragraphs": [
+          "My programming skills cover several languages, allowing me to adapt to different contexts and needs. I specialize in <b>Python</b>, which I mainly use for data analysis and creating programs focused on <b>process automation</b>, optimizing time and ensuring efficiency.",
+          "In web development, I use the triad of <b>HTML, CSS, and JavaScript</b>, complemented with <b>PHP</b>, which enables me to design and program functional web applications. This knowledge is complemented by my experience with <b>SQL</b> and <b>NoSQL databases</b>, considering scalability and security.",
+          "I have also worked with <b>Java</b> for basic application development and with <b>C++</b>, especially for physics programming in <b>virtual reality</b> environments."
+        ],
+        "images": [
+          "./images/icons/tech/Python.png",
+          "./images/icons/tech/HTML.png",
+          "./images/icons/tech/CSS.png",
+          "./images/icons/tech/JavaScript.png",
+          "./images/icons/tech/PHP.png",
+          "./images/icons/tech/Java.png",
+          "./images/icons/tech/Cpp.png"
+        ]
+      },
+      {
+        "key": "analysis",
+        "label": "Analysis",
+        "paragraphs": [
+          "In the area of analysis, I have strong command of various tools that allow me to handle projects efficiently and accurately. I manage <b>Excel</b> at an advanced level, applying it to large-scale data management, creating visualizations, developing macros, and carrying out complex analyses.",
+          "I use <b>SPSS</b> to handle large datasets and generate customized statistical tables. With <b>Power BI</b>, I create interactive and attractive visualizations that make data interpretation easier and support strategic decision-making. I also use <b>PowerPoint</b> as a creative tool to design dynamic and visually engaging presentations.",
+          "Additionally, with <b>Python</b>, I perform advanced statistical processes such as imputations, weighting calculations, data cleaning, variable recoding, among others."
+        ],
+        "images": [
+          "./images/icons/tech/Excel.png",
+          "./images/icons/tech/SPSS.png",
+          "./images/icons/tech/PowerBI.png",
+          "./images/icons/tech/PowerPoint.png",
+          "./images/icons/tech/Python.png"
+        ]
+      }
+    ]
+  }
+}

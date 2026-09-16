@@ -1,0 +1,318 @@
+{
+  "es": {
+    "name": "Luis Eduardo Rivera Rodríguez",
+    "miniTitle": "Venezolano residente en Panamá",
+    "email": "lerrgo@outlook.com",
+    "phone": "(+507) 6127-1348",
+    "pdfUrl": "./docs/CV - Luis Rivera (ES).pdf",
+    "sections": [
+      {
+        "key": "educacion",
+        "title": "Educación",
+        "entries": [
+          {
+            "title": "Universidad Tecnológica de Panamá (UTP)",
+            "citations": [{ "label": "1", "href": "https://utp.ac.pa/" }],
+            "body": { "type": "paragraph", "text": "5to año en licenciatura en ingeniería de software <i>(en tesis)</i>." },
+            "dateRange": "2021 - Presente"
+          },
+          {
+            "title": "Instituto Italiano Enrico Fermi",
+            "citations": [
+              { "label": "1", "href": "https://fermi.edu.pa" },
+              { "label": "2", "href": "./images/certificates/Diploma secundaria.webp" }
+            ],
+            "body": { "type": "paragraph", "text": "Bachiller en ciencias y letras con orientación en informática y contabilidad." },
+            "dateRange": "2015 - 2020"
+          }
+        ]
+      },
+      {
+        "key": "honores",
+        "title": "Honores",
+        "entries": [
+          {
+            "title": "Capítulo de honor en estudios universitarios",
+            "citations": [
+              { "label": "1", "href": "./images/certificates/Honor al merito 2024.webp" },
+              { "label": "2", "href": "./images/certificates/Honor al merito 2023.webp" }
+            ],
+            "body": { "type": "paragraph", "text": "Índice académico de 2.74/3.00 en 4.5 años de estudios universitarios en la UTP." },
+            "dateRange": "2021 - Presente"
+          },
+          {
+            "title": "Presidencia en Club Rotaract de Panamá",
+            "citations": [
+              { "label": "1", "href": "https://clubrotaractdepanama.com/" },
+              { "label": "2", "href": "./images/cv/Juramentacion Rotaract.jpeg" }
+            ],
+            "body": { "type": "paragraph", "text": "Liderazgo y administración de recursos en una ONG orientada a la labor en comunidades, actividades de voluntariado y proyectos de desarrollo sostenible." },
+            "dateRange": "06 / 2025 - Presente"
+          }
+        ]
+      },
+      {
+        "key": "experiencia",
+        "title": "Experiencia",
+        "entries": [
+          {
+            "title": "Análisis y procesamiento de datos en CID Gallup",
+            "citations": [
+              { "label": "1", "href": "http://www.cidgallup.com/" },
+              { "label": "2", "href": "./images/cv/Bienvenida Gallup.jpg" }
+            ],
+            "body": {
+              "type": "list",
+              "items": [
+                "Creación de visualizaciones dinámicas y reportes para clientes.",
+                "Procesamiento de múltiples datasets con diversas técnicas.",
+                "Creación de programas para la mejora en eficiencia de procesos recurrentes.",
+                "Participación en proyectos de investigación científica como analista de datos."
+              ]
+            },
+            "dateRange": "10 / 2024 - Presente"
+          },
+          {
+            "title": "Pasantía en Smithsonian Tropical Research Institute (STRI)",
+            "citations": [
+              { "label": "1", "href": "https://stri.si.edu" },
+              { "label": "2", "href": "./images/cv/Revista STRI.jpg" }
+            ],
+            "body": {
+              "type": "list",
+              "items": [
+                "Diseño UI/UX, desarrollo y administración de sitios web.",
+                "Desempeño en metodologías ágiles y colaboración entre equipos del departamento de IT."
+              ]
+            },
+            "dateRange": "08 / 2023 - 07 / 2024"
+          },
+          {
+            "title": "Doble participación en Jornadas de Iniciación Científica (JIC) SENACYT",
+            "citations": [
+              { "label": "1", "href": "./images/certificates/Gala cientifica 2024.webp" },
+              { "label": "2", "href": "./images/certificates/Finalista JIC Nacional 2024.webp" },
+              { "label": "3", "href": "./images/certificates/Finalista JIC UTP 2023.webp" },
+              { "label": "4", "href": "./images/cv/Flyer JIC 2024.jpg" }
+            ],
+            "body": {
+              "type": "list",
+              "items": [
+                "Desarrollo y documentación científica de dos proyectos independientes.",
+                "Desarrollo ágil de entornos de realidad virtual y modelado 3D.",
+                "Levantamiento de pruebas de usuario.",
+                "Presentación como finalistas a nivel nacional."
+              ]
+            },
+            "dateRange": "04 / 2023 - 10 / 2023, <br>04 / 2024 - 10 / 2024"
+          }
+        ]
+      },
+      {
+        "key": "habilidades",
+        "title": "Habilidades",
+        "entries": [
+          {
+            "title": "Lenguajes de Programación",
+            "body": {
+              "type": "list",
+              "items": [
+                "<b>Desarrollo:</b> Python, Java, C, C++.",
+                "<b>Sitios Web:</b> HTML, CSS, JavaScript, PHP, React."
+              ]
+            }
+          },
+          {
+            "title": "Herramientas informáticas",
+            "body": {
+              "type": "list",
+              "items": [
+                "<b>Procesamiento de datos:</b> Python, SPSS, Excel.",
+                "<b>Visualizaciones de datos:</b> PowerBI, PowerPoint.",
+                "<b>Diseño general:</b> Canvas, PowerPoint.",
+                "<b>Diseño UI/UX:</b> Figma.",
+                "<b>Bases de datos:</b> SQL Server, MySQL, Excel.",
+                "<b>Desarrollo web:</b> WordPress, Drupal.",
+                "<b>Infraestructura en la nube:</b> AWS."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "key": "idiomas",
+        "title": "Idiomas",
+        "entries": [
+          {
+            "body": {
+              "type": "list",
+              "items": [
+                "Español <i>(nativo)</i>.",
+                "Inglés <i>(intermedio - alto)</i>.",
+                "Italiano <i>(intermedio)</i>."
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "name": "Luis Eduardo Rivera Rodríguez",
+    "miniTitle": "Venezuelan with residency in Panama",
+    "email": "lerrgo@outlook.com",
+    "phone": "(+507) 6127-1348",
+    "pdfUrl": "./docs/CV - Luis Rivera (EN).pdf",
+    "sections": [
+      {
+        "key": "educacion",
+        "title": "Education",
+        "entries": [
+          {
+            "title": "Universidad Tecnológica de Panamá (UTP)",
+            "citations": [{ "label": "1", "href": "https://utp.ac.pa/" }],
+            "body": { "type": "paragraph", "text": "5th year of bachelor’s in software engineering <i>(on thesis)</i>." },
+            "dateRange": "2021 - Present"
+          },
+          {
+            "title": "Instituto Italiano Enrico Fermi",
+            "citations": [
+              { "label": "1", "href": "https://fermi.edu.pa" },
+              { "label": "2", "href": "./images/certificates/Diploma secundaria.webp" }
+            ],
+            "body": { "type": "paragraph", "text": "Highschool diploma on science and letters with orientation in computer science and accounting." },
+            "dateRange": "2015 - 2020"
+          }
+        ]
+      },
+      {
+        "key": "honores",
+        "title": "Honors",
+        "entries": [
+          {
+            "title": "Honorary chapter in university studies",
+            "citations": [
+              { "label": "1", "href": "./images/certificates/Honor al merito 2024.webp" },
+              { "label": "2", "href": "./images/certificates/Honor al merito 2023.webp" }
+            ],
+            "body": { "type": "paragraph", "text": "Academic index of 2.74/3.00 in 4.5 years of university studies at UTP." },
+            "dateRange": "2021 - Present"
+          },
+          {
+            "title": "Presidency of the Rotaract Club of Panama",
+            "citations": [
+              { "label": "1", "href": "https://clubrotaractdepanama.com/" },
+              { "label": "2", "href": "./images/cv/Juramentacion Rotaract.jpeg" }
+            ],
+            "body": { "type": "paragraph", "text": "Leadership and resource management in an NGO focused on community work, volunteer activities, and sustainable development projects." },
+            "dateRange": "06 / 2025 - Present"
+          }
+        ]
+      },
+      {
+        "key": "experiencia",
+        "title": "Experience",
+        "entries": [
+          {
+            "title": "Data Analysis and Processing at CID Gallup",
+            "citations": [
+              { "label": "1", "href": "http://www.cidgallup.com/" },
+              { "label": "2", "href": "./images/cv/Bienvenida Gallup.jpg" }
+            ],
+            "body": {
+              "type": "list",
+              "items": [
+                "Creation of dynamic visualizations and client reports.",
+                "Processing of multiple datasets using various techniques.",
+                "Development of programs to improve the efficiency of recurring processes.",
+                "Participation in scientific research projects as a data analyst."
+              ]
+            },
+            "dateRange": "10 / 2024 - Present"
+          },
+          {
+            "title": "Internship at Smithsonian Tropical Research Institute (STRI)",
+            "citations": [
+              { "label": "1", "href": "https://stri.si.edu" },
+              { "label": "2", "href": "./images/cv/Revista STRI.jpg" }
+            ],
+            "body": {
+              "type": "list",
+              "items": [
+                "UI/UX design, development, and administration of websites.",
+                "Experience with agile methodologies and cross-team collaboration within the IT department."
+              ]
+            },
+            "dateRange": "08 / 2023 - 07 / 2024"
+          },
+          {
+            "title": "Double Participation in Scientific Initiation Conferences (JIC) SENACYT",
+            "citations": [
+              { "label": "1", "href": "./images/certificates/Gala cientifica 2024.webp" },
+              { "label": "2", "href": "./images/certificates/Finalista JIC Nacional 2024.webp" },
+              { "label": "3", "href": "./images/certificates/Finalista JIC UTP 2023.webp" },
+              { "label": "4", "href": "./images/cv/Flyer JIC 2024.jpg" }
+            ],
+            "body": {
+              "type": "list",
+              "items": [
+                "Development and scientific documentation of two independent projects.",
+                "Agile development of virtual reality environments and 3D modeling.",
+                "Conducting user testing.",
+                "Presentation as national finalists."
+              ]
+            },
+            "dateRange": "04 / 2023 - 10 / 2023, <br>04 / 2024 - 10 / 2024"
+          }
+        ]
+      },
+      {
+        "key": "habilidades",
+        "title": "Skills",
+        "entries": [
+          {
+            "title": "Programming languages",
+            "body": {
+              "type": "list",
+              "items": [
+                "<b>Development:</b> Python, Java, C, C++.",
+                "<b>Websites:</b> HTML, CSS, JavaScript, PHP, React."
+              ]
+            }
+          },
+          {
+            "title": "Computer tools",
+            "body": {
+              "type": "list",
+              "items": [
+                "<b>Data processing:</b> Python, SPSS, Excel.",
+                "<b>Data visualization:</b> PowerBI, PowerPoint.",
+                "<b>Design in general:</b> Canvas, PowerPoint.",
+                "<b>UI/UX design:</b> Figma.",
+                "<b>Data base:</b> SQL Server, MySQL, Excel.",
+                "<b>Web development:</b> WordPress, Drupal.",
+                "<b>Cloud infrastructure:</b> AWS."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "key": "idiomas",
+        "title": "Languages",
+        "entries": [
+          {
+            "body": {
+              "type": "list",
+              "items": [
+                "Spanish <i>(native)</i>.",
+                "English <i>(high intermediate)</i>.",
+                "Italian <i>(intermediate)</i>."
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
