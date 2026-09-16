@@ -1,26 +1,42 @@
 {
   "diplomas": [
-    { "image": "./images/certificates/Diploma secundaria.webp" }
+    {
+      "image": "./images/certificates/Diploma secundaria.webp"
+    }
   ],
   "certificates": [
-    { "image": "./images/certificates/Honor al merito 2024.webp" },
-    { "image": "./images/certificates/Honor al merito 2023.webp" },
-    { "image": "./images/certificates/Gala cientifica 2024.webp" },
-    { "image": "./images/certificates/Finalista JIC Nacional 2024.webp" },
-    { "image": "./images/certificates/Finalista JIC UTP 2024.webp" },
-    { "image": "./images/certificates/Finalista JIC UTP 2023.webp" },
-    { "image": "./images/certificates/ICERI 2024.webp" },
-    { "image": "./images/certificates/Foro iberoamericano 2023.webp" },
-    { "image": "./images/certificates/V congreso mundial.webp" },
-    { "image": "./images/certificates/Economia plateada.webp" },
-    { "image": "./images/certificates/Coil.webp" },
-    { "image": "./images/certificates/Instituto Rotaract 2024.webp" },
-    { "image": "./images/certificates/Rotary presentacion.webp" },
-    { "image": "./images/certificates/Cuadro de honor XI.webp" },
-    { "image": "./images/certificates/Cuadro de honor X.webp" },
-    { "image": "./images/certificates/Cuadro de honor VIII.webp" },
-    { "image": "./images/certificates/Concurso interno matematicas IX.webp" },
-    { "image": "./images/certificates/Comprension lectora Don Bosco.webp" },
-    { "image": "./images/certificates/Olimpiadas internas de fisica X.webp" }
+    {
+      "image": "./images/certificates/Honor al merito 2024.webp"
+    },
+    {
+      "image": "./images/certificates/Honor al merito 2023.webp"
+    },
+    {
+      "image": "./images/certificates/Gala cientifica 2024.webp"
+    },
+    {
+      "image": "./images/certificates/Finalista JIC Nacional 2024.webp"
+    },
+    {
+      "image": "./images/certificates/Finalista JIC UTP 2024.webp"
+    },
+    {
+      "image": "./images/certificates/Finalista JIC UTP 2023.webp"
+    },
+    {
+      "image": "./images/certificates/ICERI 2024.webp"
+    },
+    {
+      "image": "./images/certificates/Foro iberoamericano 2023.webp"
+    },
+    {
+      "image": "./images/certificates/V congreso mundial.webp"
+    },
+    {
+      "image": "./images/certificates/Economia plateada.webp"
+    },
+    {
+      "image": "./images/certificates/Coil.webp"
+    }
   ]
 }

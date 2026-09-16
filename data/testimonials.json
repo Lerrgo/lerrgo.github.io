@@ -2,7 +2,10 @@
   {
     "id": "kenji-contreras",
     "image": "./images/people/Kenji.jpg",
-    "link": { "iconSrc": "./images/icons/ui/ResearchGate.png", "href": "https://www.researchgate.net/profile/Kenji-Contreras" },
+    "link": {
+      "iconSrc": "./images/icons/ui/ResearchGate.png",
+      "href": "https://www.researchgate.net/profile/Kenji-Contreras"
+    },
     "es": {
       "name": "Kenji Contreras",
       "charge": "Analista de Datos en CID Gallup",
@@ -23,7 +26,10 @@
   {
     "id": "lorena-chanis",
     "image": "./images/people/Lorena.jpg",
-    "link": { "iconSrc": "./images/icons/ui/icon-linkedin.png", "href": "https://www.linkedin.com/in/lorena-chanis-9ba568224/" },
+    "link": {
+      "iconSrc": "./images/icons/ui/icon-linkedin.png",
+      "href": "https://www.linkedin.com/in/lorena-chanis-9ba568224/"
+    },
     "es": {
       "name": "Lorena Chanis",
       "charge": "Gerente de Comunicación Regional en CID Gallup",
@@ -40,23 +46,26 @@
     }
   },
   {
-    "id": "jose-barcenas",
-    "image": "./images/people/Barcenas.jpg",
-    "link": { "iconSrc": "./images/icons/ui/icon-linkedin.png", "href": "https://www.linkedin.com/in/jose-barcenas507/" },
+    "id": "johann-gonzalez",
+    "image": "./images/people/Johann.jpg",
+    "link": {
+      "iconSrc": "./images/icons/ui/icon-linkedin.png",
+      "href": "https://www.linkedin.com/in/johanngonzalez/?skipRedirect=true"
+    },
     "es": {
-      "name": "José Barcenas",
-      "charge": "Coordinador Regional de Validación en CID Gallup",
+      "name": "Johann González",
+      "charge": "Jefe de Plataformas Digitales en STRI",
       "paragraphs": [
-        "Desde que conocí a Luis Rivera, ha sido una persona clave en mi desarrollo profesional. Luis no solo me enseñó a manejar herramientas como SPSS y programación, sino que también ha sido una fuente constante de apoyo y motivación (Siempre que puede te ayuda incluso cuando está muy ocupado).",
-        "Hoy puedo decir con seguridad que ya no lo considero únicamente un compañero de trabajo, sino un verdadero colega y un gran amigo, con quien me enorgullece haber compartido esta etapa de mi vida laboral."
+        "Tuve el placer de supervisar a Luis durante su pasantía en el Smithsonian Tropical Research Institute y  destaca como un profesional en crecimiento con un enorme potencial. Desde el primer día mostró una increíble disposición para aprender, enfrentando cada desafío con entusiasmo y curiosidad. Luis posee una gran capacidad para adquirir nuevas habilidades rápidamente. Su habilidad para adaptarse a diferentes proyectos de diseño y desarrollo web lo perfila como un futuro full-stack developer con una base muy prometedora.",
+        "Recomiendo a Luis sin dudarlo, tanto por su ética de trabajo como por su capacidad de aprender y contribuir en equipos de desarrollo web."
       ]
     },
     "en": {
-      "name": "José Barcenas",
-      "charge": "Regional Validation Coordinator at CID Gallup",
+      "name": "Johann González",
+      "charge": "Head of Digital Platforms at STRI",
       "paragraphs": [
-        "Since I met Luis Rivera, he has been a key figure in my professional development. Luis not only taught me how to use tools like SPSS and programming, but he has also been a constant source of support and motivation (He always helps you, even when he's very busy).",
-        "Today, I can confidently say that I no longer consider him just a coworker, but a true colleague and a great friend, with whom I am proud to have shared this phase of my professional life."
+        "I had the pleasure of supervising Luis during his internship at the Smithsonian Tropical Research Institute, where he stood out as a growing professional with tremendous potential. From day one, he demonstrated an incredible willingness to learn, approaching every challenge with enthusiasm and curiosity. Luis has a strong ability to quickly acquire new skills. His adaptability across different web design and development projects positions him as a future full-stack developer with a very promising foundation.",
+        "I highly recommend Luis, both for his strong work ethic and for his ability to learn and contribute effectively within web development teams."
       ]
     }
   }
