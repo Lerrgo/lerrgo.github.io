@@ -1,0 +1,327 @@
+.diagrams {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+  min-width: 0;
+  overflow-y: auto;
+}
+
+.diagrams__bar {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 20px;
+  border-bottom: 1px solid var(--line);
+}
+
+.diagrams__picker {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  margin-right: auto;
+}
+
+.diagrams__picker-label {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.diagrams__select {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  width: 300px;
+  max-width: 100%;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--btn-fill);
+  box-shadow: var(--btn-shine);
+}
+
+.diagrams__dot {
+  position: absolute;
+  left: 14px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--c);
+  pointer-events: none;
+}
+
+.diagrams__select-input {
+  flex: 1;
+  min-width: 0;
+  width: 0;
+  min-height: 44px;
+  padding: 0 40px 0 14px;
+  border: 0;
+  background: none;
+  color: var(--text);
+  font: inherit;
+  font-size: 14px;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.diagrams__dot + .diagrams__select-input {
+  padding-left: 32px;
+}
+
+.diagrams__select svg {
+  position: absolute;
+  right: 12px;
+  color: var(--muted);
+  pointer-events: none;
+}
+
+.diagrams__new {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex: none;
+}
+
+.diagrams__note {
+  margin: 0;
+  padding: 8px 20px;
+  border-bottom: 1px solid var(--line);
+  font-size: 13px;
+  color: var(--amber);
+}
+
+.diagrams__empty {
+  margin: 48px auto 0;
+  padding: 0 20px;
+  max-width: 420px;
+  text-align: center;
+  color: var(--muted);
+}
+
+.diagrams__list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 18px;
+  margin: 0;
+  padding: 20px;
+  list-style: none;
+}
+
+.diagram-card {
+  position: relative;
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--card-fill);
+  transition: opacity 220ms var(--ease-out), transform 220ms var(--ease-out);
+}
+
+.diagram-card.is-leaving {
+  opacity: 0;
+  transform: translateX(-28px);
+  pointer-events: none;
+}
+
+.diagram-card__open {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius);
+  background: none;
+  color: var(--text);
+  text-align: left;
+  transition: transform var(--dur) var(--ease-in);
+}
+
+.diagram-card__open:active {
+  transform: scale(0.985);
+}
+
+.diagram-card__thumb {
+  display: block;
+  width: 100%;
+  height: 0;
+  padding-bottom: 62.5%;
+  border-bottom: 1px solid var(--line);
+  border-radius: var(--radius) var(--radius) 0 0;
+  background: var(--thumb-fill);
+  position: relative;
+  overflow: hidden;
+}
+
+.diagram-card__thumb svg {
+  position: absolute;
+  inset: 10px;
+  width: calc(100% - 20px);
+  height: calc(100% - 20px);
+}
+
+.diagram-card__thumb-empty {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-family: var(--font-mono);
+  font-size: var(--fs-meta);
+  color: var(--muted);
+}
+
+.dg-mini__edge {
+  stroke: var(--dg-edge);
+  stroke-width: 1.5;
+  vector-effect: non-scaling-stroke;
+}
+
+.dg-mini__node {
+  fill: var(--dg-node-fill);
+  stroke: var(--dg-node-line);
+  stroke-width: 1.5;
+  vector-effect: non-scaling-stroke;
+}
+
+.dg-mini__node--estado {
+  stroke: var(--dg-start-line);
+}
+
+.dg-mini__node--inicio,
+.dg-mini__dot {
+  fill: var(--text);
+  stroke: none;
+}
+
+.dg-mini__node--fin {
+  fill: none;
+  stroke: none;
+}
+
+.dg-mini__ring {
+  fill: none;
+  stroke: var(--text);
+  stroke-width: 1.5;
+  vector-effect: non-scaling-stroke;
+}
+
+.dg-mini__node--actor {
+  fill: none;
+}
+
+.dg-mini__node--actor path,
+.dg-mini__node--actor circle {
+  vector-effect: non-scaling-stroke;
+}
+
+.diagram-card__info {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+  padding: 12px 52px 14px 14px;
+}
+
+.diagram-card__title {
+  overflow: hidden;
+  font-size: var(--fs-body);
+  font-weight: 500;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.diagram-card__meta {
+  overflow: hidden;
+  font-family: var(--font-mono);
+  font-size: var(--fs-meta);
+  color: var(--muted);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.diagram-card__delete {
+  position: absolute;
+  right: 4px;
+  bottom: 6px;
+}
+
+.diagram-card__more {
+  position: absolute;
+  right: 48px;
+  bottom: 6px;
+}
+
+.diagram-card__info {
+  padding-right: 96px;
+}
+
+.template-card--diagram {
+  padding: 0;
+  overflow: hidden;
+}
+
+.template-card--diagram .template-card__name {
+  padding: 10px 14px 12px;
+}
+
+.diagram-card__delete:active {
+  color: var(--danger);
+}
+
+.btn-danger {
+  min-height: 44px;
+  padding: 0 18px;
+  border: 1px solid var(--danger-line);
+  border-radius: var(--radius-sm);
+  background: linear-gradient(180deg, var(--danger-fill) 0%, var(--danger-fill-deep) 100%);
+  box-shadow: var(--btn-shine);
+  color: var(--danger);
+  font-weight: 600;
+}
+
+.btn-danger:active {
+  transform: scale(0.98);
+}
+
+.confirm__body {
+  margin: 0 0 16px;
+  color: var(--muted);
+}
+
+.confirm__actions {
+  justify-content: space-between;
+}
+
+.sheet__name {
+  color: var(--accent);
+}
+
+.front-head__diagrams {
+  flex: none;
+  margin-left: 4px;
+  padding: 0 8px;
+  color: var(--accent);
+}
+
+@media (max-width: 700px) {
+  .diagrams__bar {
+    padding: 10px 16px;
+  }
+
+  .diagrams__picker {
+    flex: 1;
+    margin-right: 0;
+  }
+
+  .diagrams__select {
+    flex: 1;
+    width: auto;
+  }
+
+  .diagrams__list {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+    padding: 16px;
+  }
+}

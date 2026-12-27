@@ -1,0 +1,56 @@
+/* La cinta vive en la franja que la app ya reserva para la barra de estado, así no tapa ningún control. */
+:root {
+  --statusbar-h: 36px;
+}
+
+body::after {
+  background-color: var(--bg-deep);
+}
+
+.demo-cinta {
+  position: fixed;
+  top: 4px;
+  left: 50%;
+  z-index: 130;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 27px;
+  padding: 0 4px 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+  font-size: 12px;
+  line-height: 1;
+  color: var(--text-soft);
+  white-space: nowrap;
+  transform: translateX(-50%);
+}
+
+.demo-cinta a {
+  display: flex;
+  align-items: center;
+  height: 25px;
+  padding: 0 10px;
+  border-radius: 12px;
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.demo-cinta a:hover {
+  text-decoration: underline;
+}
+
+.demo-no {
+  display: inline-block;
+  padding: 4px 10px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* Con un título largo, en el teléfono la barra del editor se salía de la pantalla. */
+.dg-editor {
+  grid-template-columns: minmax(0, 1fr);
+}

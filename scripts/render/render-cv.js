@@ -72,6 +72,7 @@ export async function renderCV(lang) {
     if (miniTitleEl) miniTitleEl.innerHTML = `${cv.miniTitle} / <a href="mailto:${cv.email}" target="_blank">${cv.email}</a> / ${cv.phone}`;
     if (pdfLink) pdfLink.href = cv.pdfUrl;
 
-    root.innerHTML = cv.sections.map(sectionHTML).join('');
+    const profile = cv.profile ? `<p class="cv-profile">${cv.profile}</p>` : '';
+    root.innerHTML = profile + cv.sections.map(sectionHTML).join('');
     if (window.initSectionNav) window.initSectionNav();
 }

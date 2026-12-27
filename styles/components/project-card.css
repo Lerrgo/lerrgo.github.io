@@ -49,6 +49,7 @@
 .project-button {
     display: flex;
     justify-content: end;
+    gap: var(--lvl2);
 }
 
 .project-button .primary-button-icon img {

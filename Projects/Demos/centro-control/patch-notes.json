@@ -1,0 +1,23 @@
+{
+  "max_versions": 10,
+  "versions": [
+    {
+      "version": "Demo",
+      "title": "Mejoras de interfaz",
+      "notes": [
+        {
+          "type": "nuevo",
+          "text": "Tema claro y oscuro en todas las pantallas; el sistema recuerda el último que eligió."
+        },
+        {
+          "type": "mejora",
+          "text": "El buscador del encabezado (Ctrl+K) abre un proyecto directamente en Validación o en Cuotas."
+        },
+        {
+          "type": "mejora",
+          "text": "Tarjetas más compactas y legibles en el teléfono."
+        }
+      ]
+    }
+  ]
+}

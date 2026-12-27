@@ -20,7 +20,7 @@
         "label": "Programación",
         "paragraphs": [
           "Mis habilidades de programación abarcan diversos lenguajes, lo que me permite adaptarme a diferentes contextos y necesidades. Destaco en <b>Python</b>, que utilizo principalmente para el análisis de datos y la creación de programas orientados a la <b>automatización de procesos</b>, optimizando tiempos y asegurando eficiencia.",
-          "En el ámbito del desarrollo web, manejo la triada <b>HTML, CSS y JavaScript</b>, complementada con <b>PHP</b>, lo que me permite diseñar y programar aplicaciones web funcionales. A este conocimiento se suma mi experiencia en el manejo de <b>bases de datos SQL</b> y <b>NoSQL</b>, tomando en cuenta temas de escalabilidad y seguridad.",
+          "En el ámbito del desarrollo web, manejo la triada <b>HTML, CSS y JavaScript</b>, complementada con <b>PHP</b>, lo que me permite diseñar y programar aplicaciones web funcionales. En proyectos recientes uso <b>TypeScript</b> y <b>React</b> en el frontend, <b>FastAPI</b> y <b>PostgreSQL</b> en el backend y <b>Git</b> para el control de versiones. A este conocimiento se suma mi experiencia en el manejo de <b>bases de datos SQL</b> y <b>NoSQL</b>, tomando en cuenta temas de escalabilidad y seguridad.",
           "Asimismo, he trabajado con <b>Java</b> para el desarrollo de aplicaciones básicas y con <b>C++</b>, especialmente en la programación de físicas aplicadas a entornos de <b>realidad virtual</b>."
         ],
         "images": [
@@ -30,7 +30,12 @@
           { "src": "./images/icons/tech/JavaScript.png", "label": "JavaScript" },
           { "src": "./images/icons/tech/PHP.png", "label": "PHP" },
           { "src": "./images/icons/tech/Java.png", "label": "Java" },
-          { "src": "./images/icons/tech/Cpp.png", "label": "C++" }
+          { "src": "./images/icons/tech/Cpp.png", "label": "C++" },
+          { "src": "./images/icons/tech/TypeScript.png", "label": "TypeScript" },
+          { "src": "./images/icons/tech/React.png", "label": "React" },
+          { "src": "./images/icons/tech/FastAPI.png", "label": "FastAPI" },
+          { "src": "./images/icons/tech/PostgreSQL.png", "label": "PostgreSQL" },
+          { "src": "./images/icons/tech/Git.png", "label": "Git" }
         ]
       },
       {
@@ -72,7 +77,7 @@
         "label": "Programming",
         "paragraphs": [
           "My programming skills cover several languages, allowing me to adapt to different contexts and needs. I specialize in <b>Python</b>, which I mainly use for data analysis and creating programs focused on <b>process automation</b>, optimizing time and ensuring efficiency.",
-          "In web development, I use the triad of <b>HTML, CSS, and JavaScript</b>, complemented with <b>PHP</b>, which enables me to design and program functional web applications. This knowledge is complemented by my experience with <b>SQL</b> and <b>NoSQL databases</b>, considering scalability and security.",
+          "In web development, I use the triad of <b>HTML, CSS, and JavaScript</b>, complemented with <b>PHP</b>, which enables me to design and program functional web applications. In recent projects I use <b>TypeScript</b> and <b>React</b> on the front end, <b>FastAPI</b> and <b>PostgreSQL</b> on the back end, and <b>Git</b> for version control. This knowledge is complemented by my experience with <b>SQL</b> and <b>NoSQL databases</b>, considering scalability and security.",
           "I have also worked with <b>Java</b> for basic application development and with <b>C++</b>, especially for physics programming in <b>virtual reality</b> environments."
         ],
         "images": [
@@ -82,7 +87,12 @@
           { "src": "./images/icons/tech/JavaScript.png", "label": "JavaScript" },
           { "src": "./images/icons/tech/PHP.png", "label": "PHP" },
           { "src": "./images/icons/tech/Java.png", "label": "Java" },
-          { "src": "./images/icons/tech/Cpp.png", "label": "C++" }
+          { "src": "./images/icons/tech/Cpp.png", "label": "C++" },
+          { "src": "./images/icons/tech/TypeScript.png", "label": "TypeScript" },
+          { "src": "./images/icons/tech/React.png", "label": "React" },
+          { "src": "./images/icons/tech/FastAPI.png", "label": "FastAPI" },
+          { "src": "./images/icons/tech/PostgreSQL.png", "label": "PostgreSQL" },
+          { "src": "./images/icons/tech/Git.png", "label": "Git" }
         ]
       },
       {

@@ -1,0 +1,1 @@
+import{t as e}from"./vendor-react-mRg2Ql6-.js";var t=e();function n({icon:e,tone:n}){return(0,t.jsxs)(`span`,{className:`kpi-decor`,style:{"--kpi-tone":n},"aria-hidden":`true`,children:[(0,t.jsx)(`span`,{className:`kpi-blob kpi-blob-a`}),(0,t.jsx)(`span`,{className:`kpi-blob kpi-blob-b`}),(0,t.jsx)(e,{className:`kpi-mark`,strokeWidth:1.5})]})}export{n as t};

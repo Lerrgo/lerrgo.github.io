@@ -15,10 +15,24 @@ if (overlay) {
         if (!canHover && overlayHolo) overlayHolo.classList.add('is-orbiting');
     });
 
-    overlay.addEventListener('click', (e) => {
-        if (e.target !== overlay) return;
+    function closeZoom() {
         overlay.classList.remove('active');
         overlayImg.src = '';
         if (overlayHolo) overlayHolo.classList.remove('is-orbiting');
+    }
+
+    overlay.addEventListener('click', (e) => {
+        if (e.target === overlay) closeZoom();
+    });
+
+    // En captura y sin propagar: un Escape cierra solo la imagen, no el modal que esté detrás.
+    document.addEventListener('keydown', (e) => {
+        if (e.key !== 'Escape' || !overlay.classList.contains('active')) return;
+        e.stopImmediatePropagation();
+        closeZoom();
+    }, true);
+
+    window.addEventListener('popstate', () => {
+        if (overlay.classList.contains('active')) closeZoom();
     });
 }

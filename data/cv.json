@@ -5,6 +5,7 @@
     "email": "lerrgo@outlook.com",
     "phone": "(+507) 6127-1348",
     "pdfUrl": "./docs/CV - Luis Rivera (ES).pdf",
+    "profile": "Ingeniero de software y analista de datos. En CID Gallup desarrollo herramientas web internas, automatizo flujos de trabajo, proceso y analizo datos de estudios de opinión pública y de mercado.",
     "sections": [
       {
         "key": "educacion",
@@ -13,8 +14,8 @@
           {
             "title": "Universidad Tecnológica de Panamá (UTP)",
             "citations": [{ "label": "1", "href": "https://utp.ac.pa/" }],
-            "body": { "type": "paragraph", "text": "5to año en licenciatura en ingeniería de software <i>(en tesis)</i>." },
-            "dateRange": "2021 - Presente"
+            "body": { "type": "paragraph", "text": "Licenciatura en Ingeniería de Software." },
+            "dateRange": "2021 - 2026"
           },
           {
             "title": "Instituto Italiano Enrico Fermi",
@@ -38,7 +39,7 @@
               { "label": "2", "href": "./images/certificates/Honor al merito 2023.webp" }
             ],
             "body": { "type": "paragraph", "text": "Índice académico de 2.74/3.00 en 4.5 años de estudios universitarios en la UTP." },
-            "dateRange": "2021 - Presente"
+            "dateRange": "2021 - 2025"
           },
           {
             "title": "Presidencia en Club Rotaract de Panamá",
@@ -64,10 +65,10 @@
             "body": {
               "type": "list",
               "items": [
-                "Creación de visualizaciones dinámicas y reportes para clientes.",
-                "Procesamiento de múltiples datasets con diversas técnicas.",
-                "Creación de programas para la mejora en eficiencia de procesos recurrentes.",
-                "Participación en proyectos de investigación científica como analista de datos."
+                "Diseñé y desarrollé, como único programador, herramientas web internas de gestión, validación de calidad de campo y análisis de datos, empleadas por distintos equipos de la empresa en 7 países.",
+                "Participo como analista de datos en estudios de opinión pública y de mercado a nivel nacional y regional.",
+                "Reduje tiempos de trabajo y mejoré la productividad del equipo y la calidad de los datos con herramientas nuevas que hoy son de uso cotidiano e indispensable.",
+                "Proceso múltiples <i>datasets</i> y creo dashboards interactivos y reportes para clientes."
               ]
             },
             "dateRange": "10 / 2024 - Presente"
@@ -81,8 +82,8 @@
             "body": {
               "type": "list",
               "items": [
-                "Diseño UI/UX, desarrollo y administración de sitios web.",
-                "Desempeño en metodologías ágiles y colaboración entre equipos del departamento de IT."
+                "Diseñé la UI/UX de sitios web, los desarrollé y los administré.",
+                "Trabajé con metodologías ágiles y colaboré con equipos del departamento de IT."
               ]
             },
             "dateRange": "08 / 2023 - 07 / 2024"
@@ -98,10 +99,10 @@
             "body": {
               "type": "list",
               "items": [
-                "Desarrollo y documentación científica de dos proyectos independientes.",
-                "Desarrollo ágil de entornos de realidad virtual y modelado 3D.",
-                "Levantamiento de pruebas de usuario.",
-                "Presentación como finalistas a nivel nacional."
+                "Desarrollé y documenté, en equipo, dos proyectos científicos independientes.",
+                "Creé entornos de realidad virtual y modelos 3D con metodología ágil.",
+                "Realicé pruebas con usuarios.",
+                "Presentamos los proyectos como finalistas: final de la UTP (2023) y final nacional (2024)."
               ]
             },
             "dateRange": "04 / 2023 - 10 / 2023, <br>04 / 2024 - 10 / 2024"
@@ -119,7 +120,7 @@
               "type": "list",
               "items": [
                 "<b>Desarrollo:</b> Python, Java, C, C++.",
-                "<b>Sitios Web:</b> HTML, CSS, JavaScript, PHP, React."
+                "<b>Sitios Web:</b> HTML, CSS, JavaScript, TypeScript, PHP, React."
               ]
             }
           },
@@ -129,11 +130,12 @@
               "type": "list",
               "items": [
                 "<b>Procesamiento de datos:</b> Python, SPSS, Excel.",
-                "<b>Visualizaciones de datos:</b> PowerBI, PowerPoint.",
-                "<b>Diseño general:</b> Canvas, PowerPoint.",
+                "<b>Visualizaciones de datos:</b> Power BI, PowerPoint.",
+                "<b>Diseño general:</b> Canva, PowerPoint.",
                 "<b>Diseño UI/UX:</b> Figma.",
-                "<b>Bases de datos:</b> SQL Server, MySQL, Excel.",
-                "<b>Desarrollo web:</b> WordPress, Drupal.",
+                "<b>Bases de datos:</b> PostgreSQL, SQL Server, MySQL, Excel.",
+                "<b>Desarrollo web:</b> FastAPI, WordPress, Drupal.",
+                "<b>Control de versiones:</b> Git.",
                 "<b>Infraestructura en la nube:</b> AWS."
               ]
             }
@@ -161,10 +163,11 @@
   },
   "en": {
     "name": "Luis Eduardo Rivera Rodríguez",
-    "miniTitle": "Venezuelan with residency in Panama",
+    "miniTitle": "Venezuelan resident in Panama",
     "email": "lerrgo@outlook.com",
     "phone": "(+507) 6127-1348",
     "pdfUrl": "./docs/CV - Luis Rivera (EN).pdf",
+    "profile": "Software engineer and data analyst. At CID Gallup I build internal web tools, automate workflows, and process and analyze data from public opinion and market studies.",
     "sections": [
       {
         "key": "educacion",
@@ -173,8 +176,8 @@
           {
             "title": "Universidad Tecnológica de Panamá (UTP)",
             "citations": [{ "label": "1", "href": "https://utp.ac.pa/" }],
-            "body": { "type": "paragraph", "text": "5th year of bachelor’s in software engineering <i>(on thesis)</i>." },
-            "dateRange": "2021 - Present"
+            "body": { "type": "paragraph", "text": "Bachelor’s degree in Software Engineering." },
+            "dateRange": "2021 - 2026"
           },
           {
             "title": "Instituto Italiano Enrico Fermi",
@@ -182,7 +185,7 @@
               { "label": "1", "href": "https://fermi.edu.pa" },
               { "label": "2", "href": "./images/certificates/Diploma secundaria.webp" }
             ],
-            "body": { "type": "paragraph", "text": "Highschool diploma on science and letters with orientation in computer science and accounting." },
+            "body": { "type": "paragraph", "text": "High school diploma in science and letters with a focus on computer science and accounting." },
             "dateRange": "2015 - 2020"
           }
         ]
@@ -192,13 +195,13 @@
         "title": "Honors",
         "entries": [
           {
-            "title": "Honorary chapter in university studies",
+            "title": "Academic honor roll (Capítulo de Honor)",
             "citations": [
               { "label": "1", "href": "./images/certificates/Honor al merito 2024.webp" },
               { "label": "2", "href": "./images/certificates/Honor al merito 2023.webp" }
             ],
             "body": { "type": "paragraph", "text": "Academic index of 2.74/3.00 in 4.5 years of university studies at UTP." },
-            "dateRange": "2021 - Present"
+            "dateRange": "2021 - 2025"
           },
           {
             "title": "Presidency of the Rotaract Club of Panama",
@@ -224,10 +227,10 @@
             "body": {
               "type": "list",
               "items": [
-                "Creation of dynamic visualizations and client reports.",
-                "Processing of multiple datasets using various techniques.",
-                "Development of programs to improve the efficiency of recurring processes.",
-                "Participation in scientific research projects as a data analyst."
+                "Designed and developed, as the sole programmer, internal web tools for management, fieldwork quality validation and data analysis, used by different teams across the company in 7 countries.",
+                "Work as a data analyst on national and regional public opinion and market studies.",
+                "Cut working times and improved team productivity and data quality with new tools that are now indispensable in everyday work.",
+                "Process multiple datasets and create interactive dashboards and reports for clients."
               ]
             },
             "dateRange": "10 / 2024 - Present"
@@ -241,14 +244,14 @@
             "body": {
               "type": "list",
               "items": [
-                "UI/UX design, development, and administration of websites.",
-                "Experience with agile methodologies and cross-team collaboration within the IT department."
+                "Designed, developed, and administered websites, including UI/UX.",
+                "Worked with agile methodologies and collaborated with teams in the IT department."
               ]
             },
             "dateRange": "08 / 2023 - 07 / 2024"
           },
           {
-            "title": "Double Participation in Scientific Initiation Conferences (JIC) SENACYT",
+            "title": "Two-time participant, SENACYT Scientific Initiation Conference (JIC)",
             "citations": [
               { "label": "1", "href": "./images/certificates/Gala cientifica 2024.webp" },
               { "label": "2", "href": "./images/certificates/Finalista JIC Nacional 2024.webp" },
@@ -258,10 +261,10 @@
             "body": {
               "type": "list",
               "items": [
-                "Development and scientific documentation of two independent projects.",
-                "Agile development of virtual reality environments and 3D modeling.",
-                "Conducting user testing.",
-                "Presentation as national finalists."
+                "Developed and documented, as part of a team, two independent scientific projects.",
+                "Created virtual reality environments and 3D models using agile development.",
+                "Ran user tests.",
+                "Presented the projects as team finalists: UTP final (2023) and national final (2024)."
               ]
             },
             "dateRange": "04 / 2023 - 10 / 2023, <br>04 / 2024 - 10 / 2024"
@@ -279,7 +282,7 @@
               "type": "list",
               "items": [
                 "<b>Development:</b> Python, Java, C, C++.",
-                "<b>Websites:</b> HTML, CSS, JavaScript, PHP, React."
+                "<b>Websites:</b> HTML, CSS, JavaScript, TypeScript, PHP, React."
               ]
             }
           },
@@ -289,11 +292,12 @@
               "type": "list",
               "items": [
                 "<b>Data processing:</b> Python, SPSS, Excel.",
-                "<b>Data visualization:</b> PowerBI, PowerPoint.",
-                "<b>Design in general:</b> Canvas, PowerPoint.",
+                "<b>Data visualization:</b> Power BI, PowerPoint.",
+                "<b>General design:</b> Canva, PowerPoint.",
                 "<b>UI/UX design:</b> Figma.",
-                "<b>Data base:</b> SQL Server, MySQL, Excel.",
-                "<b>Web development:</b> WordPress, Drupal.",
+                "<b>Databases:</b> PostgreSQL, SQL Server, MySQL, Excel.",
+                "<b>Web development:</b> FastAPI, WordPress, Drupal.",
+                "<b>Version control:</b> Git.",
                 "<b>Cloud infrastructure:</b> AWS."
               ]
             }

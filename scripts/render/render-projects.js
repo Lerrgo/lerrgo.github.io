@@ -1,5 +1,6 @@
 import { loadData } from '../data-loader.js';
 import { holoImageHTML } from './holo-markup.js';
+import { galleryHTML, demoButtonHTML, demoHref, embedHTML } from './project-extras.js';
 import { observeReveal } from '../scroll-reveal.js';
 
 function tagsHTML(tags, className, limit) {
@@ -24,10 +25,14 @@ export function projectCardHTML(project, lang) {
     const reference = project.referenceUrl
         ? `<a href="${project.referenceUrl}" target="_blank" class="project-reference" aria-label="${lang === 'es' ? 'Ver sitio' : 'View site'}">↗</a>`
         : '';
+    const demo = project.demo
+        ? `<a href="${escapeHTML(demoHref(project.demo.href, lang))}" class="primary-button mini project-demo" target="_blank" rel="noopener">Demo</a>`
+        : '';
+    const imagePosition = project.imagePosition ? ` style="object-position: ${escapeHTML(project.imagePosition)}"` : '';
     return `
         <div class="project bento-${project.size || 'sm'}" data-reveal data-project-open="${project.id}">
             ${reference}
-            <img src="${project.image}" class="project-img clickable" alt="">
+            <img src="${project.image}" class="project-img clickable" alt=""${imagePosition}>
             <div class="br-3"></div>
             <h3 class="project-title">${t.title}</h3>
             <div class="br-1"></div>
@@ -36,7 +41,7 @@ export function projectCardHTML(project, lang) {
             <p class="project-description">${t.homeSummary || t.paragraphs[0]}</p>
             <div class="br-3"></div>
             <div class="project-button">
-                <a href="${projectsPage}#${project.id}" class="primary-button mini" data-project-open="${project.id}">${viewLabel}</a>
+                <a href="${projectsPage}#${project.id}" class="primary-button mini" data-project-open="${project.id}">${viewLabel}</a>${demo}
             </div>
         </div>`;
 }
@@ -48,6 +53,8 @@ export function projectDetailHTML(project, lang, isFirst = false) {
         .map((p, i, arr) => `<p>${p}</p><div class="${i === arr.length - 1 ? 'br-7' : 'br-3'}"></div>`)
         .join('');
     const leadingSeparator = isFirst ? '' : '<div class="br-9"></div><hr><div class="br-9"></div>';
+    const demoButton = demoButtonHTML(project.demo, lang);
+    const demo = demoButton ? `${demoButton}<div class="br-3"></div>` : '';
     return `
         <div class="page-project-wrap" id="${project.id}" data-section-label="${escapeHTML(t.title)}">
             ${leadingSeparator}
@@ -55,12 +62,12 @@ export function projectDetailHTML(project, lang, isFirst = false) {
                 <h1>${t.title}${citations}</h1>
                 <div class="tags">${tagsHTML(t.tags, 'tag-project')}</div>
                 <div class="br-3"></div>
-                ${paragraphs}
+                ${demo}${paragraphs}${embedHTML(project.embed, lang)}
                 <div class="page-project-img">
                     <div class="img-wrapper">
                         ${holoImageHTML(project.image)}
                     </div>
-                </div>
+                </div>${galleryHTML(project.gallery, lang)}
             </div>
         </div>`;
 }

@@ -26,6 +26,11 @@ ul {
     }
 }
 
+.cv-profile {
+    text-align: center;
+    margin-bottom: var(--lvl7);
+}
+
 .cv-timeline {
     display: flex;
     flex-direction: column;

@@ -81,3 +81,7 @@
         height: 8px;
     }
 }
+
+[data-section-label] {
+    scroll-margin-top: 72px;
+}

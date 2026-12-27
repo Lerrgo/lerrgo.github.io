@@ -1,0 +1,125 @@
+.hd__search {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  min-height: 44px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--btn-fill);
+  box-shadow: var(--btn-shine);
+  color: var(--muted);
+}
+
+.search {
+  display: grid;
+  gap: 12px;
+}
+
+.search__results {
+  display: grid;
+  align-content: start;
+  gap: 14px;
+  height: min(46dvh, 420px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.log-row.is-found {
+  background: rgba(108, 195, 240, 0.12);
+}
+
+.search__note,
+.search__empty {
+  margin: 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.search__note {
+  color: var(--amber);
+}
+
+.search__group {
+  display: grid;
+}
+
+.search__group-title {
+  margin: 0 0 4px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.search-hit {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  min-height: 44px;
+  padding: 9px 4px;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  background: none;
+  color: var(--text);
+  font: inherit;
+  text-align: left;
+}
+
+.search-hit__dot {
+  flex: none;
+  width: 10px;
+  height: 10px;
+  margin-top: 6px;
+  border-radius: 50%;
+  background: var(--c);
+}
+
+.search-hit__dot.is-none {
+  background: none;
+  border: 1px solid var(--muted);
+}
+
+.search-hit__text {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.search-hit__title {
+  font-size: 14.5px;
+  overflow-wrap: anywhere;
+}
+
+.search-hit__snippet {
+  font-size: 13px;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+.search-hit__front {
+  font-family: var(--font-mono);
+  font-size: var(--fs-meta);
+  color: var(--muted);
+}
+
+.search-hit__done {
+  font-family: var(--font-mono);
+  font-size: var(--fs-meta);
+  color: var(--muted);
+}
+
+.search-hit.is-done .search-hit__title {
+  color: var(--muted);
+  text-decoration: line-through;
+}
+
+.search-hit mark {
+  border-radius: 3px;
+  background: rgba(108, 195, 240, 0.22);
+  color: var(--text);
+}
+
+.step-row.is-found {
+  background: rgba(108, 195, 240, 0.12);
+}

@@ -14,6 +14,8 @@
 .project-modal.active {
     opacity: 1;
     visibility: visible;
+    /* visible desde el primer instante para poder recibir el foco */
+    transition: opacity 0.25s ease, visibility 0s;
 }
 
 .project-modal__panel {
@@ -94,8 +96,75 @@
     cursor: pointer;
 }
 
+.project-embed {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    min-height: 420px;
+    /* hueco para el enlace "Ver informe" y el aviso de carga, que quedan bajo el marco */
+    margin-bottom: calc(var(--lvl8) + 1.75rem);
+}
+
+.project-embed__fallback,
+.project-embed__frame {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.project-embed__fallback img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.project-embed__fallback span {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    padding-top: var(--lvl2);
+    text-align: center;
+    color: var(--primary);
+    font-weight: bold;
+}
+
+.project-embed__frame {
+    border: 0;
+}
+
+.project-embed__hint {
+    display: none;
+    position: absolute;
+    top: calc(100% + var(--lvl2) + 1.6em);
+    left: 0;
+    right: 0;
+    text-align: center;
+    font-size: var(--lvl3);
+    opacity: 0.75;
+}
+
+/* sin marco (no respondió) no hay nada que esperar */
+.project-embed__frame + .project-embed__hint {
+    display: block;
+}
+
+.project-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: var(--lvl3);
+    margin-top: var(--lvl5);
+}
+
+.project-gallery img {
+    width: 100%;
+}
+
 @media (prefers-reduced-motion: reduce) {
     .project-modal,
+    .project-modal.active,
     .project-modal__panel {
         transition: none;
     }
@@ -105,5 +174,9 @@
     .project-modal__panel {
         padding: var(--lvl5);
         max-height: 94vh;
+    }
+
+    .project-gallery {
+        grid-template-columns: 1fr;
     }
 }

@@ -1,5 +1,215 @@
 [
   {
+    "id": "centro-control",
+    "image": "./images/projects/centro-control/portada.webp",
+    "size": "lg",
+    "demo": { "href": "./Projects/Demos/centro-control/index.html" },
+    "gallery": [
+      { "src": "./images/projects/centro-control/hoy.webp", "alt": { "es": "Centro de Control: tablero de hoy con el avance, la producción y las cuotas de los proyectos fijados (datos ficticios)", "en": "Control Center: today board with progress, daily production and quotas for the pinned projects (fictitious data)" } },
+      { "src": "./images/projects/centro-control/proyectos.webp", "alt": { "es": "Centro de Control: lista de proyectos con entrevistas efectivas, las de hoy y el total de registros", "en": "Control Center: project list with effective interviews, today's count and total records" } },
+      { "src": "./images/projects/centro-control/validacion.webp", "alt": { "es": "Centro de Control: validación de entrevistas con su estado y el validador asignado a cada una", "en": "Control Center: interview validation with each record's status and assigned validator" } },
+      { "src": "./images/projects/centro-control/cuotas.webp", "alt": { "es": "Centro de Control: cuotas de un proyecto con ritmo diario, cierre estimado y avance por segmento", "en": "Control Center: project quotas with daily pace, estimated closing date and progress by segment" } },
+      { "src": "./images/projects/centro-control/cliente.webp", "alt": { "es": "Centro de Control: vista para el cliente con encuestas por día y avance por segmento", "en": "Control Center: client view with surveys per day and progress by segment" } }
+    ],
+    "es": {
+      "title": "Centro de Control CID Gallup",
+      "tags": ["#Web", "#React", "#Python", "#TypeScript", "#FastAPI", "#PostgreSQL"],
+      "homeSummary": "Plataforma web interna para el control de calidad de las encuestas de CID Gallup en siete países. Al equipo de análisis le ahorra alrededor de 4 horas por informe...",
+      "paragraphs": [
+        "Las encuestas de CID Gallup se levantan en KoboToolbox y su control de calidad se hacía con una aplicación de escritorio. El Centro de Control la reemplazó. Es una plataforma web interna que acompaña cada estudio desde que llegan las entrevistas del campo hasta que se entregan los resultados.",
+        "Cada proyecto muestra su avance, sus cuotas y un mapa de las entrevistas. Los validadores reciben entrevistas asignadas, escuchan el audio junto al cuestionario y registran su decisión, que se sincroniza con Kobo. Los analistas generan ahí mismo cuadros estadísticos, diccionarios de datos, mapas y nubes de palabras, y codifican preguntas abiertas con ayuda de IA. También se planifican los proyectos por etapas y responsables, y el cliente puede seguir el avance del campo desde un enlace con contraseña. Preparé una demo que funciona por completo en el navegador, con datos ficticios, y cubre una parte de la plataforma: el inicio, el Tablero de hoy, la lista de proyectos, las pestañas Validación y Cuotas de un proyecto y la vista del cliente.",
+        "El cambio se nota en el trabajo diario de cada equipo. En análisis, reduje alrededor de 4 horas del proceso de creación de cada informe. Supervisión tiene herramientas para visualizar las cuotas. En validación incorporé herramientas para la calidad de los datos y mejoré la escucha de los audios de las entrevistas. Los tiempos de trabajo son más cortos, los equipos son más productivos y los datos tienen mejor calidad. Hoy son herramientas de uso cotidiano e indispensable.",
+        "Soy su único desarrollador. Diseñé la interfaz y programé el frontend y el backend entre junio y diciembre de 2026. A octubre de ese año se usaba en siete países, con unos 30 usuarios en hora pico y 142 proyectos activos. El frontend está hecho con React 19, TypeScript, Vite y Tailwind. El backend usa FastAPI, PostgreSQL y Redis, y se entra con la cuenta de Microsoft de la empresa."
+      ],
+      "citations": []
+    },
+    "en": {
+      "title": "CID Gallup Control Center",
+      "tags": ["#Web", "#React", "#Python", "#TypeScript", "#FastAPI", "#PostgreSQL"],
+      "homeSummary": "Internal web platform for quality control of CID Gallup surveys in seven countries. It saves the analysis team around 4 hours per report...",
+      "paragraphs": [
+        "CID Gallup collects its surveys in KoboToolbox, and quality control used to run on a desktop application. The Control Center replaced it. It is an internal web platform that follows each study from the moment interviews arrive from the field until results are delivered.",
+        "Each project shows its progress, its quotas and a map of the interviews. Validators receive assigned interviews, listen to the audio next to the questionnaire and record their decision, which syncs with Kobo. Analysts use the same platform to produce statistical tables, data dictionaries, maps and word clouds, and to code open-ended questions with help from AI. Projects are also planned there by stage and owner, and clients can follow fieldwork progress through a password-protected link. I prepared a demo that runs entirely in the browser, with fictional data, and covers part of the platform: the home screen, the \"Tablero de hoy\" (today's board), the project list, a project's Validación (validation) and Cuotas (quotas) tabs, and the client view.",
+        "The change shows in each team's daily work. In analysis, I cut around 4 hours from the process of creating each report. Supervision has tools to visualize quotas. In validation, I added tools for data quality and made interview audio easier to review. Working times are shorter, teams are more productive and data quality is better. These are now everyday, indispensable tools.",
+        "I am its only developer. I designed the interface and wrote the front end and the back end between June and December 2026. As of October that year it was used in seven countries, with around 30 users at peak hours and 142 active projects. The front end is built with React 19, TypeScript, Vite and Tailwind. The back end uses FastAPI, PostgreSQL and Redis, and people sign in with their company Microsoft account."
+      ],
+      "citations": []
+    }
+  },
+  {
+    "id": "uber-panama",
+    "image": "./images/projects/uber-panama/portada.webp",
+    "size": "md",
+    "es": {
+      "title": "Estudio de Movilidad Urbana para Uber Panamá",
+      "tags": ["#AnálisisDeDatos", "#OpiniónPública", "#Encuestas", "#Movilidad"],
+      "homeSummary": "El 76% de los encuestados quiere poder pedir un taxi regular desde la app de Uber. Es uno de los resultados del estudio que Gallup de Panamá realizó para Uber en 2026...",
+      "paragraphs": [
+        "Uber encargó este estudio a Gallup de Panamá, del grupo CID Gallup, en el marco del lanzamiento de Uber Taxi en el país. Se consultó a los panameños sobre la posibilidad de integrar los taxis regulares a las aplicaciones de movilidad.",
+        "El 76% quiere tener la opción de pedir un taxi en la app de Uber, y 8 de cada 10 usarían más taxis si pudieran solicitarlos desde una app. El 83% cree que las apps ofrecen una mejor experiencia de movilidad y el 88% las asocia con mayor seguridad y confianza. Los beneficios que más se esperan de esa integración son mayor seguridad (48%), menores tiempos de espera (41%) y mayor facilidad para solicitar taxis (37%) [1].",
+        "Mi trabajo en el estudio fue el análisis y procesamiento de datos. CID Gallup publicó estos resultados en noviembre de 2026."
+      ],
+      "citations": [{ "label": "1", "href": "https://x.com/cidgallup/status/2126045737020527100" }]
+    },
+    "en": {
+      "title": "Urban Mobility Study for Uber Panama",
+      "tags": ["#DataAnalysis", "#PublicOpinion", "#Surveys", "#Mobility"],
+      "homeSummary": "76% of respondents want to be able to request a regular taxi from the Uber app. It is one of the results of the study Gallup de Panamá conducted for Uber in 2026...",
+      "paragraphs": [
+        "Uber commissioned this study from Gallup de Panamá, part of the CID Gallup group, around the launch of Uber Taxi in the country. Panamanians were asked about the possibility of bringing regular taxis into mobility apps.",
+        "76% want the option to request a taxi in the Uber app, and 8 in 10 would use taxis more if they could request them from an app. 83% believe apps offer a better mobility experience and 88% associate them with greater safety and trust. The benefits people most expect from that integration are greater safety (48%), shorter waiting times (41%) and an easier way to request taxis (37%) [1].",
+        "My work on the study was data analysis and processing. CID Gallup published these results in November 2026."
+      ],
+      "citations": [{ "label": "1", "href": "https://x.com/cidgallup/status/2126045737020527100" }]
+    }
+  },
+  {
+    "id": "panama-cuentame",
+    "image": "./images/projects/panama-cuentame/portada.webp",
+    "imagePosition": "left",
+    "size": "md",
+    "embed": {
+      "src": "https://cdn.flipsnack.com/widget/v2/widget.html?hash=u9a6j5p7t9",
+      "title": {
+        "es": "Informe del Estudio de Percepción Ciudadana sobre Calidad de Vida en Panamá",
+        "en": "Report of the Citizen Perception Study on Quality of Life in Panama (in Spanish)"
+      },
+      "fallbackImage": "./images/projects/panama-cuentame/portada.webp",
+      "fallbackHref": "https://www.flipsnack.com/58CBAEEC5A8/informe-percepcion-ciudadana-cciap-sep26"
+    },
+    "es": {
+      "title": "Observatorio Panamá, ¡Cuéntame!: percepción ciudadana sobre calidad de vida",
+      "tags": ["#AnálisisDeDatos", "#OpiniónPública", "#Encuestas", "#CalidadDeVida"],
+      "homeSummary": "Encuesta nacional con 1,238 entrevistas cara a cara sobre la calidad de vida en Panamá, realizada por Gallup de Panamá para la CCIAP. El informe completo se puede leer aquí...",
+      "paragraphs": [
+        "La Cámara de Comercio, Industrias y Agricultura de Panamá (CCIAP) encargó esta encuesta de opinión pública a Gallup de Panamá para su Observatorio Panamá, ¡Cuéntame! El estudio complementa los indicadores objetivos del noveno informe del observatorio con la mirada de la ciudadanía [1].",
+        "Se realizaron 1,238 entrevistas cara a cara entre el 12 de agosto y el 1 de septiembre de 2026, en las 10 provincias y la comarca Ngäbe Buglé. El margen de error es de ±2.8 puntos porcentuales, con un 95% de confianza. El informe cubre 14 temas, entre ellos empleo, educación, salud, vivienda, seguridad ciudadana y movilidad urbana [1].",
+        "Participé en el análisis y procesamiento de datos. La CCIAP publicó el informe completo, que se puede hojear a continuación."
+      ],
+      "citations": [{ "label": "1", "href": "https://www.flipsnack.com/58CBAEEC5A8/informe-percepcion-ciudadana-cciap-sep26" }]
+    },
+    "en": {
+      "title": "Observatorio Panamá, ¡Cuéntame!: Citizen Perception of Quality of Life",
+      "tags": ["#DataAnalysis", "#PublicOpinion", "#Surveys", "#QualityOfLife"],
+      "homeSummary": "National survey with 1,238 face-to-face interviews on quality of life in Panama, conducted by Gallup de Panamá for the CCIAP. The full report can be read here...",
+      "paragraphs": [
+        "The Chamber of Commerce, Industries and Agriculture of Panama (CCIAP) commissioned this public opinion survey from Gallup de Panamá for its Observatorio Panamá, ¡Cuéntame! The study complements the objective indicators in the observatory's ninth report with the views of citizens [1].",
+        "1,238 face-to-face interviews were conducted between August 12 and September 1, 2026, in the 10 provinces and the Ngäbe Buglé comarca. The margin of error is ±2.8 percentage points at a 95% confidence level. The report covers 14 topics, among them employment, education, health, housing, public safety and urban mobility [1].",
+        "I took part in the data analysis and processing. The CCIAP published the full report, in Spanish, and you can page through it below."
+      ],
+      "citations": [{ "label": "1", "href": "https://www.flipsnack.com/58CBAEEC5A8/informe-percepcion-ciudadana-cciap-sep26" }]
+    }
+  },
+  {
+    "id": "apps-ipad",
+    "image": "./images/projects/apps-ipad/planner-hoy.webp",
+    "size": "md",
+    "demo": { "href": "./Projects/Demos/planner/index.html" },
+    "gallery": [
+      { "src": "./images/projects/apps-ipad/planner-hoy.webp", "alt": { "es": "Planner: vista de hoy con la nota de dónde quedó un frente, las tareas del día y la semana", "en": "Planner: today view with the note on where a work stream was left, the day's tasks and the week" } },
+      { "src": "./images/projects/apps-ipad/planner-gantt.webp", "alt": { "es": "Planner: diagrama de Gantt por frente y tarea", "en": "Planner: Gantt chart by work stream and task" } },
+      { "src": "./images/projects/apps-ipad/planner-frentes.webp", "alt": { "es": "Planner: un frente con sus pasos y su bitácora por días", "en": "Planner: a work stream with its steps and daily log" } },
+      { "src": "./images/projects/apps-ipad/planner-diagramas.webp", "alt": { "es": "Planner: editor de diagramas con el flujo de publicación de un sitio web", "en": "Planner: diagram editor showing a website publishing flow" } },
+      { "src": "./images/projects/apps-ipad/x-engine-garaje.webp", "alt": { "es": "x-engine: garaje con el auto, kilometraje y próximo servicio", "en": "x-engine: garage with the car, mileage and next service" } },
+      { "src": "./images/projects/apps-ipad/x-engine-guantera.webp", "alt": { "es": "x-engine: guantera con los documentos del auto y sus vencimientos", "en": "x-engine: glovebox with car documents and expiry dates" } },
+      { "src": "./images/projects/apps-ipad/x-engine-taller.webp", "alt": { "es": "x-engine: taller con visitas anteriores y pendientes", "en": "x-engine: workshop log with past visits and open issues" } }
+    ],
+    "es": {
+      "title": "Apps personales para iPad: Planner y x-engine",
+      "tags": ["#Web", "#JavaScript", "#PWA", "#Node.js", "#SQLite"],
+      "homeSummary": "Dos aplicaciones web instalables que hice a mi medida: un planificador por frentes de trabajo y un compañero para el auto. Ambas funcionan sin conexión...",
+      "paragraphs": [
+        "Planner y x-engine son dos aplicaciones web que hice a mi medida. Se instalan en el iPad como cualquier otra app y funcionan sin conexión.",
+        "Planner organiza el trabajo por frentes. Cada uno guarda una nota de dónde quedé y qué sigue, junto con sus pasos, tareas, notas y diagramas, así que retomar algo pausado no depende de la memoria. Se sincroniza con Todoist en los dos sentidos y muestra las fechas en un Gantt y un calendario. Tiene modo foco y un editor de diagramas que exporta a Mermaid. Planner se puede explorar en una demo que funciona en el navegador con datos inventados.",
+        "x-engine acompaña al auto. Reúne un garaje con vista de 360 grados, el registro de mantenimiento, los costos y los recordatorios. Sus guías de emergencia abren sin conexión, que es cuando más pueden hacer falta.",
+        "Las interfaces están escritas en JavaScript sin frameworks. En el servidor, que administro yo, corren Node, Fastify y SQLite, y ambas apps tienen pruebas automatizadas. Los datos de las capturas son ficticios."
+      ],
+      "citations": []
+    },
+    "en": {
+      "title": "Personal iPad Apps: Planner and x-engine",
+      "tags": ["#Web", "#JavaScript", "#PWA", "#Node.js", "#SQLite"],
+      "homeSummary": "Two installable web apps I built to fit my own needs: a planner organized by work streams and a companion for the car. Both work offline...",
+      "paragraphs": [
+        "Planner and x-engine are two web apps I built to fit my own needs. They install on the iPad like any other app and work offline.",
+        "Planner organizes work by streams. Each one keeps a note of where I left off and what comes next, along with its steps, tasks, notes and diagrams, so picking up something paused does not depend on memory. It syncs with Todoist in both directions and shows dates on a Gantt chart and a calendar. It has a focus mode and a diagram editor that exports to Mermaid. Planner can be explored in a demo that runs in the browser with invented data.",
+        "x-engine is a companion for the car. It brings together a garage with a 360-degree view, the maintenance log, costs and reminders. Its emergency guides open offline, which is when they may be needed most.",
+        "The interfaces are written in JavaScript without frameworks. The server, which I manage myself, runs Node, Fastify and SQLite, and both apps have automated tests. The data in the screenshots is fictional."
+      ],
+      "citations": []
+    }
+  },
+  {
+    "id": "noa",
+    "image": "./images/projects/noa/pda.webp",
+    "size": "md",
+    "gallery": [
+      { "src": "./images/projects/noa/pda.webp", "alt": { "es": "NoA: pantalla principal con índice de bienestar, signos vitales, hábitos y criatura del mes", "en": "NoA: home screen with wellbeing index, vital signs, habits and monthly creature" } },
+      { "src": "./images/projects/noa/vitals.webp", "alt": { "es": "NoA: ánimo y energía de los últimos siete días con registros etiquetados", "en": "NoA: mood and energy over the last seven days with tagged entries" } },
+      { "src": "./images/projects/noa/journal.webp", "alt": { "es": "NoA: bitácora para anotar lo que pasa durante el día", "en": "NoA: field log for noting what happens during the day" } },
+      { "src": "./images/projects/noa/base.webp", "alt": { "es": "NoA: progreso de descenso por los biomas", "en": "NoA: descent progress through the biomes" } },
+      { "src": "./images/projects/noa/analysis.webp", "alt": { "es": "NoA: gráfico semanal del estado de ánimo", "en": "NoA: weekly mood chart" } }
+    ],
+    "es": {
+      "title": "NoA: seguimiento personal con estética de videojuego",
+      "tags": ["#Web", "#JavaScript", "#Python", "#PWA", "#FastAPI", "#SQLite"],
+      "homeSummary": "Aplicación web personal para registrar ánimo, energía, hábitos, sueño y diario, con una capa de juego y una interfaz inspirada en Subnautica. Empezó como un bot de Telegram...",
+      "paragraphs": [
+        "NoA empezó como un bot de Telegram. Después de 11 versiones la convertí en una aplicación web instalable para llevar el registro de ánimo, energía, hábitos, sueño y diario. Está hecha para un solo usuario.",
+        "La interfaz imita el PDA de Subnautica y los registros alimentan un juego: dan experiencia, mantienen rachas y permiten enfrentar a la criatura del mes mientras se desciende por los biomas. La aplicación también dibuja gráficos, ofrece análisis con ayuda de IA y envía notificaciones. Si no hay conexión, guarda los registros y los envía cuando vuelve.",
+        "El backend usa FastAPI y SQLite. El frontend es JavaScript sin frameworks. Los datos de las capturas son ficticios.",
+        "<i>Proyecto personal sin fines comerciales, inspirado en Subnautica.</i>"
+      ],
+      "citations": []
+    },
+    "en": {
+      "title": "NoA: Personal Tracking with a Video Game Look",
+      "tags": ["#Web", "#JavaScript", "#Python", "#PWA", "#FastAPI", "#SQLite"],
+      "homeSummary": "Personal web app for logging mood, energy, habits, sleep and a diary, with a game layer and an interface inspired by Subnautica. It started as a Telegram bot...",
+      "paragraphs": [
+        "NoA started as a Telegram bot. After 11 versions I turned it into an installable web app for logging mood, energy, habits, sleep and a diary. It is built for a single user.",
+        "The interface imitates the PDA from Subnautica, and entries feed a game: they give experience, keep streaks going and let you take on the creature of the month while descending through the biomes. The app also draws charts, offers AI-assisted analysis and sends notifications. Without a connection, it keeps entries and sends them once the connection returns.",
+        "The back end uses FastAPI and SQLite. The front end is JavaScript without frameworks. The data in the screenshots is fictional.",
+        "<i>Non-commercial personal project, inspired by Subnautica.</i>"
+      ],
+      "citations": []
+    }
+  },
+  {
+    "id": "aperture-media",
+    "image": "./images/projects/aperture-media/hero.webp",
+    "size": "md",
+    "demo": { "href": "./Clients/Aperture_Media_Az5r174tTRf45ujHRT7920gf43edDsd/index.html" },
+    "gallery": [
+      { "src": "./images/projects/aperture-media/problema.webp", "alt": { "es": "Aperture Media: sección sobre los problemas del marketing, con iconos y el logotipo", "en": "Aperture Media: section on marketing problems, with icons and the logo" } },
+      { "src": "./images/projects/aperture-media/metodo.webp", "alt": { "es": "Aperture Media: método de trabajo en tres pasos", "en": "Aperture Media: three-step approach" } },
+      { "src": "./images/projects/aperture-media/contacto.webp", "alt": { "es": "Aperture Media: sección final con el botón de contacto", "en": "Aperture Media: closing section with the contact button" } },
+      { "src": "./images/projects/aperture-media/movil.webp", "alt": { "es": "Aperture Media: portada del sitio en un teléfono", "en": "Aperture Media: site hero on a phone" } }
+    ],
+    "es": {
+      "title": "Sitio web para Aperture Media",
+      "tags": ["#Web", "#Diseño", "#HTML", "#CSS", "#JavaScript", "#Cliente"],
+      "homeSummary": "Aperture Media me pidió un sitio web para su nueva marca de marketing. Hice una página única con animaciones al desplazarse, adaptada a teléfonos y escrita sin frameworks...",
+      "paragraphs": [
+        "Aperture Media es un cliente que me pidió un sitio web para su nueva marca, dedicada al marketing. El sitio está en inglés. Lo que se abre aquí es una demo del producto final: las cifras, la cantidad de clientes y los trabajos que muestra son datos de ejemplo, no resultados reales.",
+        "Hice una página única que se recorre de arriba abajo. Presenta la marca, plantea el problema que resuelve, explica su método en tres pasos, muestra trabajos y termina con el contacto por correo. Los textos y las imágenes entran con animaciones cuando aparecen en pantalla. El diseño se adapta a tabletas y teléfonos.",
+        "Está escrita en HTML, CSS y JavaScript, sin frameworks. Los trabajos se cargan desde un archivo JSON, así que se pueden cambiar sin tocar la página."
+      ],
+      "citations": []
+    },
+    "en": {
+      "title": "Website for Aperture Media",
+      "tags": ["#Web", "#Design", "#HTML", "#CSS", "#JavaScript", "#Client"],
+      "homeSummary": "Aperture Media asked me for a website for its new marketing brand. I built a single page with scroll animations, adapted to phones and written without frameworks...",
+      "paragraphs": [
+        "Aperture Media is a client that asked me for a website for its new brand, which focuses on marketing. The site is in English. What opens here is a demo of the final product: the figures, client counts and work samples it shows are placeholder data, not real results.",
+        "I built a single page that reads from top to bottom. It introduces the brand, sets out the problem it solves, explains its method in three steps, shows work samples and ends with contact by email. Text and images come in with animations as they appear on screen. The layout adapts to tablets and phones.",
+        "It is written in HTML, CSS and JavaScript, without frameworks. The work samples load from a JSON file, so they can be changed without touching the page."
+      ],
+      "citations": []
+    }
+  },
+  {
     "id": "dashboards-interactivos",
     "image": "./images/projects/Dashboards.jpeg",
     "size": "lg",
@@ -55,7 +265,7 @@
       "title": "Creación de informes ejecutivos",
       "tags": ["#Procesamiento", "#Análisis", "#Diseño", "#PowerBI"],
       "paragraphs": [
-        "Como analista de datos en CID Gallup, una de mis principales responsabilidades es la elaboración de informes ejecutivos dirigidos a distintos clientes de gran relevancia para la organización. Estos informes estaban orientados a presentar resultados de manera clara y precisa, con un enfoque estratégico que aportara valor en los procesos de toma de decisiones.",
+        "Como analista de datos en CID Gallup, una de mis principales responsabilidades era la elaboración de informes ejecutivos dirigidos a distintos clientes de gran relevancia para la organización. Estos informes estaban orientados a presentar resultados de manera clara y precisa, con un enfoque estratégico que aportara valor en los procesos de toma de decisiones.",
         "Una vez recolectados los datos de las encuestas, me encargaba del procesamiento y preparación de las bases de datos. Este trabajo incluía tareas como la depuración de registros, la recodificación de variables y el cálculo de ponderaciones estadísticas, con el fin de garantizar la calidad y representatividad de la información. Posteriormente, desarrollaba visualizaciones interactivas en Power BI, diseñadas para facilitar la interpretación de los resultados de forma intuitiva, atractiva y accesible.",
         "A nivel técnico, consideraba la arquitectura de los modelos de datos de cada informe, optimizando relaciones y jerarquías para lograr un análisis eficiente y escalable. Asimismo, implementaba expresiones en DAX para la creación de medidas personalizadas y, en ocasiones, utilizaba elementos en HTML para enriquecer la presentación visual de los informes.",
         "<i>Nota: imagen censurada por motivos de confidencialidad.</i>"
@@ -127,7 +337,7 @@
       "tags": ["#Blender", "#Investigación"],
       "paragraphs": [
         "<em>\"Realidad virtual en pro del realce cultural\"</em> [1] y <em>\"Transformando la educación en Panamá: realidad virtual como herramienta inclusiva\"</em> [2] son proyectos de investigación enfocados en el desarrollo y validación de plataformas de realidad virtual aplicadas a la educación. Junto con mis compañeros <a href=\"https://www.linkedin.com/in/carlos-g-rodríguez-ch\" target=\"_blank\">Carlos Rodríguez</a> y <a href=\"https://www.linkedin.com/in/oscar-perez-mendoza\" target=\"_blank\">Oscar Pérez</a>, trabajamos bajo la premisa de que la realidad virtual tiene el potencial de revolucionar los métodos de enseñanza actuales. Con este objetivo, desarrollamos entornos virtuales para museos y aulas interactivas, realizando pruebas con estudiantes universitarios y docentes.",
-        "Ambos proyectos fueron presentados en la Jornada de Iniciación Científica de SENACYT a nivel nacional, donde alcanzaron la fase de finalistas en 2024. Junto con esto, tuvimos la oportunidad de participar en la feria del libro en representación de la Facultad de Ingeniería en Ciencias Computacionales de la UTP [3], así como muchos otros eventos que dieron lugar a exposiciones sobre nuestra iniciativa."
+        "Ambos proyectos se presentaron en la Jornada de Iniciación Científica: el primero fue finalista en la UTP en 2023 y el segundo llegó a la final nacional de SENACYT en 2024. Junto con esto, tuvimos la oportunidad de participar en la feria del libro en representación de la Facultad de Ingeniería en Ciencias Computacionales de la UTP [3], así como muchos otros eventos que dieron lugar a exposiciones sobre nuestra iniciativa."
       ],
       "citations": [
         { "label": "1", "href": "./images/projects/Poster JIC 2023.jpg" },
@@ -140,7 +350,7 @@
       "tags": ["#Blender", "#Research"],
       "paragraphs": [
         "<em>\"Virtual Reality for Cultural Enhancement\"</em> [1] and <em>\"Transforming Education in Panama: Virtual Reality as an Inclusive Tool\"</em> [2] are research projects focused on the development and validation of virtual reality platforms applied to education. Together with my colleagues <a href=\"https://www.linkedin.com/in/carlos-g-rodríguez-ch\" target=\"_blank\">Carlos Rodríguez</a> and <a href=\"https://www.linkedin.com/in/oscar-perez-mendoza\" target=\"_blank\">Oscar Pérez</a>, we worked under the premise that virtual reality has the potential to revolutionize current teaching methods. With this goal, we developed virtual environments for museums and interactive classrooms, conducting tests with university students and teachers.",
-        "Both projects were presented at the National Scientific Initiation Conference organized by SENACYT, where they reached the finalist stage in 2024. Along with this, we had the opportunity to participate in the International Book Fair, representing the Faculty of Computer Science and Engineering at UTP [3], as well as many other events where we showcased our initiative."
+        "Both projects were presented at the Scientific Initiation Conference: the first was a finalist at UTP in 2023, and the second reached SENACYT's national final in 2024. Along with this, we had the opportunity to participate in the International Book Fair, representing the Faculty of Computer Science and Engineering at UTP [3], as well as many other events where we showcased our initiative."
       ],
       "citations": [
         { "label": "1", "href": "./images/projects/Poster JIC 2023.jpg" },

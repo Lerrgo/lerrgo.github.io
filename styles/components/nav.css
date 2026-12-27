@@ -5,6 +5,15 @@ header {
     top: 0;
     left: 0;
     z-index: 999;
+    pointer-events: none;
+    --ball: 46px;
+    --bar-top: 10px;
+}
+
+.desktop-menu,
+.hamburguer_menu,
+.off_screen_menu {
+    pointer-events: auto;
 }
 
 nav {
@@ -18,7 +27,7 @@ nav {
 
 nav a:not(.lang-toggle):not(.lang-toggle-en) {
     position: relative;
-    color: var(--text2);
+    color: var(--glass-text);
     transition: color 0.2s ease;
 }
 
@@ -43,6 +52,13 @@ nav a:not(.lang-toggle):not(.lang-toggle-en):hover::after {
     transform: scaleX(1);
 }
 
+nav a:focus-visible,
+.switches input:focus-visible + .theme_slider {
+    outline: 2px solid var(--primary);
+    outline-offset: 5px;
+    border-radius: 999px;
+}
+
 #nav-active {
     color: var(--text1);
     font-weight: bold;
@@ -57,23 +73,101 @@ nav a:not(.lang-toggle):not(.lang-toggle-en):hover::after {
     gap: 20px;
 }
 
+/* El vidrio, en dos capas: ::before es el canto, casi transparente, por donde se cuela lo que
+   pasa detrás; ::after es el cuerpo esmerilado, un poco más adentro. Van aparte del contenido
+   para que la píldora se contraiga entera, con su canto, sin deformar los enlaces. */
 .desktop-menu {
     position: relative;
+    isolation: isolate;
     display: flex;
-    height: 46px;
-    margin-top: 10px;
+    height: var(--ball);
+    margin-top: var(--bar-top);
     padding: 0 var(--lvl6);
-    background-color: var(--nav-grad);
-    backdrop-filter: blur(4px);
-    -webkit-backdrop-filter: blur(4px);
-    border: 1px solid var(--stroke);
+}
+
+.desktop-menu::before,
+.desktop-menu::after,
+.hamburguer_menu::before,
+.hamburguer_menu::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
     border-radius: 999px;
-    box-shadow: 0 8px 24px -14px var(--shadow-color);
+    pointer-events: none;
+}
+
+.desktop-menu::before,
+.hamburguer_menu::before,
+.nav__ball {
+    background: var(--glass-edge);
+    backdrop-filter: blur(2px) saturate(200%) brightness(var(--glass-bevel));
+    -webkit-backdrop-filter: blur(2px) saturate(200%) brightness(var(--glass-bevel));
+    box-shadow:
+        inset 1.5px 1.5px 1px -0.5px var(--glass-glint),
+        inset -1.5px -1.5px 1px -0.5px var(--glass-glint-low),
+        inset 0 0 0 0.5px var(--glass-glint-low),
+        inset 0 -6px 10px -4px var(--glass-inner),
+        0 0 0 0.5px var(--glass-line),
+        0 1px 3px var(--glass-line),
+        0 14px 30px -12px var(--glass-shadow);
+}
+
+.desktop-menu::after,
+.hamburguer_menu::after {
+    margin: 4px;
+    background: var(--glass-fill);
+    backdrop-filter: blur(22px) saturate(180%) brightness(var(--glass-light));
+    -webkit-backdrop-filter: blur(22px) saturate(180%) brightness(var(--glass-light));
+    box-shadow: 0 0 3px 1px var(--glass-edge);
+}
+
+.nav__ball {
+    position: absolute;
+    top: var(--bar-top);
+    left: 50%;
+    width: var(--ball);
+    height: var(--ball);
+    margin-left: calc(var(--ball) / -2);
+    border-radius: 50%;
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* Brillo de gota: un reflejo arriba y la luz que se junta abajo. */
+.nav__ball::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background:
+        radial-gradient(46% 24% at 40% 17%, var(--glass-glint), #FFFFFF00),
+        radial-gradient(64% 34% at 58% 96%, var(--glass-glint-low), #FFFFFF00),
+        radial-gradient(circle, #FFFFFF00 52%, var(--glass-inner) 72%);
+}
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+    .desktop-menu::before,
+    .desktop-menu::after,
+    .hamburguer_menu::before,
+    .hamburguer_menu::after,
+    .nav__ball {
+        background: var(--glass-solid);
+    }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+    .desktop-menu::before,
+    .desktop-menu::after,
+    .hamburguer_menu::before,
+    .hamburguer_menu::after,
+    .nav__ball {
+        background: var(--glass-solid);
+    }
 }
 
 .hamburger-wrapper {
-    height: 53px;
-    margin: 0 10px;
+    margin: var(--bar-top) 6px 0;
 }
 
 .off_screen_menu {
@@ -97,16 +191,16 @@ nav a:not(.lang-toggle):not(.lang-toggle-en):hover::after {
 }
 
 .hamburguer_menu {
-    height: 40px;
-    width: 35px;
+    height: var(--ball);
+    width: var(--ball);
     position: relative;
     z-index: 9999;
-    background-color: transparent;
+    isolation: isolate;
     cursor: pointer;
 }
 .hamburguer_menu span {
-    height: 3px;
-    width: 100%;
+    height: 2px;
+    width: 20px;
     background-color: var(--primary);
     border-radius: 25px;
     position: absolute;
@@ -114,19 +208,19 @@ nav a:not(.lang-toggle):not(.lang-toggle-en):hover::after {
     transform: translateX(-50%);
     transition: .3s ease-in-out;
 }
-.hamburguer_menu span:nth-child(1) { top: 25%; }
-.hamburguer_menu span:nth-child(2) { top: 50%; }
-.hamburguer_menu span:nth-child(3) { top: 75%; }
+.hamburguer_menu span:nth-child(1) { top: calc(50% - 7px); }
+.hamburguer_menu span:nth-child(2) { top: calc(50% - 1px); }
+.hamburguer_menu span:nth-child(3) { top: calc(50% + 5px); }
 .hamburguer_menu.active span:nth-child(1) {
-    top: 50%;
-    transform: translate(-50%, -5%) rotate(45deg);
+    top: calc(50% - 1px);
+    transform: translateX(-50%) rotate(45deg);
 }
 .hamburguer_menu.active span:nth-child(2) {
     opacity: 0;
 }
 .hamburguer_menu.active span:nth-child(3) {
-    top: 50%;
-    transform: translate(-50%, 5%) rotate(-45deg);
+    top: calc(50% - 1px);
+    transform: translateX(-50%) rotate(-45deg);
 }
 
 .mobile-links {
@@ -157,8 +251,12 @@ nav a:not(.lang-toggle):not(.lang-toggle-en):hover::after {
     }
     .hamburger-wrapper {
         display: flex;
-        align-items: center;
         justify-content: flex-end;
+    }
+    .nav__ball {
+        left: auto;
+        right: 16px;
+        margin-left: 0;
     }
 }
 @media (min-width: 900px) {
@@ -167,3 +265,127 @@ nav a:not(.lang-toggle):not(.lang-toggle-en):hover::after {
     }
 }
 
+/* Esconder y volver: el recorrido de NoA, con la vertical invertida para que la bola salga por arriba.
+   nav-hide.js pone nav-off (sin clics), nav-out / nav-in (animación) y puede devolver una animación a medio camino. */
+.nav-off .desktop-menu,
+.nav-off .desktop-menu *,
+.nav-off .hamburguer_menu {
+    pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .nav-out .desktop-menu > *,
+    .nav-out .hamburguer_menu span {
+        animation: nav-items-out 0.95s linear both;
+    }
+
+    .nav-out .desktop-menu::before,
+    .nav-out .desktop-menu::after,
+    .nav-out .hamburguer_menu::before,
+    .nav-out .hamburguer_menu::after {
+        animation: nav-shell-out 0.95s linear both;
+    }
+
+    .nav-out .nav__ball {
+        animation: nav-ball-out 0.95s linear both;
+    }
+
+    .nav-in .nav__ball {
+        animation: nav-ball-in 0.95s linear both;
+    }
+
+    .nav-in .desktop-menu::before,
+    .nav-in .desktop-menu::after,
+    .nav-in .hamburguer_menu::before,
+    .nav-in .hamburguer_menu::after {
+        animation: nav-shell-in 0.95s linear both;
+    }
+
+    .nav-in .desktop-menu > *,
+    .nav-in .hamburguer_menu span {
+        animation: nav-items-in 0.3s ease-out 0.8s both;
+    }
+}
+
+/* El botón móvil ya es redondo: se salta el tramo en que la píldora se contrae o se despliega. */
+@media (prefers-reduced-motion: no-preference) and (max-width: 900px) {
+    .nav-out .hamburguer_menu span,
+    .nav-out .hamburguer_menu::before,
+    .nav-out .hamburguer_menu::after,
+    .nav-out .nav__ball {
+        animation-delay: -0.25s;
+    }
+
+    .nav-out .hamburguer_menu span {
+        animation-name: nav-lines-out;
+    }
+
+    .nav-in .hamburguer_menu span {
+        animation-delay: 0.5s;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .desktop-menu > *,
+    .desktop-menu::before,
+    .desktop-menu::after,
+    .hamburguer_menu span,
+    .hamburguer_menu::before,
+    .hamburguer_menu::after {
+        transition: opacity 0.2s linear !important;
+    }
+
+    .nav-out .desktop-menu > *,
+    .nav-out .desktop-menu::before,
+    .nav-out .desktop-menu::after,
+    .nav-out .hamburguer_menu span,
+    .nav-out .hamburguer_menu::before,
+    .nav-out .hamburguer_menu::after {
+        opacity: 0;
+    }
+}
+
+@keyframes nav-items-out {
+    0% { opacity: 1; }
+    13% { opacity: 0; }
+    100% { opacity: 0; }
+}
+
+@keyframes nav-lines-out {
+    0%, 27% { opacity: 1; }
+    40%, 100% { opacity: 0; }
+}
+
+@keyframes nav-items-in {
+    from { opacity: 0; }
+}
+
+@keyframes nav-shell-out {
+    0% { left: 0; right: 0; opacity: 1; animation-timing-function: cubic-bezier(0.65, 0, 0.35, 1); }
+    40% { left: calc(50% - var(--ball) / 2); right: calc(50% - var(--ball) / 2); opacity: 1; }
+    50% { left: calc(50% - var(--ball) / 2); right: calc(50% - var(--ball) / 2); opacity: 1; }
+    58%, 100% { left: calc(50% - var(--ball) / 2); right: calc(50% - var(--ball) / 2); opacity: 0; }
+}
+
+@keyframes nav-ball-out {
+    0%, 38% { transform: none; opacity: 0; }
+    50% { transform: none; opacity: 1; animation-timing-function: cubic-bezier(0.3, 0, 0.3, 1); }
+    60% { transform: translateY(13px) scale(0.92, 1.1); opacity: 1; animation-timing-function: cubic-bezier(0.5, 0, 0.7, 0.6); }
+    70% { transform: translateY(0) scale(1.1, 0.9); opacity: 1; }
+    78% { transform: none; opacity: 1; animation-timing-function: cubic-bezier(0.6, 0, 0.9, 0.6); }
+    100% { transform: translateY(-96px) scale(0.45); opacity: 0; }
+}
+
+@keyframes nav-ball-in {
+    0% { transform: translateY(-96px) scale(0.45); opacity: 0; animation-timing-function: cubic-bezier(0.1, 0.6, 0.3, 1); }
+    28% { transform: translateY(11px) scale(0.93, 1.1); opacity: 1; animation-timing-function: cubic-bezier(0.5, 0, 0.7, 0.6); }
+    38% { transform: translateY(0) scale(1.09, 0.91); opacity: 1; }
+    46%, 54% { transform: none; opacity: 1; }
+    64%, 100% { transform: none; opacity: 0; }
+}
+
+@keyframes nav-shell-in {
+    0%, 44% { left: calc(50% - var(--ball) / 2); right: calc(50% - var(--ball) / 2); opacity: 0; }
+    52% { left: calc(50% - var(--ball) / 2); right: calc(50% - var(--ball) / 2); opacity: 1; animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1); }
+    100% { left: 0; right: 0; opacity: 1; }
+}
