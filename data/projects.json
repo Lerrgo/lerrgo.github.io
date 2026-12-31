@@ -17,9 +17,9 @@
       "homeSummary": "Plataforma web interna para el control de calidad de las encuestas de CID Gallup en siete países. Al equipo de análisis le ahorra alrededor de 4 horas por informe...",
       "paragraphs": [
         "Las encuestas de CID Gallup se levantan en KoboToolbox y su control de calidad se hacía con una aplicación de escritorio. El Centro de Control la reemplazó. Es una plataforma web interna que acompaña cada estudio desde que llegan las entrevistas del campo hasta que se entregan los resultados.",
-        "Cada proyecto muestra su avance, sus cuotas y un mapa de las entrevistas. Los validadores reciben entrevistas asignadas, escuchan el audio junto al cuestionario y registran su decisión, que se sincroniza con Kobo. Los analistas generan ahí mismo cuadros estadísticos, diccionarios de datos, mapas y nubes de palabras, y codifican preguntas abiertas con ayuda de IA. También se planifican los proyectos por etapas y responsables, y el cliente puede seguir el avance del campo desde un enlace con contraseña. Preparé una demo que funciona por completo en el navegador, con datos ficticios, y cubre una parte de la plataforma: el inicio, el Tablero de hoy, la lista de proyectos, las pestañas Validación y Cuotas de un proyecto y la vista del cliente.",
+        "Cada proyecto muestra su avance, sus cuotas y un mapa de las entrevistas. Los validadores reciben entrevistas asignadas, escuchan el audio junto al cuestionario y registran su decisión, que se sincroniza con Kobo. Los analistas generan ahí mismo cuadros estadísticos, diccionarios de datos, mapas, nubes de palabras y otros recursos o visuales, y codifican preguntas abiertas con ayuda de IA. También se planifican los proyectos por etapas y responsables, y el cliente puede seguir el avance del campo desde un enlace con contraseña. Preparé una demo que funciona por completo en el navegador, con datos ficticios, y cubre una parte de la plataforma: el inicio, el Tablero de hoy, la lista de proyectos, las pestañas Validación y Cuotas de un proyecto y la vista del cliente.",
         "El cambio se nota en el trabajo diario de cada equipo. En análisis, reduje alrededor de 4 horas del proceso de creación de cada informe. Supervisión tiene herramientas para visualizar las cuotas. En validación incorporé herramientas para la calidad de los datos y mejoré la escucha de los audios de las entrevistas. Los tiempos de trabajo son más cortos, los equipos son más productivos y los datos tienen mejor calidad. Hoy son herramientas de uso cotidiano e indispensable.",
-        "Soy su único desarrollador. Diseñé la interfaz y programé el frontend y el backend entre junio y diciembre de 2026. A octubre de ese año se usaba en siete países, con unos 30 usuarios en hora pico y 142 proyectos activos. El frontend está hecho con React 19, TypeScript, Vite y Tailwind. El backend usa FastAPI, PostgreSQL y Redis, y se entra con la cuenta de Microsoft de la empresa."
+        "Soy su único desarrollador. Diseñé la interfaz y programé el frontend y el backend entre junio y diciembre de 2026. A octubre de ese año se usaba en siete países, con unos 30 usuarios en hora pico. Hoy tiene alrededor de 200 proyectos activos. El frontend está hecho con React 19, TypeScript, Vite y Tailwind. El backend usa FastAPI, PostgreSQL y Redis, y se entra con la cuenta de Microsoft de la empresa."
       ],
       "citations": []
     },
@@ -29,24 +29,25 @@
       "homeSummary": "Internal web platform for quality control of CID Gallup surveys in seven countries. It saves the analysis team around 4 hours per report...",
       "paragraphs": [
         "CID Gallup collects its surveys in KoboToolbox, and quality control used to run on a desktop application. The Control Center replaced it. It is an internal web platform that follows each study from the moment interviews arrive from the field until results are delivered.",
-        "Each project shows its progress, its quotas and a map of the interviews. Validators receive assigned interviews, listen to the audio next to the questionnaire and record their decision, which syncs with Kobo. Analysts use the same platform to produce statistical tables, data dictionaries, maps and word clouds, and to code open-ended questions with help from AI. Projects are also planned there by stage and owner, and clients can follow fieldwork progress through a password-protected link. I prepared a demo that runs entirely in the browser, with fictional data, and covers part of the platform: the home screen, the \"Tablero de hoy\" (today's board), the project list, a project's Validación (validation) and Cuotas (quotas) tabs, and the client view.",
+        "Each project shows its progress, its quotas and a map of the interviews. Validators receive assigned interviews, listen to the audio next to the questionnaire and record their decision, which syncs with Kobo. Analysts use the same platform to produce statistical tables, data dictionaries, maps, word clouds and other resources and visuals, and to code open-ended questions with help from AI. Projects are also planned there by stage and owner, and clients can follow fieldwork progress through a password-protected link. I prepared a demo that runs entirely in the browser, with fictional data, and covers part of the platform: the home screen, the \"Tablero de hoy\" (today's board), the project list, a project's Validación (validation) and Cuotas (quotas) tabs, and the client view.",
         "The change shows in each team's daily work. In analysis, I cut around 4 hours from the process of creating each report. Supervision has tools to visualize quotas. In validation, I added tools for data quality and made interview audio easier to review. Working times are shorter, teams are more productive and data quality is better. These are now everyday, indispensable tools.",
-        "I am its only developer. I designed the interface and wrote the front end and the back end between June and December 2026. As of October that year it was used in seven countries, with around 30 users at peak hours and 142 active projects. The front end is built with React 19, TypeScript, Vite and Tailwind. The back end uses FastAPI, PostgreSQL and Redis, and people sign in with their company Microsoft account."
+        "I am its only developer. I designed the interface and wrote the front end and the back end between June and December 2026. As of October that year it was used in seven countries, with around 30 users at peak hours. Today it has around 200 active projects. The front end is built with React 19, TypeScript, Vite and Tailwind. The back end uses FastAPI, PostgreSQL and Redis, and people sign in with their company Microsoft account."
       ],
       "citations": []
     }
   },
   {
     "id": "uber-panama",
-    "image": "./images/projects/uber-panama/portada.webp",
+    "image": "./images/projects/uber-panama/infografia.webp",
+    "imagePosition": "top",
     "size": "md",
     "es": {
       "title": "Estudio de Movilidad Urbana para Uber Panamá",
       "tags": ["#AnálisisDeDatos", "#OpiniónPública", "#Encuestas", "#Movilidad"],
-      "homeSummary": "El 76% de los encuestados quiere poder pedir un taxi regular desde la app de Uber. Es uno de los resultados del estudio que Gallup de Panamá realizó para Uber en 2026...",
+      "homeSummary": "El 76% de los encuestados quiere poder pedir un taxi regular desde la app de Uber. Es uno de los resultados de la consulta que Uber y CID Gallup hicieron a los panameños en 2026...",
       "paragraphs": [
-        "Uber encargó este estudio a Gallup de Panamá, del grupo CID Gallup, en el marco del lanzamiento de Uber Taxi en el país. Se consultó a los panameños sobre la posibilidad de integrar los taxis regulares a las aplicaciones de movilidad.",
-        "El 76% quiere tener la opción de pedir un taxi en la app de Uber, y 8 de cada 10 usarían más taxis si pudieran solicitarlos desde una app. El 83% cree que las apps ofrecen una mejor experiencia de movilidad y el 88% las asocia con mayor seguridad y confianza. Los beneficios que más se esperan de esa integración son mayor seguridad (48%), menores tiempos de espera (41%) y mayor facilidad para solicitar taxis (37%) [1].",
+        "Uber y CID Gallup consultaron a los panameños sobre la posibilidad de integrar los taxis regulares a las aplicaciones de movilidad. El estudio acompañó el lanzamiento de Uber Taxi en el país.",
+        "El 76% quiere tener la opción de pedir un taxi en la app de Uber, y 8 de cada 10 usarían más taxis si pudieran solicitarlos desde una app. El 83% cree que las apps ofrecen una mejor experiencia de movilidad y el 88% las asocia con mayor seguridad y confianza. Los beneficios que más se esperan de esa integración son mayor seguridad (48%), menores tiempos de espera (41%) y mayor facilidad para solicitar taxis (37%). Las herramientas que más confianza generan son la verificación de identidad (69%), el seguimiento GPS (63%) y la información del conductor y el vehículo (52%) [1].",
         "Mi trabajo en el estudio fue el análisis y procesamiento de datos. CID Gallup publicó estos resultados en noviembre de 2026."
       ],
       "citations": [{ "label": "1", "href": "https://x.com/cidgallup/status/2126045737020527100" }]
@@ -54,10 +55,10 @@
     "en": {
       "title": "Urban Mobility Study for Uber Panama",
       "tags": ["#DataAnalysis", "#PublicOpinion", "#Surveys", "#Mobility"],
-      "homeSummary": "76% of respondents want to be able to request a regular taxi from the Uber app. It is one of the results of the study Gallup de Panamá conducted for Uber in 2026...",
+      "homeSummary": "76% of respondents want to be able to request a regular taxi from the Uber app. It is one of the results of the survey of Panamanians that Uber and CID Gallup carried out in 2026...",
       "paragraphs": [
-        "Uber commissioned this study from Gallup de Panamá, part of the CID Gallup group, around the launch of Uber Taxi in the country. Panamanians were asked about the possibility of bringing regular taxis into mobility apps.",
-        "76% want the option to request a taxi in the Uber app, and 8 in 10 would use taxis more if they could request them from an app. 83% believe apps offer a better mobility experience and 88% associate them with greater safety and trust. The benefits people most expect from that integration are greater safety (48%), shorter waiting times (41%) and an easier way to request taxis (37%) [1].",
+        "Uber and CID Gallup surveyed Panamanians about the possibility of bringing regular taxis into mobility apps. The study accompanied the launch of Uber Taxi in the country.",
+        "76% want the option to request a taxi in the Uber app, and 8 in 10 would use taxis more if they could request them from an app. 83% believe apps offer a better mobility experience and 88% associate them with greater safety and trust. The benefits people most expect from that integration are greater safety (48%), shorter waiting times (41%) and an easier way to request taxis (37%). The tools that build the most trust are identity verification (69%), GPS tracking (63%) and driver and vehicle information (52%) [1].",
         "My work on the study was data analysis and processing. CID Gallup published these results in November 2026."
       ],
       "citations": [{ "label": "1", "href": "https://x.com/cidgallup/status/2126045737020527100" }]
@@ -86,7 +87,7 @@
         "Se realizaron 1,238 entrevistas cara a cara entre el 12 de agosto y el 1 de septiembre de 2026, en las 10 provincias y la comarca Ngäbe Buglé. El margen de error es de ±2.8 puntos porcentuales, con un 95% de confianza. El informe cubre 14 temas, entre ellos empleo, educación, salud, vivienda, seguridad ciudadana y movilidad urbana [1].",
         "Participé en el análisis y procesamiento de datos. La CCIAP publicó el informe completo, que se puede hojear a continuación."
       ],
-      "citations": [{ "label": "1", "href": "https://www.flipsnack.com/58CBAEEC5A8/informe-percepcion-ciudadana-cciap-sep26" }]
+      "citations": [{ "label": "1", "href": "https://www.panacamara.com/panamacuentame/2026/09/22/estudio-de-percepcion-ciudadana-sobre-calidad-de-vida-en-panama/" }]
     },
     "en": {
       "title": "Observatorio Panamá, ¡Cuéntame!: Citizen Perception of Quality of Life",
@@ -97,44 +98,70 @@
         "1,238 face-to-face interviews were conducted between August 12 and September 1, 2026, in the 10 provinces and the Ngäbe Buglé comarca. The margin of error is ±2.8 percentage points at a 95% confidence level. The report covers 14 topics, among them employment, education, health, housing, public safety and urban mobility [1].",
         "I took part in the data analysis and processing. The CCIAP published the full report, in Spanish, and you can page through it below."
       ],
-      "citations": [{ "label": "1", "href": "https://www.flipsnack.com/58CBAEEC5A8/informe-percepcion-ciudadana-cciap-sep26" }]
+      "citations": [{ "label": "1", "href": "https://www.panacamara.com/panamacuentame/2026/09/22/estudio-de-percepcion-ciudadana-sobre-calidad-de-vida-en-panama/" }]
     }
   },
   {
-    "id": "apps-ipad",
-    "image": "./images/projects/apps-ipad/planner-hoy.webp",
+    "id": "planner",
+    "image": "./images/projects/planner/hoy.webp",
     "size": "md",
     "demo": { "href": "./Projects/Demos/planner/index.html" },
     "gallery": [
-      { "src": "./images/projects/apps-ipad/planner-hoy.webp", "alt": { "es": "Planner: vista de hoy con la nota de dónde quedó un frente, las tareas del día y la semana", "en": "Planner: today view with the note on where a work stream was left, the day's tasks and the week" } },
-      { "src": "./images/projects/apps-ipad/planner-gantt.webp", "alt": { "es": "Planner: diagrama de Gantt por frente y tarea", "en": "Planner: Gantt chart by work stream and task" } },
-      { "src": "./images/projects/apps-ipad/planner-frentes.webp", "alt": { "es": "Planner: un frente con sus pasos y su bitácora por días", "en": "Planner: a work stream with its steps and daily log" } },
-      { "src": "./images/projects/apps-ipad/planner-diagramas.webp", "alt": { "es": "Planner: editor de diagramas con el flujo de publicación de un sitio web", "en": "Planner: diagram editor showing a website publishing flow" } },
-      { "src": "./images/projects/apps-ipad/x-engine-garaje.webp", "alt": { "es": "x-engine: garaje con el auto, kilometraje y próximo servicio", "en": "x-engine: garage with the car, mileage and next service" } },
-      { "src": "./images/projects/apps-ipad/x-engine-guantera.webp", "alt": { "es": "x-engine: guantera con los documentos del auto y sus vencimientos", "en": "x-engine: glovebox with car documents and expiry dates" } },
-      { "src": "./images/projects/apps-ipad/x-engine-taller.webp", "alt": { "es": "x-engine: taller con visitas anteriores y pendientes", "en": "x-engine: workshop log with past visits and open issues" } }
+      { "src": "./images/projects/planner/hoy.webp", "alt": { "es": "Planner: vista de hoy con la nota de dónde quedó un frente, las tareas del día y la semana", "en": "Planner: today view with the note on where a work stream was left, the day's tasks and the week" } },
+      { "src": "./images/projects/planner/gantt.webp", "alt": { "es": "Planner: diagrama de Gantt por frente y tarea", "en": "Planner: Gantt chart by work stream and task" } },
+      { "src": "./images/projects/planner/frentes.webp", "alt": { "es": "Planner: un frente con sus pasos y su bitácora por días", "en": "Planner: a work stream with its steps and daily log" } },
+      { "src": "./images/projects/planner/diagramas.webp", "alt": { "es": "Planner: editor de diagramas con el flujo de publicación de un sitio web", "en": "Planner: diagram editor showing a website publishing flow" } }
     ],
     "es": {
-      "title": "Apps personales para iPad: Planner y x-engine",
+      "title": "Planner: organizador por frentes de trabajo",
       "tags": ["#Web", "#JavaScript", "#PWA", "#Node.js", "#SQLite"],
-      "homeSummary": "Dos aplicaciones web instalables que hice a mi medida: un planificador por frentes de trabajo y un compañero para el auto. Ambas funcionan sin conexión...",
+      "homeSummary": "Aplicación web instalable que hice a mi medida para organizar trabajo y proyectos personales. Guarda dónde quedó cada frente, se sincroniza con Todoist y funciona sin conexión...",
       "paragraphs": [
-        "Planner y x-engine son dos aplicaciones web que hice a mi medida. Se instalan en el iPad como cualquier otra app y funcionan sin conexión.",
-        "Planner organiza el trabajo por frentes. Cada uno guarda una nota de dónde quedé y qué sigue, junto con sus pasos, tareas, notas y diagramas, así que retomar algo pausado no depende de la memoria. Se sincroniza con Todoist en los dos sentidos y muestra las fechas en un Gantt y un calendario. Tiene modo foco y un editor de diagramas que exporta a Mermaid. Planner se puede explorar en una demo que funciona en el navegador con datos inventados.",
-        "x-engine acompaña al auto. Reúne un garaje con vista de 360 grados, el registro de mantenimiento, los costos y los recordatorios. Sus guías de emergencia abren sin conexión, que es cuando más pueden hacer falta.",
-        "Las interfaces están escritas en JavaScript sin frameworks. En el servidor, que administro yo, corren Node, Fastify y SQLite, y ambas apps tienen pruebas automatizadas. Los datos de las capturas son ficticios."
+        "Planner es una aplicación web que hice a mi medida para organizar mi trabajo y mis proyectos personales. Se instala en el iPad como cualquier otra app y funciona sin conexión.",
+        "Todo se ordena por frentes. Cada uno guarda una nota de dónde quedé y qué sigue, junto con sus pasos, tareas, notas y diagramas, así que retomar algo pausado no depende de la memoria. Se sincroniza con Todoist en los dos sentidos y muestra las fechas en un Gantt y un calendario. Tiene modo foco y un editor de diagramas que exporta a Mermaid.",
+        "La interfaz está escrita en JavaScript sin frameworks. En el servidor, que administro yo, corren Node, Fastify y SQLite. La aplicación tiene pruebas automatizadas. Planner se puede explorar en una demo que funciona en el navegador con datos inventados, los mismos que aparecen en las capturas."
       ],
       "citations": []
     },
     "en": {
-      "title": "Personal iPad Apps: Planner and x-engine",
+      "title": "Planner: A Work-Stream Organizer",
       "tags": ["#Web", "#JavaScript", "#PWA", "#Node.js", "#SQLite"],
-      "homeSummary": "Two installable web apps I built to fit my own needs: a planner organized by work streams and a companion for the car. Both work offline...",
+      "homeSummary": "Installable web app I built to fit my own needs, for organizing work and personal projects. It keeps track of where I left off in each stream, syncs with Todoist and works offline...",
       "paragraphs": [
-        "Planner and x-engine are two web apps I built to fit my own needs. They install on the iPad like any other app and work offline.",
-        "Planner organizes work by streams. Each one keeps a note of where I left off and what comes next, along with its steps, tasks, notes and diagrams, so picking up something paused does not depend on memory. It syncs with Todoist in both directions and shows dates on a Gantt chart and a calendar. It has a focus mode and a diagram editor that exports to Mermaid. Planner can be explored in a demo that runs in the browser with invented data.",
-        "x-engine is a companion for the car. It brings together a garage with a 360-degree view, the maintenance log, costs and reminders. Its emergency guides open offline, which is when they may be needed most.",
-        "The interfaces are written in JavaScript without frameworks. The server, which I manage myself, runs Node, Fastify and SQLite, and both apps have automated tests. The data in the screenshots is fictional."
+        "Planner is a web app I built to fit my own needs, for organizing my work and my personal projects. It installs on the iPad like any other app and works offline.",
+        "Everything is arranged by streams. Each one keeps a note of where I left off and what comes next, along with its steps, tasks, notes and diagrams, so picking up something paused does not depend on memory. It syncs with Todoist in both directions and shows dates on a Gantt chart and a calendar. It has a focus mode and a diagram editor that exports to Mermaid.",
+        "The interface is written in JavaScript without frameworks. The server, which I manage myself, runs Node, Fastify and SQLite. The app has automated tests. Planner can be explored in a demo that runs in the browser with invented data, the same data shown in the screenshots."
+      ],
+      "citations": []
+    }
+  },
+  {
+    "id": "x-engine",
+    "image": "./images/projects/x-engine/garaje.webp",
+    "size": "md",
+    "gallery": [
+      { "src": "./images/projects/x-engine/guantera.webp", "alt": { "es": "x-engine: guantera con los documentos del auto y sus vencimientos", "en": "x-engine: glovebox with car documents and expiry dates" } },
+      { "src": "./images/projects/x-engine/taller.webp", "alt": { "es": "x-engine: taller con visitas anteriores y pendientes", "en": "x-engine: workshop log with past visits and open issues" } }
+    ],
+    "es": {
+      "title": "x-engine: compañero digital para el auto",
+      "tags": ["#Web", "#JavaScript", "#PWA", "#Node.js", "#SQLite"],
+      "homeSummary": "Aplicación web instalable que hice a mi medida para el auto. Reúne mantenimiento, documentos, costos y guías de emergencia que abren sin conexión...",
+      "paragraphs": [
+        "x-engine es una aplicación web que hice a mi medida para llevar todo lo de mi auto. Se instala en el iPhone y en el iPad como cualquier otra app y funciona sin conexión.",
+        "El garaje muestra el auto en una vista de 360 grados, con su kilometraje y el próximo servicio. La guantera guarda los documentos y avisa antes de que venzan. El taller registra las visitas y lo que queda pendiente, y otra sección lleva los gastos y el costo por kilómetro. Las guías de emergencia explican paso a paso qué hacer ante un choque o una llanta ponchada. Abren sin conexión, que es cuando más pueden hacer falta.",
+        "La interfaz está escrita en JavaScript sin frameworks. En el servidor, que administro yo, corren Node, Fastify y SQLite. La aplicación tiene pruebas automatizadas. Los datos de las capturas son ficticios."
+      ],
+      "citations": []
+    },
+    "en": {
+      "title": "x-engine: Digital Companion for the Car",
+      "tags": ["#Web", "#JavaScript", "#PWA", "#Node.js", "#SQLite"],
+      "homeSummary": "Installable web app I built to fit my own needs for the car. It brings together maintenance, documents, costs and emergency guides that open offline...",
+      "paragraphs": [
+        "x-engine is a web app I built to fit my own needs, for keeping track of everything about my car. It installs on the iPhone and the iPad like any other app and works offline.",
+        "The garage shows the car in a 360-degree view, with its mileage and next service. The glovebox stores documents and sends a reminder before they expire. The workshop logs visits and open issues, and another section tracks expenses and cost per kilometer. The emergency guides explain step by step what to do after a crash or with a flat tire. They open offline, which is when they may be needed most.",
+        "The interface is written in JavaScript without frameworks. The server, which I manage myself, runs Node, Fastify and SQLite. The app has automated tests. The data in the screenshots is fictional."
       ],
       "citations": []
     }
@@ -153,10 +180,10 @@
     "es": {
       "title": "NoA: seguimiento personal con estética de videojuego",
       "tags": ["#Web", "#JavaScript", "#Python", "#PWA", "#FastAPI", "#SQLite"],
-      "homeSummary": "Aplicación web personal para registrar ánimo, energía, hábitos, sueño y diario, con una capa de juego y una interfaz inspirada en Subnautica. Empezó como un bot de Telegram...",
+      "homeSummary": "App a la medida para mis necesidades, con registro de ánimo, energía, hábitos, sueño y diario. Imita el PDA de Subnautica, uno de mis videojuegos favoritos...",
       "paragraphs": [
-        "NoA empezó como un bot de Telegram. Después de 11 versiones la convertí en una aplicación web instalable para llevar el registro de ánimo, energía, hábitos, sueño y diario. Está hecha para un solo usuario.",
-        "La interfaz imita el PDA de Subnautica y los registros alimentan un juego: dan experiencia, mantienen rachas y permiten enfrentar a la criatura del mes mientras se desciende por los biomas. La aplicación también dibuja gráficos, ofrece análisis con ayuda de IA y envía notificaciones. Si no hay conexión, guarda los registros y los envía cuando vuelve.",
+        "NoA es una app a la medida para mis necesidades. Empezó como un bot de Telegram y, después de 11 versiones, la convertí en una aplicación web instalable para llevar el registro de ánimo, energía, hábitos, sueño y diario.",
+        "La interfaz imita el PDA de Subnautica, uno de mis videojuegos favoritos. Los registros alimentan un juego: dan experiencia, mantienen rachas y permiten enfrentar a la criatura del mes mientras se desciende por los biomas. La aplicación también dibuja gráficos, ofrece análisis con ayuda de IA y envía notificaciones. Si no hay conexión, guarda los registros y los envía cuando vuelve.",
         "El backend usa FastAPI y SQLite. El frontend es JavaScript sin frameworks. Los datos de las capturas son ficticios.",
         "<i>Proyecto personal sin fines comerciales, inspirado en Subnautica.</i>"
       ],
@@ -165,10 +192,10 @@
     "en": {
       "title": "NoA: Personal Tracking with a Video Game Look",
       "tags": ["#Web", "#JavaScript", "#Python", "#PWA", "#FastAPI", "#SQLite"],
-      "homeSummary": "Personal web app for logging mood, energy, habits, sleep and a diary, with a game layer and an interface inspired by Subnautica. It started as a Telegram bot...",
+      "homeSummary": "An app tailored to my own needs for logging mood, energy, habits, sleep and a diary. It imitates the PDA from Subnautica, one of my favorite video games...",
       "paragraphs": [
-        "NoA started as a Telegram bot. After 11 versions I turned it into an installable web app for logging mood, energy, habits, sleep and a diary. It is built for a single user.",
-        "The interface imitates the PDA from Subnautica, and entries feed a game: they give experience, keep streaks going and let you take on the creature of the month while descending through the biomes. The app also draws charts, offers AI-assisted analysis and sends notifications. Without a connection, it keeps entries and sends them once the connection returns.",
+        "NoA is an app tailored to my own needs. It started as a Telegram bot and, after 11 versions, I turned it into an installable web app for logging mood, energy, habits, sleep and a diary.",
+        "The interface imitates the PDA from Subnautica, one of my favorite video games. Entries feed a game: they give experience, keep streaks going and let you take on the creature of the month while descending through the biomes. The app also draws charts, offers AI-assisted analysis and sends notifications. Without a connection, it keeps entries and sends them once the connection returns.",
         "The back end uses FastAPI and SQLite. The front end is JavaScript without frameworks. The data in the screenshots is fictional.",
         "<i>Non-commercial personal project, inspired by Subnautica.</i>"
       ],
@@ -184,7 +211,7 @@
       { "src": "./images/projects/aperture-media/problema.webp", "alt": { "es": "Aperture Media: sección sobre los problemas del marketing, con iconos y el logotipo", "en": "Aperture Media: section on marketing problems, with icons and the logo" } },
       { "src": "./images/projects/aperture-media/metodo.webp", "alt": { "es": "Aperture Media: método de trabajo en tres pasos", "en": "Aperture Media: three-step approach" } },
       { "src": "./images/projects/aperture-media/contacto.webp", "alt": { "es": "Aperture Media: sección final con el botón de contacto", "en": "Aperture Media: closing section with the contact button" } },
-      { "src": "./images/projects/aperture-media/movil.webp", "alt": { "es": "Aperture Media: portada del sitio en un teléfono", "en": "Aperture Media: site hero on a phone" } }
+      { "src": "./images/projects/aperture-media/movil.webp", "tall": true, "position": "0 13%", "alt": { "es": "Aperture Media: portada del sitio en un teléfono", "en": "Aperture Media: site hero on a phone" } }
     ],
     "es": {
       "title": "Sitio web para Aperture Media",
@@ -212,7 +239,7 @@
   {
     "id": "dashboards-interactivos",
     "image": "./images/projects/Dashboards.jpeg",
-    "size": "lg",
+    "size": "md",
     "es": {
       "title": "Diseño de dashboards interactivos",
       "tags": ["#Procesamiento", "#Análisis", "#Diseño", "#PowerBI"],

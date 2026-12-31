@@ -1,6 +1,6 @@
 function hrefPortafolio(search) {
   const pagina = new URLSearchParams(search).get('lang') === 'en' ? 'projects-en.html' : 'proyectos-es.html';
-  return `../../../${pagina}#apps-ipad`;
+  return `../../../${pagina}#planner`;
 }
 
 export function ponerCinta(doc) {

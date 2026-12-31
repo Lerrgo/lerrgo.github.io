@@ -5,12 +5,50 @@ function escapeHTML(str) {
     return String(str).replace(/[&<>"']/g, c => ENTIDADES[c]);
 }
 
-export function galleryHTML(gallery, lang) {
-    if (!gallery?.length) return '';
-    const images = gallery
-        .map(g => `<img src="${escapeHTML(g.src)}" alt="${escapeHTML(g.alt[lang])}" loading="lazy" class="clickable">`)
+// Imágenes del detalle: la principal primero (sin repetirla si también está en la galería) y las verticales a su lado.
+export function projectImages(project, lang) {
+    const gallery = project.gallery ?? [];
+    const main = gallery.find(g => g.src === project.image);
+    const rest = gallery
+        .filter(g => g.src !== project.image)
+        .map(g => ({ src: g.src, alt: g.alt[lang], tall: Boolean(g.tall), position: g.position }));
+    return [
+        { src: project.image, alt: main ? main.alt[lang] : project[lang].title, tall: false },
+        ...rest.filter(i => i.tall),
+        ...rest.filter(i => !i.tall)
+    ];
+}
+
+const THIRD = [2, 2];
+const HALF = [3, 3];
+
+// [columnas, filas] de cada imagen en una cuadrícula de 6 columnas. Las combinaciones llenan el rectángulo sin huecos.
+export function mosaicSpans(count, hasTall = false) {
+    const lead = [[4, 4]];
+    if (hasTall || count === 2) lead.push([2, 4]);
+    else if (count % 3 === 1) lead[0] = [6, 6];
+    else lead.push(THIRD, THIRD);
+    const rest = count - lead.length;
+    if (rest % 3 === 1) lead.push([6, 2]);
+    if (rest % 3 === 2) lead.push(HALF, HALF);
+    return [...lead, ...Array(count - lead.length).fill(THIRD)];
+}
+
+export function mosaicHTML(project, lang) {
+    const images = projectImages(project, lang);
+    const single = images.length === 1;
+    const spans = single ? [] : mosaicSpans(images.length, images[1].tall);
+    // Con cuatro o más, en pantallas estrechas la vertical ocupa dos filas.
+    const tall = images.length > 3 && images[1].tall;
+    const zoom = lang === 'es' ? 'Ampliar imagen' : 'Enlarge image';
+    const tiles = images
+        .map((image, i) => {
+            const span = single ? '' : ` style="--c: ${spans[i][0]}; --r: ${spans[i][1]}"`;
+            const position = image.position ? ` style="object-position: ${escapeHTML(image.position)}"` : '';
+            return `<button type="button" class="project-mosaic__tile" data-zoom aria-label="${escapeHTML(`${zoom}: ${image.alt}`)}"${span}><img src="${escapeHTML(image.src)}" alt="${escapeHTML(image.alt)}"${i ? ' loading="lazy"' : ''}${position}></button>`;
+        })
         .join('');
-    return `<div class="project-gallery">${images}</div>`;
+    return `<div class="project-mosaic${single ? ' project-mosaic--single' : ''}${tall ? ' project-mosaic--tall' : ''}"><div class="project-mosaic__grid">${tiles}</div></div>`;
 }
 
 // Las demos propias reciben el idioma de la página para que su enlace de regreso vuelva a ella.

@@ -72,30 +72,6 @@
     font-size: var(--lvl4);
 }
 
-.project-modal__body .page-project-img {
-    display: flex;
-    justify-content: center;
-}
-
-.project-modal__body .img-wrapper {
-    width: 100%;
-    max-width: 400px;
-}
-
-.project-modal__body .img-wrapper .holo {
-    width: 100%;
-}
-
-.project-modal__body .img-wrapper .holo__rotator {
-    background-color: var(--base1);
-    padding: var(--lvl3);
-}
-
-.project-modal__body .page-project-img,
-.project-modal__body .page-project-img * {
-    cursor: pointer;
-}
-
 .project-embed {
     position: relative;
     width: 100%;
@@ -150,16 +126,100 @@
     display: block;
 }
 
-.project-gallery {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    align-items: start;
-    gap: var(--lvl3);
-    margin-top: var(--lvl5);
+.project-mosaic {
+    --gap: var(--lvl2);
+    container-type: inline-size;
 }
 
-.project-gallery img {
+.project-mosaic__grid {
+    /* cada fila mide la mitad de una pieza de 2 columnas en proporción 16:10 */
+    --col: calc((100cqi - 5 * var(--gap)) / 6);
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    grid-auto-rows: calc(((2 * var(--col) + var(--gap)) * 0.625 - var(--gap)) / 2);
+    grid-auto-flow: dense;
+    gap: var(--gap);
+}
+
+.project-mosaic__tile {
+    grid-column: span var(--c);
+    grid-row: span var(--r);
+    display: block;
+    padding: 0;
+    border: 0;
+    border-radius: 10px;
+    background-color: var(--base1);
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.project-mosaic__tile img {
+    display: block;
     width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+    cursor: pointer;
+}
+
+.project-mosaic__tile:focus-visible {
+    outline: 3px solid var(--primary);
+    outline-offset: 2px;
+}
+
+/* una sola imagen: entera, sin recortar ni agrandar */
+.project-mosaic--single .project-mosaic__grid {
+    display: flex;
+    justify-content: center;
+}
+
+.project-mosaic--single .project-mosaic__tile img {
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 75vh;
+}
+
+@container (max-width: 480px) {
+    .project-mosaic__grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-auto-rows: auto;
+    }
+
+    .project-mosaic__tile {
+        grid-column: span 1;
+        grid-row: auto;
+        aspect-ratio: 16 / 10;
+    }
+
+    .project-mosaic__tile:first-child,
+    .project-mosaic__tile:last-child:nth-child(even) {
+        grid-column: span 2;
+    }
+
+    .project-mosaic--single .project-mosaic__tile {
+        aspect-ratio: auto;
+    }
+
+    .project-mosaic--tall .project-mosaic__tile:nth-child(2) {
+        position: relative;
+        grid-row: span 2;
+        aspect-ratio: auto;
+    }
+
+    .project-mosaic--tall .project-mosaic__tile:nth-child(2) img {
+        position: absolute;
+        inset: 0;
+    }
+
+    /* la vertical cuenta por dos: la última queda sola cuando el total es impar */
+    .project-mosaic--tall .project-mosaic__tile:last-child {
+        grid-column: span 1;
+    }
+
+    .project-mosaic--tall .project-mosaic__tile:last-child:nth-child(odd) {
+        grid-column: span 2;
+    }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -174,9 +234,5 @@
     .project-modal__panel {
         padding: var(--lvl5);
         max-height: 94vh;
-    }
-
-    .project-gallery {
-        grid-template-columns: 1fr;
     }
 }

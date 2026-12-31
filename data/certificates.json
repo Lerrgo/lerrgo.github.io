@@ -1,42 +1,78 @@
 {
   "diplomas": [
     {
-      "image": "./images/certificates/Diploma secundaria.webp"
+      "image": "./images/certificates/Diploma secundaria.webp",
+      "width": 1036,
+      "height": 1126,
+      "thumb": "./images/certificates/thumbs/Diploma secundaria.webp"
     }
   ],
   "certificates": [
     {
-      "image": "./images/certificates/Honor al merito 2024.webp"
+      "image": "./images/certificates/Honor al merito 2024.webp",
+      "width": 1434,
+      "height": 1125,
+      "thumb": "./images/certificates/thumbs/Honor al merito 2024.webp"
     },
     {
-      "image": "./images/certificates/Honor al merito 2023.webp"
+      "image": "./images/certificates/Honor al merito 2023.webp",
+      "width": 1435,
+      "height": 1125,
+      "thumb": "./images/certificates/thumbs/Honor al merito 2023.webp"
     },
     {
-      "image": "./images/certificates/Gala cientifica 2024.webp"
+      "image": "./images/certificates/Gala cientifica 2024.webp",
+      "width": 873,
+      "height": 1125,
+      "thumb": "./images/certificates/thumbs/Gala cientifica 2024.webp"
     },
     {
-      "image": "./images/certificates/Finalista JIC Nacional 2024.webp"
+      "image": "./images/certificates/Finalista JIC Nacional 2024.webp",
+      "width": 1439,
+      "height": 1125,
+      "thumb": "./images/certificates/thumbs/Finalista JIC Nacional 2024.webp"
     },
     {
-      "image": "./images/certificates/Finalista JIC UTP 2024.webp"
+      "image": "./images/certificates/Finalista JIC UTP 2024.webp",
+      "width": 1464,
+      "height": 1125,
+      "thumb": "./images/certificates/thumbs/Finalista JIC UTP 2024.webp"
     },
     {
-      "image": "./images/certificates/Finalista JIC UTP 2023.webp"
+      "image": "./images/certificates/Finalista JIC UTP 2023.webp",
+      "width": 1446,
+      "height": 1125,
+      "thumb": "./images/certificates/thumbs/Finalista JIC UTP 2023.webp"
     },
     {
-      "image": "./images/certificates/ICERI 2024.webp"
+      "image": "./images/certificates/ICERI 2024.webp",
+      "width": 1592,
+      "height": 1125,
+      "thumb": "./images/certificates/thumbs/ICERI 2024.webp"
     },
     {
-      "image": "./images/certificates/Foro iberoamericano 2023.webp"
+      "image": "./images/certificates/Foro iberoamericano 2023.webp",
+      "width": 1590,
+      "height": 1125,
+      "thumb": "./images/certificates/thumbs/Foro iberoamericano 2023.webp"
     },
     {
-      "image": "./images/certificates/V congreso mundial.webp"
+      "image": "./images/certificates/V congreso mundial.webp",
+      "width": 1531,
+      "height": 1070,
+      "thumb": "./images/certificates/thumbs/V congreso mundial.webp"
     },
     {
-      "image": "./images/certificates/Economia plateada.webp"
+      "image": "./images/certificates/Economia plateada.webp",
+      "width": 1435,
+      "height": 1125,
+      "thumb": "./images/certificates/thumbs/Economia plateada.webp"
     },
     {
-      "image": "./images/certificates/Coil.webp"
+      "image": "./images/certificates/Coil.webp",
+      "width": 1410,
+      "height": 1125,
+      "thumb": "./images/certificates/thumbs/Coil.webp"
     }
   ]
 }

@@ -1,6 +1,5 @@
 import { loadData } from '../data-loader.js';
-import { holoImageHTML } from './holo-markup.js';
-import { galleryHTML, demoButtonHTML, demoHref, embedHTML } from './project-extras.js';
+import { mosaicHTML, demoButtonHTML, demoHref, embedHTML } from './project-extras.js';
 import { observeReveal } from '../scroll-reveal.js';
 
 function tagsHTML(tags, className, limit) {
@@ -62,12 +61,7 @@ export function projectDetailHTML(project, lang, isFirst = false) {
                 <h1>${t.title}${citations}</h1>
                 <div class="tags">${tagsHTML(t.tags, 'tag-project')}</div>
                 <div class="br-3"></div>
-                ${demo}${paragraphs}${embedHTML(project.embed, lang)}
-                <div class="page-project-img">
-                    <div class="img-wrapper">
-                        ${holoImageHTML(project.image)}
-                    </div>
-                </div>${galleryHTML(project.gallery, lang)}
+                ${demo}${paragraphs}${embedHTML(project.embed, lang)}${mosaicHTML(project, lang)}
             </div>
         </div>`;
 }

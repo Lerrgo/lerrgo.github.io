@@ -2,9 +2,14 @@ import { loadData } from '../data-loader.js';
 import { holoImageHTML } from './holo-markup.js';
 import { observeReveal } from '../scroll-reveal.js';
 
+const EAGER = 3; // las primeras se piden ya; el resto, al acercarse
+
 function imagesHTML(items) {
     return items
-        .map(c => `<div class="certificate-holo" data-reveal>${holoImageHTML(c.image, 'certificates-img')}</div>`)
+        .map((c, i) => {
+            const attributes = ` width="${c.width}" height="${c.height}" data-full="${c.image}" decoding="async"${i < EAGER ? '' : ' loading="lazy"'}`;
+            return `<div class="certificate-holo" data-reveal>${holoImageHTML(c.thumb, 'certificates-img', attributes)}</div>`;
+        })
         .join('');
 }
 

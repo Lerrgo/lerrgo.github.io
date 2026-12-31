@@ -38,6 +38,16 @@ nav a,
     transition: none;
 }
 
+/* sin esto, la línea de 1px de a:hover se repite por todo el botón como rayas horizontales */
+nav a:hover,
+.lang-toggle:hover,
+.lang-toggle-en:hover,
+.footer-button:hover,
+.primary-button:hover,
+.primary-button-icon:hover {
+    background-size: auto;
+}
+
 h1, h2, h3 {
     font-family: var(--font-heading);
 }

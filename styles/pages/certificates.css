@@ -43,6 +43,8 @@
 
 .certificates-img {
     border: var(--lvl3) solid var(--base2);
+    /* visible mientras la imagen carga */
+    background-color: color-mix(in srgb, var(--text3) 45%, var(--base2));
 }
 
 @media (max-width: 900px) {

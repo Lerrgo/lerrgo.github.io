@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#3183FF"/>
-  <path fill="#FFF" fill-rule="evenodd" d="M12 8H38C47 8 54 15 54 24V28C54 34.5 50.5 39.5 45.5 42L54 56H39L32 44H24V56H12ZM24 16V36H42V28H32V16Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="LR">
+  <style>.ink{stroke:#1D1D1F}@media (prefers-color-scheme:dark){.ink{stroke:#F5F5F7}}</style>
+  <path class="ink" fill="none" stroke-width="8" stroke-linejoin="round" d="M8 4V56H56L38 34H42A11 11 0 0 0 42 12H28V46"/>
 </svg>
