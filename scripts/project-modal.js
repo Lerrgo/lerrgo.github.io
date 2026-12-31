@@ -1,3 +1,38 @@
+// Qué le pasa al historial al abrir, cerrar y navegar. Sin DOM: se prueba en Node.
+// Cerrar nunca retrocede: un iframe incrustado (Flipsnack redirige al cargar) añade sus propios pasos
+// al historial de la pestaña, y «Atrás» desharía ese paso en vez de la entrada del modal.
+function modalHistory({ history, location, ids, show, hide, isOpen, hasEmbed }) {
+    const hashId = () => location.hash.slice(1);
+
+    function open(id, from) {
+        if (!ids.has(id)) return;
+        show(id, from);
+        // Una entrada ya cerrada que tiene la lista detrás se reutiliza: el historial no crece con cada proyecto.
+        const method = history.state?.projectModalClosed ? 'replaceState' : 'pushState';
+        history[method]({ projectModal: true }, '', `#${id}`);
+    }
+
+    function close() {
+        if (!isOpen()) return;
+        // Reutilizable solo si tiene la lista detrás (no con enlace directo) y no mostró un iframe,
+        // cuyo paso sobrante haría que el siguiente «Atrás» no cerrara nada.
+        const state = history.state?.projectModal && !hasEmbed() ? { projectModalClosed: true } : null;
+        hide();
+        history.replaceState(state, '', location.pathname + location.search);
+    }
+
+    function pop() {
+        if (ids.has(hashId()) && !history.state?.projectModalClosed) show(hashId());
+        else hide();
+    }
+
+    function start() {
+        if (ids.has(hashId())) show(hashId());
+    }
+
+    return { open, close, pop, start };
+}
+
 function initProjectModal(projects, lang) {
     const byId = new Map(projects.map(p => [p.id, p]));
     let overlay = document.querySelector('.project-modal');
@@ -22,11 +57,11 @@ function initProjectModal(projects, lang) {
     const [edgeStart, edgeEnd] = overlay.querySelectorAll('.project-modal__edge');
     const zoom = document.getElementById('overlay');
     const isOpen = () => overlay.classList.contains('active');
-    const hashId = () => location.hash.slice(1);
     let blocked = [];
     let trigger = null;
+    const hasEmbed = () => Boolean(body.querySelector('.project-embed'));
 
-    function show(id) {
+    function show(id, from) {
         const project = byId.get(id);
         body.innerHTML = window.projectDetailHTML(project, lang, true);
         // Si el sitio incrustado no responde (sin conexión, bloqueador), se quita el iframe y queda la portada.
@@ -35,7 +70,7 @@ function initProjectModal(projects, lang) {
         });
         panel.setAttribute('aria-label', project[lang].title);
         panel.scrollTop = 0;
-        trigger = document.querySelector(`a.primary-button[data-project-open="${id}"]`);
+        trigger = from ?? document.querySelector(`a.primary-button[data-project-open="${id}"]`);
         if (!isOpen()) {
             blocked = [...document.body.children].filter(el => el !== overlay && el !== zoom && !el.inert);
             blocked.forEach(el => { el.inert = true; });
@@ -55,19 +90,7 @@ function initProjectModal(projects, lang) {
         trigger?.focus({ preventScroll: true });
     }
 
-    function open(id, from) {
-        if (!byId.has(id)) return;
-        show(id);
-        if (from) trigger = from;
-        history.pushState({ projectModal: true }, '', `#${id}`);
-    }
-
-    // Si el modal añadió su entrada al historial, cerrar equivale a «Atrás»; si se llegó con enlace directo, solo se quita el #id.
-    function close() {
-        hide();
-        if (history.state?.projectModal) history.back();
-        else history.replaceState(null, '', location.pathname + location.search);
-    }
+    const route = modalHistory({ history, location, ids: byId, show, hide, isOpen, hasEmbed });
 
     // Topes de foco: al salir por un extremo del modal se vuelve a entrar por el otro.
     edgeStart.addEventListener('focus', () => {
@@ -76,18 +99,15 @@ function initProjectModal(projects, lang) {
     });
     edgeEnd.addEventListener('focus', () => closeButton.focus());
 
-    window.addEventListener('popstate', () => {
-        if (byId.has(hashId())) show(hashId());
-        else hide();
-    });
+    window.addEventListener('popstate', route.pop);
 
     closeButton.setAttribute('aria-label', lang === 'es' ? 'Cerrar' : 'Close');
-    closeButton.addEventListener('click', close);
+    closeButton.addEventListener('click', route.close);
     overlay.addEventListener('click', (e) => {
-        if (e.target === overlay) close();
+        if (e.target === overlay) route.close();
     });
     document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape' && isOpen() && !zoom?.classList.contains('active')) close();
+        if (e.key === 'Escape' && isOpen() && !zoom?.classList.contains('active')) route.close();
     });
     document.addEventListener('click', (e) => {
         if (e.target.closest('.project-reference, .project-demo, .project-embed__fallback')) return;
@@ -95,10 +115,11 @@ function initProjectModal(projects, lang) {
         const opener = e.target.closest('[data-project-open]');
         if (!opener) return;
         e.preventDefault();
-        open(opener.dataset.projectOpen, opener.matches('a') ? opener : null);
+        route.open(opener.dataset.projectOpen, opener.matches('a') ? opener : null);
     });
 
-    if (byId.has(hashId())) show(hashId());
+    route.start();
 }
 
-window.ProjectModal = { init: initProjectModal };
+if (typeof window !== 'undefined') window.ProjectModal = { init: initProjectModal };
+if (typeof module !== 'undefined') module.exports = { modalHistory };
